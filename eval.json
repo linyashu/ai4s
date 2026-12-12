@@ -1,0 +1,1067 @@
+{
+  "updated": "2026-12-12T12:14:36.270736",
+  "leaderboards": {
+    "LMArena": [],
+    "Artificial Analysis": [
+      {
+        "rank": 1,
+        "model": "Image 21: Anthropic",
+        "score": "42.1",
+        "org": "$26.54",
+        "url": "https://artificialanalysis.ai/img/logos/anthropic.svg?dpl=dpl_57XhqqA2ZVksAMkg5e8u1zHxPeKR",
+        "votes": "",
+        "price": "243.33",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 2,
+        "model": "Image 22: OpenAI",
+        "score": "12.5",
+        "org": "$6.13",
+        "url": "https://artificialanalysis.ai/img/logos/openai.svg?dpl=dpl_57XhqqA2ZVksAMkg5e8u1zHxPeKR",
+        "votes": "",
+        "price": "93.76",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 3,
+        "model": "Image 23: Google",
+        "score": "20.7",
+        "org": "$6.44",
+        "url": "https://artificialanalysis.ai/img/logos/google.svg?dpl=dpl_57XhqqA2ZVksAMkg5e8u1zHxPeKR",
+        "votes": "",
+        "price": "54.54",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 4,
+        "model": "Image 24: Google",
+        "score": "25.6",
+        "org": "$7.76",
+        "url": "https://artificialanalysis.ai/img/logos/google.svg?dpl=dpl_57XhqqA2ZVksAMkg5e8u1zHxPeKR",
+        "votes": "",
+        "price": "63.95",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 5,
+        "model": "Image 25: Anthropic",
+        "score": "24.8",
+        "org": "$10.04",
+        "url": "https://artificialanalysis.ai/img/logos/anthropic.svg?dpl=dpl_57XhqqA2ZVksAMkg5e8u1zHxPeKR",
+        "votes": "",
+        "price": "350.86",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 6,
+        "model": "Image 26: OpenAI",
+        "score": "12.2",
+        "org": "$1.01",
+        "url": "https://artificialanalysis.ai/img/logos/openai.svg?dpl=dpl_57XhqqA2ZVksAMkg5e8u1zHxPeKR",
+        "votes": "",
+        "price": "128.38",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 7,
+        "model": "Image 27: Anthropic",
+        "score": "32.4",
+        "org": "$10.02",
+        "url": "https://artificialanalysis.ai/img/logos/anthropic.svg?dpl=dpl_57XhqqA2ZVksAMkg5e8u1zHxPeKR",
+        "votes": "",
+        "price": "264.84",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 8,
+        "model": "Image 28: Google",
+        "score": "13.6",
+        "org": "$3.16",
+        "url": "https://artificialanalysis.ai/img/logos/google.svg?dpl=dpl_57XhqqA2ZVksAMkg5e8u1zHxPeKR",
+        "votes": "",
+        "price": "40.62",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 9,
+        "model": "Image 29: OpenAI",
+        "score": "16.1",
+        "org": "$0.96",
+        "url": "https://artificialanalysis.ai/img/logos/openai.svg?dpl=dpl_57XhqqA2ZVksAMkg5e8u1zHxPeKR",
+        "votes": "",
+        "price": "185.02",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 10,
+        "model": "Image 30: Google",
+        "score": "32.5",
+        "org": "$7.06",
+        "url": "https://artificialanalysis.ai/img/logos/google.svg?dpl=dpl_57XhqqA2ZVksAMkg5e8u1zHxPeKR",
+        "votes": "",
+        "price": "40.08",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      }
+    ],
+    "LiveBench": [
+      {
+        "rank": 1,
+        "model": "Gemini 4 Neon",
+        "score": "87.4",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$2.654",
+        "context": "",
+        "category_scores": {
+          "reasoning": "82.6",
+          "coding": "81.5",
+          "agentic": "89.7",
+          "math": "95.6",
+          "data": "85.3",
+          "language": "94.5",
+          "instruct": "89.6"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 2,
+        "model": "GPT-6.3 Astra",
+        "score": "85.0",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$2.757",
+        "context": "",
+        "category_scores": {
+          "reasoning": "74.4",
+          "coding": "84.3",
+          "agentic": "89.1",
+          "math": "96.6",
+          "data": "82.9",
+          "language": "86.8",
+          "instruct": "90.1"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 3,
+        "model": "Claude Fable 5.2 (xhigh)",
+        "score": "84.9",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$9.850",
+        "context": "",
+        "category_scores": {
+          "reasoning": "82.9",
+          "coding": "85.1",
+          "agentic": "79.2",
+          "math": "86.9",
+          "data": "81.5",
+          "language": "94.5",
+          "instruct": "88.8"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 4,
+        "model": "GPT-6.2 Astra",
+        "score": "84.9",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$1.941",
+        "context": "",
+        "category_scores": {
+          "reasoning": "70.8",
+          "coding": "82.8",
+          "agentic": "91.9",
+          "math": "93.0",
+          "data": "84.1",
+          "language": "91.5",
+          "instruct": "91.6"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 5,
+        "model": "GPT-6 Astra",
+        "score": "84.3",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$5.330",
+        "context": "",
+        "category_scores": {
+          "reasoning": "74.7",
+          "coding": "80.0",
+          "agentic": "87.5",
+          "math": "91.3",
+          "data": "83.0",
+          "language": "90.6",
+          "instruct": "92.7"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 6,
+        "model": "Claude Fable 5.1",
+        "score": "84.0",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$8.364",
+        "context": "",
+        "category_scores": {
+          "reasoning": "74.2",
+          "coding": "81.6",
+          "agentic": "89.7",
+          "math": "89.8",
+          "data": "80.3",
+          "language": "88.5",
+          "instruct": "91.7"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 7,
+        "model": "Claude Opus 5.5",
+        "score": "83.4",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$6.723",
+        "context": "",
+        "category_scores": {
+          "reasoning": "72.8",
+          "coding": "83.3",
+          "agentic": "87.1",
+          "math": "88.4",
+          "data": "80.3",
+          "language": "88.9",
+          "instruct": "92.2"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 8,
+        "model": "Gemini 4 Carbon",
+        "score": "83.3",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$4.057",
+        "context": "",
+        "category_scores": {
+          "reasoning": "71.8",
+          "coding": "80.2",
+          "agentic": "91.0",
+          "math": "80.0",
+          "data": "86.5",
+          "language": "92.5",
+          "instruct": "90.6"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 9,
+        "model": "GPT-6.1 Sol",
+        "score": "81.2",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$0.825",
+        "context": "",
+        "category_scores": {
+          "reasoning": "64.7",
+          "coding": "79.6",
+          "agentic": "82.1",
+          "math": "93.3",
+          "data": "82.7",
+          "language": "90.0",
+          "instruct": "92.6"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 10,
+        "model": "GPT-6.2 Sol",
+        "score": "80.3",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$0.523",
+        "context": "",
+        "category_scores": {
+          "reasoning": "63.6",
+          "coding": "80.0",
+          "agentic": "83.7",
+          "math": "88.2",
+          "data": "81.1",
+          "language": "90.1",
+          "instruct": "90.6"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      }
+    ],
+    "Open LLM Leaderboard": [
+      {
+        "rank": 1,
+        "model": "CombinHorizon/zetasepic-abliteratedV2-Qwen2.5-32B-Inst-BaseMerge-TIES  📑",
+        "score": "46.8",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/CombinHorizon/zetasepic-abliteratedV2-Qwen2.5-32B-Inst-BaseMerge-TIES  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 32.764,
+        "license": "apache-2.0",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 2,
+        "model": "CombinHorizon/huihui-ai-abliterated-Qwen2.5-32B-Inst-BaseMerge-TIES  📑",
+        "score": "45.7",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/CombinHorizon/huihui-ai-abliterated-Qwen2.5-32B-Inst-BaseMerge-TIES  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 32.764,
+        "license": "apache-2.0",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 3,
+        "model": "EVA-UNIT-01/EVA-Qwen2.5-72B-v0.2  📑",
+        "score": "44.2",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/EVA-UNIT-01/EVA-Qwen2.5-72B-v0.2  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 72.706,
+        "license": "other",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 4,
+        "model": "Aryanne/QwentileSwap  📑",
+        "score": "43.9",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/Aryanne/QwentileSwap  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 32.764,
+        "license": "apache-2.0",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 5,
+        "model": "Cran-May/tempmotacilla-cinerea-0308  📑",
+        "score": "43.6",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/Cran-May/tempmotacilla-cinerea-0308  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 14.766,
+        "license": "",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 6,
+        "model": "Daemontatox/Llama3.3-70B-CogniLink  📑",
+        "score": "42.8",
+        "org": "LlamaForCausalLM",
+        "url": "https://huggingface.co/Daemontatox/Llama3.3-70B-CogniLink  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 70.554,
+        "license": "apache-2.0",
+        "arch": "LlamaForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 7,
+        "model": "BenevolenceMessiah/Qwen2.5-72B-2x-Instruct-TIES-v1.0  📑",
+        "score": "42.3",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/BenevolenceMessiah/Qwen2.5-72B-2x-Instruct-TIES-v1.0  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 72.7,
+        "license": "",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 8,
+        "model": "1024m/QWEN-14B-B100  📑",
+        "score": "41.9",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/1024m/QWEN-14B-B100  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 14.77,
+        "license": "apache-2.0",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 9,
+        "model": "CombinHorizon/Josiefied-abliteratedV4-Qwen2.5-14B-Inst-BaseMerge-TIES  📑",
+        "score": "41.8",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/CombinHorizon/Josiefied-abliteratedV4-Qwen2.5-14B-Inst-BaseMerge-TIES  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 14.77,
+        "license": "apache-2.0",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 10,
+        "model": "CombinHorizon/huihui-ai-abliteratedV2-Qwen2.5-14B-Inst-BaseMerge-TIES  📑",
+        "score": "41.5",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/CombinHorizon/huihui-ai-abliteratedV2-Qwen2.5-14B-Inst-BaseMerge-TIES  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 14.77,
+        "license": "apache-2.0",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      }
+    ],
+    "OpenCompass 司南": [
+      {
+        "rank": 1,
+        "model": "Kimi K3.1 Pro (max)",
+        "score": "3T",
+        "org": "Moonshot AI",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "78.47",
+          "knowledge": "72",
+          "reasoning": "80",
+          "math": "87.5",
+          "coding": "75.86",
+          "agent": "82.93"
+        },
+        "params": "2026/10/28",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 2,
+        "model": "Claude Opus 5.5 (max)",
+        "score": "-",
+        "org": "Anthropic",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "78.25",
+          "knowledge": "80",
+          "reasoning": "75",
+          "math": "84.62",
+          "coding": "72.41",
+          "agent": "85.37"
+        },
+        "params": "2026/10/23",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 3,
+        "model": "GPT-6.2 Astra (max)",
+        "score": "-",
+        "org": "OpenAI",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "76.01",
+          "knowledge": "78",
+          "reasoning": "82.5",
+          "math": "82.5",
+          "coding": "65.52",
+          "agent": "77.14"
+        },
+        "params": "2026/11/19",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 4,
+        "model": "Claude Sonnet 5.5 (max)",
+        "score": "-",
+        "org": "Anthropic",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "75.56",
+          "knowledge": "76",
+          "reasoning": "80",
+          "math": "79.49",
+          "coding": "71.43",
+          "agent": "85.37"
+        },
+        "params": "2026/10/23",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 5,
+        "model": "GPT-6.1 Sol (max)",
+        "score": "-",
+        "org": "OpenAI",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "75.19",
+          "knowledge": "78",
+          "reasoning": "85",
+          "math": "77.5",
+          "coding": "69.23",
+          "agent": "73.68"
+        },
+        "params": "2026/10/23",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 6,
+        "model": "GPT-6 Astra (max)",
+        "score": "-",
+        "org": "OpenAI",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "74.3",
+          "knowledge": "72",
+          "reasoning": "80",
+          "math": "82.5",
+          "coding": "62.07",
+          "agent": "80.49"
+        },
+        "params": "2026/10/23",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 7,
+        "model": "Gemini 4 Argon (high)",
+        "score": "-",
+        "org": "Google DeepMind",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "72.52",
+          "knowledge": "66",
+          "reasoning": "67.5",
+          "math": "80",
+          "coding": "79.31",
+          "agent": "80.49"
+        },
+        "params": "2026/10/23",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 8,
+        "model": "Qwen4-Max (xhigh)",
+        "score": "2.4T",
+        "org": "Alibaba",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "71.82",
+          "knowledge": "64",
+          "reasoning": "67.5",
+          "math": "77.5",
+          "coding": "75.86",
+          "agent": "78.05"
+        },
+        "params": "2026/11/17",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 9,
+        "model": "Doubao-Seed-2.1-Pro-0915 (high)",
+        "score": "-",
+        "org": "ByteDance",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "71.8",
+          "knowledge": "72",
+          "reasoning": "72.5",
+          "math": "77.5",
+          "coding": "65.52",
+          "agent": "78.05"
+        },
+        "params": "2026/10/23",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 10,
+        "model": "Qwen3.8-Max (xhigh)",
+        "score": "2.4T",
+        "org": "Alibaba",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "71.74",
+          "knowledge": "78",
+          "reasoning": "72.5",
+          "math": "77.5",
+          "coding": "65.52",
+          "agent": "78.05"
+        },
+        "params": "2026/10/23",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      }
+    ]
+  },
+  "news": [
+    {
+      "title": "Evaluating a Beam 2.0 Pre-RL Checkpoint",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-12",
+      "summary": ""
+    },
+    {
+      "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-12",
+      "summary": ""
+    },
+    {
+      "title": "Nex N3-Flash-Preview (max)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-12",
+      "summary": ""
+    },
+    {
+      "title": "Beam 2.0 (Pre-RL Checkpoint)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-12",
+      "summary": ""
+    },
+    {
+      "title": "GPT-6.3 Astra (Max)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-12",
+      "summary": ""
+    },
+    {
+      "title": "GPT-6.3 Astra (Low)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-12",
+      "summary": ""
+    },
+    {
+      "title": "GPT-6.3 Astra (Medium)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-12",
+      "summary": ""
+    },
+    {
+      "title": "GPT-6.3 Astra (High)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-12",
+      "summary": ""
+    },
+    {
+      "title": "GPT-6.3 Astra (Xhigh)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-12",
+      "summary": ""
+    },
+    {
+      "title": "GPT-6.3 Astra (Persistent)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-12",
+      "summary": ""
+    },
+    {
+      "title": "The Artificial Analysis Diarization Index: ranking Speech to Text APIs on who said each word",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-12",
+      "summary": ""
+    },
+    {
+      "title": "Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-12",
+      "summary": ""
+    },
+    {
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-11",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies.&#160; That’s the hope of&#8230;"
+    },
+    {
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-11",
+      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid&#8230;"
+    },
+    {
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-10",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,&#8230;"
+    },
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-09",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks&#8230;"
+    },
+    {
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-09",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into&#8230;"
+    },
+    {
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "source": "The Verge AI",
+      "published": "2026-12-12",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet [&#8230;]"
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge AI",
+      "published": "2026-12-11",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major [&#8230;]"
+    },
+    {
+      "title": "Meta’s Muse Charm is a little too cute",
+      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "source": "The Verge AI",
+      "published": "2026-12-11",
+      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't [&#8230;]"
+    },
+    {
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "source": "The Verge AI",
+      "published": "2026-12-11",
+      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at [&#8230;]"
+    },
+    {
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "source": "The Verge AI",
+      "published": "2026-12-11",
+      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. [&#8230;]"
+    },
+    {
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source": "The Verge AI",
+      "published": "2026-12-10",
+      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [&#8230;]"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge AI",
+      "published": "2026-12-10",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [&#8230;]"
+    },
+    {
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "source": "The Verge AI",
+      "published": "2026-12-10",
+      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new [&#8230;]"
+    },
+    {
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "source": "量子位",
+      "published": "2026-12-11",
+      "summary": "两款语音模型，一并放送"
+    },
+    {
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "source": "量子位",
+      "published": "2026-12-11",
+      "summary": "SenseNova Realita"
+    },
+    {
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "url": "https://www.qbitai.com/2026/12/516558.html",
+      "source": "量子位",
+      "published": "2026-12-11",
+      "summary": "“部分前沿研究能力超出预期”"
+    },
+    {
+      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "url": "https://www.qbitai.com/2026/12/516554.html",
+      "source": "量子位",
+      "published": "2026-12-11",
+      "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》"
+    },
+    {
+      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+      "url": "https://www.qbitai.com/2026/12/516549.html",
+      "source": "量子位",
+      "published": "2026-12-11",
+      "summary": "攻坚整机推理、端云协同与内生安全三道关"
+    },
+    {
+      "title": "刚刚，OpenAI被曝解散了数学团队",
+      "url": "https://www.qbitai.com/2026/12/516523.html",
+      "source": "量子位",
+      "published": "2026-12-11",
+      "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！"
+    },
+    {
+      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+      "url": "https://www.qbitai.com/2026/12/516515.html",
+      "source": "量子位",
+      "published": "2026-12-11",
+      "summary": "接入1.5万插件"
+    },
+    {
+      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
+      "url": "https://www.qbitai.com/2026/12/516501.html",
+      "source": "量子位",
+      "published": "2026-12-11",
+      "summary": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域"
+    },
+    {
+      "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
+      "url": "https://www.qbitai.com/2026/12/516470.html",
+      "source": "量子位",
+      "published": "2026-12-11",
+      "summary": "全系标配3颗激光雷达+英伟达Thor"
+    },
+    {
+      "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516452.html",
+      "source": "量子位",
+      "published": "2026-12-11",
+      "summary": "通用智能正在从屏幕走向物理世界"
+    },
+    {
+      "title": "商务部约谈通用汽车等美国车企：就网联汽车安全法案表明立场，提醒不要做有损中美经贸关系稳定的事",
+      "url": "https://www.ithome.com/1/041/026.htm",
+      "source": "IT之家 AI",
+      "published": "2026-12-12",
+      "summary": "<p>IT之家 12 月 12 日消息，商务部新闻发言人今日就约谈通用汽车等美国车企有关问题答记者问。</p><p>发言人确认，商务部近日约谈了通用汽车等美国车企，了解《2026 年网联汽车安全法案》具体情况，并提醒有关企业不要做有损中美经贸关系稳定的事，共同维护全球汽车产业链供应链稳定。</p><p>他表示，长期以来中国政府欢迎美国车企来华投资兴业，致力于提供稳定、公平和可预期的营商环境，使外国企业在华与中国企业、中国产品开展公平公正竞争。中方信守承诺、履行世贸组织规则。</p><p>发言人指出，美国近年来保护主义大行其道，对中国汽车加征高额关税、限制参加政府采购、出台歧视性补贴政策、限制网联车软硬件及整车在美国使用。</p><p>现在美方又以所谓安全风险等为由，加快推动《2026 年网联汽车安全法案》，拟限制中国网联汽车及相关软硬件在美进口、生产和销售，中方对此高度关注、坚决反对。</p><p>发言人提到，部分企业既在中美汽车合作中受益，又作出不利于汽车领域合作的表态。中方敦促美方尊重市场经济规律，停止泛化国家安全概念，停止将经贸问题政治化、武器化。中方将密切关注事态后续发展，必要时将采取措施坚决维护中国企业正当合法权益。</p><p>IT之家附原文如下：</p><blockquote><p>问：有消息人士表示，商务部近期约谈了通用汽车等美国车企，能否介绍有关情况？</p><p>答：长期以来，中国政府欢迎美国车企来华投资兴业，并致力于提供稳定、公平和可预期的营商环境，使得所有外国企业能够在华与中国企业、中国产品开展公平、公正的竞争。中方信守承诺、履行世贸组织规则，所付出的行动有目共睹。</p><p>反观美国，近年来保护主义大行其道，对中国汽车加征高额关税、限制参加政府采购、出台歧视性补贴政策、限制网联车软硬件及整车在美国使用，现在又以所谓安全风险等为由，加快推动《2026 年网联汽车安全法案》，拟限制中国网联汽车及相关软硬件在美进口、生产和销售。中方对此高度关注，坚决反对。</p><p>部分企业既在中美汽车合作中受益，又作出不利于汽车领域合作的表态。近日，商务部约谈了通用汽车等美国车企，了解相关法案具体情况，提醒有关企业不要做有损中美经贸关系稳定的事，共同维护全球汽车产业链供应链稳定。</p><p>中方敦促美方尊重市场经济规律，停止泛化国家安全概念，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将密切关注事态后续发展，必要时将采取措施坚决维护中国企业正当合法权益。</p></blockquote>"
+    },
+    {
+      "title": "工程师让 AI 接管账号 48 小时：交友匹配 49 次，仅两名女性识破",
+      "url": "https://www.ithome.com/1/041/023.htm",
+      "source": "IT之家 AI",
+      "published": "2026-12-12",
+      "summary": "<p>IT之家 12 月 12 日消息，据《商业内幕》今日报道，爱尔兰都柏林一名科技公司软件工程师 Maahir Sharma 让 AI 智能体接管自己的 Hinge 交友软件账号连续 48 小时，期间由 AI 自动浏览用户资料、选择匹配对象并发送消息，最终成功获得 49 次匹配，向 20 多名女性发出约会邀请，其中 6 人同意赴约。</p><p>不过，这场实验也暴露出 AI 代聊的问题：有两名女性直接指出其聊天方式像 ChatGPT，还有一次 AI 搞混了两名匹配对象的聊天记录。</p><p>Sharma 表示，自己过去每天需要花费两到三个小时浏览交友软件资料、判断是否右滑，而他认为这类重复性工作适合交给 AI 处理。在他看来，AI 已经越来越擅长理解用户的性格和择偶偏好。</p><p>他使用 Anthropic Opus 5.5 和 Cursor 开发了配套软件，将笔记本电脑连接到一部备用 Android 手机，让 AI 智能体能够直接查看和操作手机中的 Hinge 应用（实际负责执行任务的模型为 GLM-5.3-Flash）。</p><p>在正式运行前，Sharma 向 AI 提供了自己的择偶偏好，包括不能接受的条件、兴趣爱好以及过去使用过的开场白。他本人喜欢徒步旅行，因此要求 AI 优先关注个人资料中包含户外活动照片的女性，并留意他认为符合审美的穿衣风格。</p><p>根据 Sharma 介绍，在这次为期两天的实验中，AI 智能体累计右滑约 377 个人，获得 49 次匹配，匹配率约为 13%，高于他自己平时约 6% 至 8% 的匹配率。</p><p>回顾此次实验的结果，Sharma 估计其中约有 60%～70% 是自己也会主动选择的对象。他认为，AI 在开启对话方面甚至比自己更擅长，尤其是在讨论一些自己并不熟悉的话题时，AI 能够根据对方资料生成更有针对性的消息，这可能也是匹配率高的原因之一。</p><p>不过，AI 在实际聊天中也出现了不少问题。Sharma 原本要求智能体先通过 3～5 轮交流建立熟悉感，再提出线下约会邀请，但 AI 经常过早推进。</p><p>有一名女性刚刚发送第一条消息，AI 就直接提出一起喝酒。对方对此回应称：“直接见面吗？不先问问我来自哪里、做什么工作？”</p><p>Sharma 认为，这反映出 AI 智能体的一个典型问题：当用户设定明确目标时，智能体可能会过度优化目标本身，而忽略实现目标所需要的过程。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/320ff690-9b5a-4bee-ac97-7dee892959ed.jpg\" /></p><p>另一次更明显的失误发生在 AI 同时与多名女性交流时。此前，一名匹配对象向 AI 推荐了网络漫画《I Love Yoo》，但 AI 随后把这段对话记忆错误地用在了另一名女性身上，向对方发送了“我们昨天才匹配，你今天就已经在说 I love yoo 了”这样的消息。</p><p>随后，对方发送了一个翻白眼表情，并表示自己“感觉像是在精神病院里匹配到了一个病人”。AI 并没有乖乖承认自己认错人，反而继续回应：“如果真和病人去喝咖啡，这会不会成为一段很疯狂的故事？”</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/6cca8b14-51a3-4f85-8197-7210ea018e37.jpg\" /></p><p>此外，还有两名女性直接质疑 AI 的消息听起来像 ChatGPT。其中一人询问：“为什么你的聊天消息听起来这么像 ChatGPT？”AI 邀请对方下周一起喝咖啡，以证明自己是真人，并将这次见面戏称为一次“人机验证式约会”。</p><p>Sharma 并没有真正与这些表示愿意约会的女性见面，也没有告知她们此前一直在与 AI 交流。他表示，随着匹配数量增加，自己逐渐意识到实验规模可能有些失控，尤其是在获得约 50～60 次匹配之后，开始对这种做法感到不安。</p><p>值得注意的是，Hinge 明确禁止用户使用自动右滑工具、机器人、爬虫或任何自动化软件。Hinge 于 2026 年 12 月 10 日更新的官方说明指出，使用未经授权的自动化工具可能导致账号被封禁。</p><p>Sharma 于 2026 年 11 月在印度旅行期间进行了这次实验。虽然他常住都柏林，但选择在国外测试，是为了避免 AI 出现失控情况后，自己在现实生活中意外遇到这些匹配对象。他希望进一步改进智能体，让其能够在约会前向自己汇总双方此前的聊天内容，帮助自己了解对方已经谈过的话题。</p><p>对于未来是否会告诉约会对象，自己此前使用 AI 代为聊天，Sharma 表示会视具体情况而定。他认为，如果对方也更倾向于在线下认识彼此，可能会理解自己将交友初期的一些繁琐工作交给 AI 处理。</p><p>他还设想，未来双方都可以使用各自的 AI 智能体筛选潜在约会对象，由 AI 先完成初步沟通，再由真人决定是否进一步发展关系。</p><p>这一设想也与 Hinge 前 CEO 贾斯汀 · 麦克劳德（Justin McLeod）的观点有所呼应。麦克劳德曾表示，AI 可能在未来 3～5 年内让传统的大规模滑动筛选交友方式逐渐过时。不过，他在 2025 年 12 月离开 Hinge，并创办了由 Match Group 支持的 AI 配对软件 Overtone。</p>"
+    },
+    {
+      "title": "Docker 首席产品官、纳德拉前顾问维洛索指责微软借 AI 安全计划打压开放权重模型",
+      "url": "https://www.ithome.com/1/041/022.htm",
+      "source": "IT之家 AI",
+      "published": "2026-12-12",
+      "summary": "<p>IT之家 12 月 12 日消息，据 Windows Latest 报道，曾在微软工作 15 年、并担任过 CEO 萨提亚 · 纳德拉（Satya Nadella）顾问的马特 · 维洛索（Mat Velloso）近日公开指责微软，<strong>称其正借“AI 安全计划”之名打压开放权重模型</strong>。维洛索直言，微软之所以欢迎这类模型，前提仅仅是它们“永远强不到能与闭源模型竞争”。</p><p>IT之家注意到，这场风波的导火索，源于微软近期力推的 AI 安全议程及美国国会正在审议的一项相关法案。该法案要求像 Hugging Face 和微软旗下的 GitHub 等平台，必须对下载特定“开放权重”模型的人员进行登记注册；<strong>而微软自身的新计划则进一步要求云服务提供商核实强大 AI 模型的具体使用者</strong>。</p><p>12 月 8 日，微软总裁布拉德 · 史密斯（Brad Smith）发表了题为《AI 安全刻不容缓（AI safety can’t wait）》的文章，呼吁美国国会在 2027 年上半年通过 AI 安全立法。引爆开源开发者愤怒的主要是以下表态：</p><ul class=\" list-paddingleft-2\"><li><p>至少在目前阶段，规模较小的开放模型将不受此要求限制。</p></li><li><p>史密斯表示：“鉴于其（开源模型）开放特性，从技术上讲，我们无法将模型本身的‘护栏’（安全限制）固定在某个状态；但我们可以在这些模型外围构建安全防护，例如在云服务提供商层面或针对关键应用类别，实施‘了解你的客户’（KYC）要求。”</p></li></ul><p>这意味着，未达到“真正前沿”水平的开放权重模型或许能暂时豁免，但一旦要在云端运行功能强大的模型，使用者就可能需要先经过身份验证。值得注意的是，<strong>微软自身就拥有全球最大的云服务平台之一 Azure，而史密斯也在文中明确表示：“微软已准备好在其中发挥相应作用</strong>。”</p><p>面对微软的这一立场，现任 Docker 首席产品官的维洛索通过回顾微软过去与开放技术的博弈史来佐证自己的判断 —— 从经典的“拥抱、扩展、消灭”战略，到前 CEO 史蒂夫 · 鲍尔默（Steve Ballmer）曾将 Linux 斥为“癌症”。</p><p>此外，耐人寻味的一点在于，如今主导推动这一 AI 安全议程的布拉德 · 史密斯，正是 2007 年向《财富》杂志声称包括 Linux 在内的开源软件侵犯了微软 235 项专利的高管之一。</p>"
+    },
+    {
+      "title": "消息称华为鸿蒙电脑侧载能力已开放",
+      "url": "https://www.ithome.com/1/041/010.htm",
+      "source": "IT之家 AI",
+      "published": "2026-12-12",
+      "summary": "<p>IT之家 12 月 12 日消息，据博主 @Adak封狼居胥 分享，<strong>鸿蒙电脑侧载能力已开放</strong>。</p><blockquote><p>鸿蒙电脑已升级至 HarmonyOS 7.0.0.130 SP9 及以上版本，同时确保应用市场 App 版本已升级至最新版本后，在系统设置 &gt; 隐私和安全 &gt; 高级 &gt; <strong>打开“允许来自非应用市场的应用”开关</strong>，<strong>便可使用应用包本地安装能力</strong>。</p></blockquote><p>博主称，目前仅支持安装在开发者联盟完成认证并使用 DeveloperID 证书进行开发的“鸿蒙电脑应用”（.app 格式），Developer ID 证书目前为受限开放，<strong>如需体验可向 HarmonyOS 开发者中心公邮申请</strong>。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/3568f89b-5586-4206-9f25-e398d53f4ba9.jpg?x-bce-process=image/format,f_auto\" /></p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/ed7dad35-383f-403f-accf-3379239fa5de.jpg?x-bce-process=image/format,f_auto\" /></p><p style=\"text-align: left;\">据IT之家此前报道，11 月 5 日，在 2026 鸿蒙办公产业峰会上，华为终端 BG 平板与 PC 产品线总裁朱懂东官宣，<strong>华为鸿蒙电脑将在今年内支持侧载，开放本地安装应用</strong>。</p><p style=\"text-align: left;\">朱懂东表示，开放侧载并不是简单地去做一个安装入口，<strong>而是在安全可控的前提下，让用户拥有更加灵活的应用安装选择</strong>，让开发者们也可以实现多场景的高效分发，持续地激活鸿蒙办公生态。</p><p><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p>《<a href=\"https://www.ithome.com/1/022/741.htm\" target=\"_blank\">华为鸿蒙电脑官宣年内支持侧载，开放本地安装应用</a>》</p></li></ul>"
+    },
+    {
+      "title": "Meta 与英伟达把 Muse Spark Open 模型预训练提速 4 倍，其中一半来自软件优化",
+      "url": "https://www.ithome.com/1/040/991.htm",
+      "source": "IT之家 AI",
+      "published": "2026-12-12",
+      "summary": "<p>IT之家 12 月 12 日消息，据 PyTorch 官方博客昨日更新，Meta 的 PyTorch 团队与英伟达联合优化 TorchTitan 训练栈后，在 NVIDIA Vera Rubin NVL72 上，将基于 Muse Spark Open 预训练建模的工作负载相比最初的 NVIDIA GB300 NVL72 基线加速了 4 倍。</p><p style=\"text-align: center;\"><img alt=\"图片 3\" class=\"nowebp\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/b6d32540-76d4-431b-8597-6b01cf0bb6b2.png\" /></p><p>团队的测试规模是配备 64 个 GPU 的单个机架、32000 序列长度、每步约 210 万个 token、8160 亿参数的混合专家（MoE）模型，在优化后的运行中使用强制平衡专家路由，在初始基线中使用学习路由，通过短时间基准运行测量稳态吞吐量，最终得到了如下的测试数据。</p><p style=\"text-align: center;\"><img alt=\"图片 2\" class=\"nowebp\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/5b639e79-3b6d-4262-a52d-3c6c7d8816de.jpg\" /></p><p style=\"text-align: center;\"><img alt=\"图片 1\" class=\"nowebp\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/401e171e-a631-4ead-b959-c4f4dc271fd8.jpg\" /></p><p>Meta 与英伟达先在 GB300 硬件上的初始 MXFP8 基线做软件协同优化，就在原设备上获得了翻倍的吞吐量，11 月 19 日在 MXFP8 性能测试中测得每 GPU 每秒 5166 个 token，在 BF16 测试中测得每 GPU 每秒 3869 个 token；此后又在 Vera Rubin NVL72 上做进一步优化，最终让吞吐量再次翻倍，11 月 19 日在 MXFP8 性能测试中测得每 GPU 每秒 9754 token，在 BF16 测试中测得每 GPU 每秒 6450 个 token。这些仍然是早期数据，他们此后将继续进行优化。</p><p>此外，团队还展示了 Dist-MoE 的微基准测试，证明 Vera Rubin 在计算、内存和通信方面优于 GB300。团队使用专家宽度 6,144・平衡路由・每 GPU 2,048 个 token 为测试基准，结果如下：</p><p style=\"text-align: center;\"><img alt=\"图片 5\" class=\"nowebp\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/888c74d8-3f00-4ef6-9e6b-7f160a7ed481.png\" /></p><figcaption>训练基准（NVL72 上 64 个 GPU）</figcaption><p style=\"text-align: center;\"><img alt=\"图片 6\" class=\"nowebp\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/1c17ae51-0dbc-4395-b715-3e36e2de29ba.png\" /></p><figcaption>推理基准（NVL72 上 16 GPU）</figcaption><p>NVIDIA GB300 NVL72 和 Vera Rubin NVL72 均针对混合专家模型设计。它们将快速低精度计算与高带宽 NVLink 连接相结合，而这正好是混合专家模型训练最需要的东西：前者为每个 token 所选专家提供高效计算，后者驱动 token 在分布于不同 GPU 上的专家之间快速移动。而 Vera Rubin NVL72 的 NVLink 6 的全对全带宽与 NVLink-C2C 的 CPU-GPU 高带宽链路则成为了 TorchTitan 优化利用的硬件特性。</p><p>TorchTitan 针对上述的硬件特性，对 Muse Spark Open 的训练进行了协同优化：</p><ul class=\" list-paddingleft-2\"><li><p>其一，利用参数分片，让每张卡只存一部分权重，上下文并行把长序列切开分给多卡，专家并行把 64 张卡分配给不同的专家子网络；</p></li><li><p>其二，优化混合专家架构中的动态路由，token 得以迅速且准确地定位自己该去的专家，无丢弃无等空位，通信与计算由同一个核完成；</p></li><li><p>其三，把前向的中间结果与优化器状态挪到 CPU 内存，而不是只留在显存中，靠 NVLink-C2C 这条 CPU 与 GPU 间的高带宽通道来通信，这让单机架塞入 8160 亿参数成为了可能。</p></li></ul><p>上述 PyTorch 与 TorchTitan 的改动已经合入上游，IT之家附上官方的 Muse Spark Open 816B 基准配方（BF16 与 MXFP8，均为 64 卡 Vera Rubin），以及发布说明链接如下：<br /><span class=\"link-text-start-with-http\">https://github.com/pytorch/torchtitan/pull/6346</span>。</p><p>将来，团队将持续在 Vera Rubin 上扩展 TorchTitan 技术栈，加入可端到端提升大规模训练效率的功能：异步检查点、内核优化，在 MXFP8 注意力训练中保持严格因果性。而在文章发布的同时，团队已经实现了一个保持严格因果性的 MXFP8 核，取得了一定进展。</p>"
+    },
+    {
+      "title": "神牛推出糖果闪光灯 Rainbow Candy：重约 37g、单触点设计，168 元",
+      "url": "https://www.ithome.com/1/040/988.htm",
+      "source": "IT之家 AI",
+      "published": "2026-12-12",
+      "summary": "<p>IT之家 12 月 12 日消息，神牛现已推出糖果闪光灯 Rainbow Candy，<strong>售价 168 元</strong>。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/f78f043c-e23f-43b0-9cf5-ab453d973369.jpg?x-bce-process=image/format,f_auto\" /></p><p>这款产品采用通透糖果配色外壳，有活力粉、元气黄两种颜色可选；机身尺寸为 40.7 × 40.7 × 33mm，净重约 37g；采用单触点设计，适配大多数相机；提供五档功率调节（1/1、1/2、1/4、1/8、1/16）。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/a420b49c-ac25-4a91-a9a7-00d71cf092d1.jpg?x-bce-process=image/format,f_auto\" /></p><p>这款产品内置锂电池，支持 Type-C 充电，全功率闪光次数可达 500 次；回电时间约 2 秒，充电时间约 1 小时 10 分钟。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/b65d8eda-85c4-4138-9638-4d42f71c3c78.jpg?x-bce-process=image/format,f_auto\" /></p><p>IT之家附这款新品主要参数：</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/d4bb2854-dfed-4713-b313-8d45f279b798.jpg?x-bce-process=image/format,f_auto\" /></p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/mOetQvi\" target=\"_blank\"><span class=\"card main-site\"><span class=\"card-logo\"><img src=\"https://img14.360buyimg.com/pop/jfs/t1/603477/2/476/82854/6b176e52F1da3cf96/00835a05a02a0ec9.jpg\" /></span><span class=\"card-info\"><span class=\"card-title\"><span class=\"mall-data\">京东</span><span class=\"card-name\">神牛糖果闪光灯 Rainbow Candy</span></span><span class=\"card-abstract\"></span><span class=\"card-controls\"><span class=\"price\">168 元</span><span class=\"card-btn-deep\">直达链接</span></span></span></span></a></dir>"
+    },
+    {
+      "title": "影石官宣 Insta360 X6 哈利波特联名限定版全景相机，12 月 17 日发布",
+      "url": "https://www.ithome.com/1/040/986.htm",
+      "source": "IT之家 AI",
+      "published": "2026-12-12",
+      "summary": "<p>IT之家 12 月 12 日消息，影石官宣 Insta360 X6 全景相机深度定制重磅联名将于 12 月 17 日 18:00 发布，从官方预热视频看，此次联名对象正是《哈利 · 波特》。</p><p style=\"text-align: center;\"><a class=\"ithome_super_player\" href=\"https://weibo.com/tv/show/1034:5374639157739526?mid=5374639717220879\" target=\"_blank\"><img src=\"https://img.ithome.com/newsuploadfiles/2026/12/79773571-5b48-48b3-908f-a60a6f7f2a41.jpg\" /></a></p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/6bc0a7c8-a757-4476-a271-b2b13dd9e236.png\" /></p><p>IT之家注意到，影石 Insta360 X6 哈利波特联名限定版全景相机此前已在京东上架，宣传语为“魔法永不落幕”，价格暂未公布。</p><p>这款限定版相机已在海外市场推出，机身采用蓝金配色，带有致敬巫师棋的棋盘格图案，以及代表霍格沃茨四大学院的动物徽章。初次开机时可选择四大学院，之后设备关机时便会显示对应学院的专属动画。系统还带有定制图标和充电动画。Insta360 手机应用也加入专属连接动画和《哈利 · 波特》主题水印。</p><p style=\"text-align: center;\"><img class=\"lazy nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/24f085eb-d2b7-4093-b102-c8f1648e9586.jpg\" title=\"影石 Insta360 X6 哈利波特联名限定版全景相机上架，即将发售\" /></p><p>同时，这款相机将随机附赠一根 114 厘米长的魔杖自拍杆，<strong>其造型参考了《哈利 · 波特》中的魔杖</strong>。相机包装盒也经过特别设计，打开时需要拉动标志性的 9¾ 站台拉杆，内部还附有一封霍格沃茨风格的录取通知书和一张带有金色压印的车票。</p><p style=\"text-align: center;\"><img class=\"lazy nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/1bcf0718-190e-47cf-8df6-d0047bdb209e.jpg\" title=\"影石 Insta360 X6 哈利波特联名限定版全景相机上架，即将发售\" /></p><p>此外，该相机可使用咒语进行语音控制，例如说出“复制成双”（Geminio）可以开始录像，说出“冰冻咒”（Immobulus）可以拍照，说出“咒立停”（Finite）会停止录像。</p><p class=\"j_iframe_show ithome-content-placeholder\" style=\"text-align: center;\"></p>"
+    },
+    {
+      "title": "音乐生成模型 ACE Music v1 Flash 开源：可在 8GB 显存硬件上运行，最长 10 分钟",
+      "url": "https://www.ithome.com/1/040/982.htm",
+      "source": "IT之家 AI",
+      "published": "2026-12-12",
+      "summary": "<p>IT之家 12 月 12 日消息，ACE Music 宣布开源音乐生成模型 ACE Music v1 Flash。</p><p>该模型是 ACE Music v1 <strong>专为本地推理训练</strong>的版本，以 Qwen3.5 2B 为基础，将其改造成循环 Transformer，能在本地电脑上以快于播放的速度流式生成整首歌曲。</p><p style=\"text-align: center;\"> </p><ul class=\"medium-size list-paddingleft-2\"><li><p>根据描述和可选的歌词，生成最长 10 分钟的 48 kHz 立体声歌曲，支持 30 种语言演唱，也可以生成纯音乐。</p></li><li><p>RTX 5090 上 4.4 秒、M5 Max 上 10.7 秒就能听到首段音频；一首 3 分 40 秒的歌只需 55 秒就能生成完毕。</p></li><li><p>支持 Apple 芯片、英伟达、AMD、Vulkan 或 CPU，最低可在配备 8 GB 显存的笔记本 GPU 上运行</p></li><li><p>Flash 可以先用 ABC 记谱法写出旋律和和弦，再按用户的修改生成音乐，也能翻唱用户提供的歌曲。</p></li></ul><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/cffc8211-0dd7-4b01-ba27-6c9a4c42691c.png\" /></p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/f349152e-8a82-4ae0-93d3-2cc75282d90b.png\" /></p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/c22bba0d-6759-42e5-8815-b75b5fcd7c7c.png\" /></p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/3e1b60ed-ded1-43a9-8af3-6b654aceff20.png\" /></p><p>IT之家附相关链接：</p><ul class=\"medium-size list-paddingleft-2\"><li><p>GitHub：<a href=\"https://github.com/ACE-Music/ACE-Music-V1-Flash\"><span class=\"link-text-start-with-http\">https://github.com/ACE-Music/ACE-Music-V1-Flash</span></a></p></li><li><p>Hugging Face：<a href=\"https://huggingface.co/ACE-Music/ACE-Music-V1-Flash\"><span class=\"link-text-start-with-http\">https://huggingface.co/ACE-Music/ACE-Music-V1-Flash</span></a></p></li></ul>"
+    }
+  ]
+}
