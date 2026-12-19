@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 大模型测评看板</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; margin:0; background:#f6f7f9; color:#222; line-height:1.6; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 24px 16px 64px; }
+header { text-align:center; padding: 28px 0 12px; }
+h1 { margin:0; font-size:1.8em; }
+.sub { color:#666; font-size:.92em; }
+.nav { text-align:center; margin:8px 0 16px; }
+.nav a { color:#1a73e8; text-decoration:none; font-size:.9em; }
+.nav a:hover { text-decoration:underline; }
+.section { margin-top:28px; }
+.section-title { display:flex; align-items:center; gap:10px; margin:0 0 12px; font-size:1.2em; }
+.table-wrap { overflow-x:auto; background:#fff; border:1px solid #e3e6ea; border-radius:12px; padding:8px 16px; }
+table { border-collapse:collapse; width:100%; font-size:.9em; }
+th, td { padding:9px 10px; text-align:left; border-bottom:1px solid #eef0f3; }
+th { color:#666; font-weight:600; font-size:.85em; }
+.rank { font-weight:700; color:#1a73e8; width:36px; }
+.model { font-weight:600; }
+.model a { color:#1a0dab; text-decoration:none; }
+.model a:hover { text-decoration:underline; }
+.org { display:block; color:#888; font-size:.78em; font-weight:400; }
+.score { font-weight:600; }
+.votes, .price, .ctx { color:#555; font-size:.88em; }
+.empty-cell { color:#999; text-align:center; padding:16px; }
+.table-note { color:#999; font-size:.8em; margin:8px 0 12px; }
+.source-link { color:#1a73e8; text-decoration:none; font-weight:600; }
+.source-link:hover { text-decoration:underline; }
+.tabs { margin-bottom:8px; }
+.tab-bar { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+.tab { background:#fff; border:1px solid #d5dbe2; border-radius:999px; padding:7px 16px; font-size:.88em; cursor:pointer; color:#444; transition:all .15s; }
+.tab:hover { border-color:#1a73e8; color:#1a73e8; }
+.tab.active { background:#1a73e8; border-color:#1a73e8; color:#fff; }
+.tab-count { opacity:.75; font-size:.82em; margin-left:4px; }
+.tab-panel { display:none; }
+.tab-panel.active { display:block; }
+.digest { background:#fff; border:1px solid #e3e6ea; border-radius:12px; padding:20px 24px; margin:20px 0; }
+.digest h2 { margin:0 0 4px; font-size:1.25em; }
+.digest-date { color:#888; font-size:.85em; margin-bottom:16px; }
+.digest-item { border-top:1px solid #eef0f3; padding:14px 0; }
+.digest-item-head { display:flex; align-items:center; gap:10px; margin-bottom:6px; }
+.digest-rank { display:inline-flex; align-items:center; justify-content:center; width:22px; height:22px; border-radius:50%; background:#1a73e8; color:#fff; font-size:.78em; font-weight:700; flex:none; }
+.digest-source { color:#666; font-size:.82em; }
+.digest-title { margin:0 0 6px; font-size:1.02em; line-height:1.45; }
+.digest-title a { color:#1a0dab; text-decoration:none; }
+.digest-title a:hover { text-decoration:underline; }
+.digest-impact, .digest-why { margin:3px 0; color:#333; font-size:.92em; }
+.digest-why { color:#555; }
+.digest-impact strong, .digest-why strong { color:#1a73e8; font-weight:600; margin-right:2px; }
+.digest-trend { border-top:2px solid #eef0f3; margin-top:10px; padding-top:14px; }
+.digest-trend h3 { margin:0 0 6px; font-size:1em; color:#b26a00; }
+.digest-trend p { margin:0; color:#555; font-size:.94em; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:14px; }
+.card { background:#fff; border:1px solid #e3e6ea; border-radius:10px; padding:14px 16px; }
+.card h3 { margin:8px 0 6px; font-size:.98em; }
+.card h3 a { color:#1a0dab; text-decoration:none; }
+.card h3 a:hover { text-decoration:underline; }
+.card-head { display:flex; align-items:center; gap:8px; font-size:.8em; }
+.badge { color:#fff; padding:2px 8px; border-radius:999px; font-size:.72em; font-weight:600; white-space:nowrap; }
+.date { color:#888; }
+.summary { color:#444; font-size:.86em; margin:4px 0; }
+.empty { color:#888; padding:20px; background:#fff; border:1px solid #e3e6ea; border-radius:10px; }
+footer { text-align:center; color:#999; font-size:.8em; margin-top:32px; }
+@media (prefers-color-scheme: dark) {
+  body { background:#14171c; color:#e8eaed; }
+  .table-wrap, .card, .empty, .digest { background:#1e232b; border-color:#2b313b; }
+  th, td { border-bottom-color:#2b313b; }
+  th, .org, .date, .table-note, .votes, .price, .ctx, .digest-date { color:#9aa0a6; }
+  .model a, .card h3 a, .digest-title a { color:#8ab4f8; }
+  .summary, .digest-impact { color:#c9cdd3; }
+  .digest-why, .digest-trend p { color:#c0c4cc; }
+  .digest-item, .digest-trend { border-top-color:#2b313b; }
+  .tab { background:#1e232b; border-color:#2b313b; color:#c9cdd3; }
+  .sub { color:#9aa0a6; }
+  .source-link { color:#8ab4f8; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>📊 AI 大模型测评看板</h1>
+    <div class="sub">四大权威排行榜 · 全文深度分析 · 权威媒体测评新闻</div>
+    <div class="nav"><a href="index.html">← 返回 AI4S 进展看板</a></div>
+  </header>
+
+  
+
+  <section class="section">
+    <h2 class="section-title">🏆 权威基准排行榜（点击标签切换）</h2>
+    <div class="tabs">
+<div class="tab-bar" role="tablist">
+<button class="tab active" data-tab="0" role="tab" aria-selected="true">LMArena <span class="tab-count">0</span></button><button class="tab" data-tab="1" role="tab" aria-selected="false">Artificial Analysis <span class="tab-count">10</span></button><button class="tab" data-tab="2" role="tab" aria-selected="false">LiveBench <span class="tab-count">10</span></button><button class="tab" data-tab="3" role="tab" aria-selected="false">Open LLM Leaderboard <span class="tab-count">10</span></button><button class="tab" data-tab="4" role="tab" aria-selected="false">OpenCompass 司南 <span class="tab-count">0</span></button>
+</div>
+<div class="tab-panel active" id="panel-0" role="tabpanel">
+<div class="table-wrap">
+<table>
+<thead><tr><th>#</th><th>模型</th><th>Score (Elo)</th><th>投票</th><th>价格 $/M</th><th>上下文</th></tr></thead>
+<tbody><tr><td colspan="6" class="empty-cell">暂无数据</td></tr></tbody>
+</table>
+<p class="table-note">数据来源：LMArena Text Arena · 人工盲测 Elo 排行榜 · <a href="https://lmarena.ai/leaderboard/text" target="_blank" rel="noopener" class="source-link">查看原始来源 ↗</a></p>
+</div>
+</div><div class="tab-panel" id="panel-1" role="tabpanel">
+<div class="table-wrap">
+<table>
+<thead><tr><th>#</th><th>模型</th><th>Intelligence Index</th><th>Cost/Task</th></tr></thead>
+<tbody><tr>
+  <td class="rank">1</td>
+  <td class="model"><a href="https://artificialanalysis.ai/img/logos/anthropic.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj" target="_blank" rel="noopener">Image 21: Anthropic</a><span class="org">$32.63</span></td>
+  <td class="score">51.2</td>
+  <td class="price">253.82</td>
+</tr>
+<tr>
+  <td class="rank">2</td>
+  <td class="model"><a href="https://artificialanalysis.ai/img/logos/openai.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj" target="_blank" rel="noopener">Image 22: OpenAI</a><span class="org">$8.06</span></td>
+  <td class="score">16.3</td>
+  <td class="price">151.77</td>
+</tr>
+<tr>
+  <td class="rank">3</td>
+  <td class="model"><a href="https://artificialanalysis.ai/img/logos/google.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj" target="_blank" rel="noopener">Image 23: Google</a><span class="org">$7.52</span></td>
+  <td class="score">20.9</td>
+  <td class="price">52.06</td>
+</tr>
+<tr>
+  <td class="rank">4</td>
+  <td class="model"><a href="https://artificialanalysis.ai/img/logos/anthropic.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj" target="_blank" rel="noopener">Image 24: Anthropic</a><span class="org">$12.22</span></td>
+  <td class="score">28.8</td>
+  <td class="price">356.76</td>
+</tr>
+<tr>
+  <td class="rank">5</td>
+  <td class="model"><a href="https://artificialanalysis.ai/img/logos/google.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj" target="_blank" rel="noopener">Image 25: Google</a><span class="org">$8.80</span></td>
+  <td class="score">25.8</td>
+  <td class="price">64.70</td>
+</tr>
+<tr>
+  <td class="rank">6</td>
+  <td class="model"><a href="https://artificialanalysis.ai/img/logos/google.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj" target="_blank" rel="noopener">Image 26: Google</a><span class="org">$3.80</span></td>
+  <td class="score">10.8</td>
+  <td class="price">25.89</td>
+</tr>
+<tr>
+  <td class="rank">7</td>
+  <td class="model"><a href="https://artificialanalysis.ai/img/logos/openai.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj" target="_blank" rel="noopener">Image 27: OpenAI</a><span class="org">$1.14</span></td>
+  <td class="score">12.0</td>
+  <td class="price">105.36</td>
+</tr>
+<tr>
+  <td class="rank">8</td>
+  <td class="model"><a href="https://artificialanalysis.ai/img/logos/anthropic.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj" target="_blank" rel="noopener">Image 28: Anthropic</a><span class="org">$12.25</span></td>
+  <td class="score">38.9</td>
+  <td class="price">261.49</td>
+</tr>
+<tr>
+  <td class="rank">9</td>
+  <td class="model"><a href="https://artificialanalysis.ai/img/logos/google.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj" target="_blank" rel="noopener">Image 29: Google</a><span class="org">$3.61</span></td>
+  <td class="score">14.4</td>
+  <td class="price">37.33</td>
+</tr>
+<tr>
+  <td class="rank">10</td>
+  <td class="model"><a href="https://artificialanalysis.ai/img/logos/openai.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj" target="_blank" rel="noopener">Image 30: OpenAI</a><span class="org">$1.08</span></td>
+  <td class="score">22.0</td>
+  <td class="price">262.58</td>
+</tr></tbody>
+</table>
+<p class="table-note">数据来源：Artificial Analysis Intelligence Index · <a href="https://artificialanalysis.ai/leaderboards/models" target="_blank" rel="noopener" class="source-link">查看原始来源 ↗</a></p>
+</div>
+</div><div class="tab-panel" id="panel-2" role="tabpanel">
+<div class="table-wrap">
+<table>
+<thead><tr><th>#</th><th>模型</th><th>Overall</th><th>推理</th><th>编码</th><th>数学</th><th>语言</th><th>Cost</th></tr></thead>
+<tbody><tr>
+  <td class="rank">1</td>
+  <td class="model">Gemini 4 Neon</td>
+  <td class="score">85.7</td>
+  <td class="votes">82.6</td>
+  <td class="votes">81.7</td>
+  <td class="votes">95.6</td>
+  <td class="votes">94.5</td>
+  <td class="price">$2.870</td>
+</tr>
+<tr>
+  <td class="rank">2</td>
+  <td class="model">Claude Fable 5.2 (xhigh)</td>
+  <td class="score">85.1</td>
+  <td class="votes">82.9</td>
+  <td class="votes">86.5</td>
+  <td class="votes">86.9</td>
+  <td class="votes">94.5</td>
+  <td class="price">$10.377</td>
+</tr>
+<tr>
+  <td class="rank">3</td>
+  <td class="model">GPT-6.3 Astra</td>
+  <td class="score">85.0</td>
+  <td class="votes">74.4</td>
+  <td class="votes">84.8</td>
+  <td class="votes">96.6</td>
+  <td class="votes">86.8</td>
+  <td class="price">$3.208</td>
+</tr>
+<tr>
+  <td class="rank">4</td>
+  <td class="model">Claude Opus 5.5</td>
+  <td class="score">82.3</td>
+  <td class="votes">72.8</td>
+  <td class="votes">84.5</td>
+  <td class="votes">88.4</td>
+  <td class="votes">88.9</td>
+  <td class="price">$6.994</td>
+</tr>
+<tr>
+  <td class="rank">5</td>
+  <td class="model">Gemini 4 Carbon</td>
+  <td class="score">82.2</td>
+  <td class="votes">71.8</td>
+  <td class="votes">80.8</td>
+  <td class="votes">80.0</td>
+  <td class="votes">92.5</td>
+  <td class="price">$4.310</td>
+</tr>
+<tr>
+  <td class="rank">6</td>
+  <td class="model">Gemini Helium</td>
+  <td class="score">80.9</td>
+  <td class="votes">72.0</td>
+  <td class="votes">76.0</td>
+  <td class="votes">96.1</td>
+  <td class="votes">91.4</td>
+  <td class="price">$1.094</td>
+</tr>
+<tr>
+  <td class="rank">7</td>
+  <td class="model">GPT-6.2 Sol</td>
+  <td class="score">80.0</td>
+  <td class="votes">63.6</td>
+  <td class="votes">83.8</td>
+  <td class="votes">88.2</td>
+  <td class="votes">90.1</td>
+  <td class="price">$0.570</td>
+</tr>
+<tr>
+  <td class="rank">8</td>
+  <td class="model">GPT-6.1 Terra</td>
+  <td class="score">76.9</td>
+  <td class="votes">55.3</td>
+  <td class="votes">81.0</td>
+  <td class="votes">93.1</td>
+  <td class="votes">79.1</td>
+  <td class="price">$0.709</td>
+</tr>
+<tr>
+  <td class="rank">9</td>
+  <td class="model">Gemini 4 Hydrogen</td>
+  <td class="score">75.4</td>
+  <td class="votes">61.8</td>
+  <td class="votes">77.8</td>
+  <td class="votes">77.1</td>
+  <td class="votes">86.8</td>
+  <td class="price">$2.256</td>
+</tr>
+<tr>
+  <td class="rank">10</td>
+  <td class="model">Claude Sonnet 5.5</td>
+  <td class="score">75.4</td>
+  <td class="votes">62.5</td>
+  <td class="votes">81.3</td>
+  <td class="votes">89.3</td>
+  <td class="votes">88.0</td>
+  <td class="price">$6.126</td>
+</tr></tbody>
+</table>
+<p class="table-note">数据来源：LiveBench · 抗污染客观评测 · <a href="https://livebench.ai/" target="_blank" rel="noopener" class="source-link">查看原始来源 ↗</a></p>
+</div>
+</div><div class="tab-panel" id="panel-3" role="tabpanel">
+<div class="table-wrap">
+<table>
+<thead><tr><th>#</th><th>模型</th><th>Average</th><th>参数量</th><th>架构</th></tr></thead>
+<tbody><tr>
+  <td class="rank">1</td>
+  <td class="model"><a href="https://huggingface.co/CombinHorizon/zetasepic-abliteratedV2-Qwen2.5-32B-Inst-BaseMerge-TIES  📑" target="_blank" rel="noopener">CombinHorizon/zetasepic-abliteratedV2-Qwen2.5-32B-Inst-BaseMerge-TIES  📑</a><span class="org">apache-2.0</span></td>
+  <td class="score">46.8</td>
+  <td class="price">32.764B</td>
+  <td class="ctx">Qwen2ForCausalLM</td>
+</tr>
+<tr>
+  <td class="rank">2</td>
+  <td class="model"><a href="https://huggingface.co/CombinHorizon/huihui-ai-abliterated-Qwen2.5-32B-Inst-BaseMerge-TIES  📑" target="_blank" rel="noopener">CombinHorizon/huihui-ai-abliterated-Qwen2.5-32B-Inst-BaseMerge-TIES  📑</a><span class="org">apache-2.0</span></td>
+  <td class="score">45.7</td>
+  <td class="price">32.764B</td>
+  <td class="ctx">Qwen2ForCausalLM</td>
+</tr>
+<tr>
+  <td class="rank">3</td>
+  <td class="model"><a href="https://huggingface.co/EVA-UNIT-01/EVA-Qwen2.5-72B-v0.2  📑" target="_blank" rel="noopener">EVA-UNIT-01/EVA-Qwen2.5-72B-v0.2  📑</a><span class="org">other</span></td>
+  <td class="score">44.2</td>
+  <td class="price">72.706B</td>
+  <td class="ctx">Qwen2ForCausalLM</td>
+</tr>
+<tr>
+  <td class="rank">4</td>
+  <td class="model"><a href="https://huggingface.co/Aryanne/QwentileSwap  📑" target="_blank" rel="noopener">Aryanne/QwentileSwap  📑</a><span class="org">apache-2.0</span></td>
+  <td class="score">43.9</td>
+  <td class="price">32.764B</td>
+  <td class="ctx">Qwen2ForCausalLM</td>
+</tr>
+<tr>
+  <td class="rank">5</td>
+  <td class="model"><a href="https://huggingface.co/Cran-May/tempmotacilla-cinerea-0308  📑" target="_blank" rel="noopener">Cran-May/tempmotacilla-cinerea-0308  📑</a><span class="org"></span></td>
+  <td class="score">43.6</td>
+  <td class="price">14.766B</td>
+  <td class="ctx">Qwen2ForCausalLM</td>
+</tr>
+<tr>
+  <td class="rank">6</td>
+  <td class="model"><a href="https://huggingface.co/Daemontatox/Llama3.3-70B-CogniLink  📑" target="_blank" rel="noopener">Daemontatox/Llama3.3-70B-CogniLink  📑</a><span class="org">apache-2.0</span></td>
+  <td class="score">42.8</td>
+  <td class="price">70.554B</td>
+  <td class="ctx">LlamaForCausalLM</td>
+</tr>
+<tr>
+  <td class="rank">7</td>
+  <td class="model"><a href="https://huggingface.co/BenevolenceMessiah/Qwen2.5-72B-2x-Instruct-TIES-v1.0  📑" target="_blank" rel="noopener">BenevolenceMessiah/Qwen2.5-72B-2x-Instruct-TIES-v1.0  📑</a><span class="org"></span></td>
+  <td class="score">42.3</td>
+  <td class="price">72.7B</td>
+  <td class="ctx">Qwen2ForCausalLM</td>
+</tr>
+<tr>
+  <td class="rank">8</td>
+  <td class="model"><a href="https://huggingface.co/1024m/QWEN-14B-B100  📑" target="_blank" rel="noopener">1024m/QWEN-14B-B100  📑</a><span class="org">apache-2.0</span></td>
+  <td class="score">41.9</td>
+  <td class="price">14.77B</td>
+  <td class="ctx">Qwen2ForCausalLM</td>
+</tr>
+<tr>
+  <td class="rank">9</td>
+  <td class="model"><a href="https://huggingface.co/CombinHorizon/Josiefied-abliteratedV4-Qwen2.5-14B-Inst-BaseMerge-TIES  📑" target="_blank" rel="noopener">CombinHorizon/Josiefied-abliteratedV4-Qwen2.5-14B-Inst-BaseMerge-TIES  📑</a><span class="org">apache-2.0</span></td>
+  <td class="score">41.8</td>
+  <td class="price">14.77B</td>
+  <td class="ctx">Qwen2ForCausalLM</td>
+</tr>
+<tr>
+  <td class="rank">10</td>
+  <td class="model"><a href="https://huggingface.co/CombinHorizon/huihui-ai-abliteratedV2-Qwen2.5-14B-Inst-BaseMerge-TIES  📑" target="_blank" rel="noopener">CombinHorizon/huihui-ai-abliteratedV2-Qwen2.5-14B-Inst-BaseMerge-TIES  📑</a><span class="org">apache-2.0</span></td>
+  <td class="score">41.5</td>
+  <td class="price">14.77B</td>
+  <td class="ctx">Qwen2ForCausalLM</td>
+</tr></tbody>
+</table>
+<p class="table-note">数据来源：HuggingFace Open LLM Leaderboard v2 · 开源模型 · <a href="https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard" target="_blank" rel="noopener" class="source-link">查看原始来源 ↗</a></p>
+</div>
+</div><div class="tab-panel" id="panel-4" role="tabpanel">
+<div class="table-wrap">
+<table>
+<thead><tr><th>#</th><th>模型</th><th>均分</th><th>参数量</th><th>语言</th><th>知识</th><th>推理</th><th>数学</th><th>代码</th><th>智能体</th></tr></thead>
+<tbody><tr><td colspan="6" class="empty-cell">暂无数据</td></tr></tbody>
+</table>
+<p class="table-note">数据来源：OpenCompass 司南 · 上海人工智能实验室官方评测榜 · <a href="https://rank.opencompass.org.cn/home" target="_blank" rel="noopener" class="source-link">查看原始来源 ↗</a></p>
+</div>
+</div>
+</div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">📰 模型测评动态与新闻</h2>
+    <div class="grid"><article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#1a73e8">Artificial Analysis</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://artificialanalysis.ai/changelog" target="_blank" rel="noopener">Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside China</a></h3>
+  
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#1a73e8">Artificial Analysis</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://artificialanalysis.ai/changelog" target="_blank" rel="noopener">Introducing the Optima CLI: build and run evals from your terminal or coding agent</a></h3>
+  
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#1a73e8">Artificial Analysis</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://artificialanalysis.ai/changelog" target="_blank" rel="noopener">Gemini Helium (Medium)</a></h3>
+  
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#1a73e8">Artificial Analysis</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://artificialanalysis.ai/changelog" target="_blank" rel="noopener">Gemini Helium (Low)</a></h3>
+  
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#1a73e8">Artificial Analysis</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://artificialanalysis.ai/changelog" target="_blank" rel="noopener">Gemini Helium (Minimal)</a></h3>
+  
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#1a73e8">Artificial Analysis</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://artificialanalysis.ai/changelog" target="_blank" rel="noopener">Gemini Helium (High)</a></h3>
+  
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#1a73e8">Artificial Analysis</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://artificialanalysis.ai/changelog" target="_blank" rel="noopener">Gemini Helium (Xhigh)</a></h3>
+  
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#1a73e8">Artificial Analysis</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://artificialanalysis.ai/changelog" target="_blank" rel="noopener">Muse Glimmer 1.5 (Xhigh)</a></h3>
+  
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#1a73e8">Artificial Analysis</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://artificialanalysis.ai/changelog" target="_blank" rel="noopener">Artificial Analysis Intelligence Index v5.1</a></h3>
+  
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#1a73e8">Artificial Analysis</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://artificialanalysis.ai/changelog" target="_blank" rel="noopener">Google&#x27;s new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task</a></h3>
+  
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#1a73e8">Artificial Analysis</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://artificialanalysis.ai/changelog" target="_blank" rel="noopener">TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasks</a></h3>
+  
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#1a73e8">Artificial Analysis</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://artificialanalysis.ai/changelog" target="_blank" rel="noopener">Muse Glimmer 1.5 is the highest scoring open weights model under 40B parameters</a></h3>
+  
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2f6fed">IT之家 AI</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://www.ithome.com/1/044/595.htm" target="_blank" rel="noopener">北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级</a></h3>
+  <p class="summary">IT之家 12 月 19 日消息，12 月 19 日，以 “万物生” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心开幕，最新款轮式人形机器人天轶 3.0 发布。产品定位上，天轶 3.0 面向工业制造、物流仓储、电力运检、科研实验等真实产业场景，主打高可靠性、强操作能力、低部署门槛与规模化交付能力，被定位为支撑具身智能从演示验证走向常态化产业作业的核心本体产品。IT之家查询获悉，该机单臂最高负载 11kg，全空…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2f6fed">IT之家 AI</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://www.ithome.com/1/044/593.htm" target="_blank" rel="noopener">网易云音乐完成鸿蒙全智能手表版本开发，已上线 AppGallery</a></h3>
+  <p class="summary">IT之家 12 月 19 日消息，网易云音乐今日完成鸿蒙全智能手表版本开发，已上线全智能手表 App Gallery。IT之家注意到，网易云音乐鸿蒙版于今年 9 月全面上线，功能体验更完整，核心听歌体验、社区互动体验全适配；同时完成手机、折叠屏、平板多终端适配，用户可无缝体验跨端听歌。用户在华为应用市场搜索“网易云音乐”即可下载体验。据悉，鸿蒙版 App 由网易云音乐与鸿蒙深度合作联合开发，8 月底上线尝鲜内测版。双方根据用户反馈，3…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2f6fed">IT之家 AI</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://www.ithome.com/1/044/591.htm" target="_blank" rel="noopener">总部设中国上海，世界人工智能合作组织进入实体化运行新阶段</a></h3>
+  <p class="summary">IT之家 12 月 19 日消息，据央视新闻报道，12 月 19 日，世界人工智能合作组织理事会全体会议在上海举行。会议审议通过理事会议事规则、秘书处工作条例等，任命首任秘书长，围绕 2027 年合作组织重点工作进行深入交流，形成广泛共识，标志着世界人工智能合作组织进入实体化运行的新阶段。IT之家注意到，2025 年 7 月 26 日，中国政府倡议成立世界人工智能合作组织。2026 年 7 月 16 日，成立世界人工智能合作组织协定签署…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2f6fed">IT之家 AI</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://www.ithome.com/1/044/589.htm" target="_blank" rel="noopener">旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fable 5.2</a></h3>
+  <p class="summary">IT之家 12 月 19 日消息，人工智能研究机构 Andon Labs 今日宣布推出新一代 AI 商业经营评测基准 Vending-Bench 3，用于评估 AI 智能体经营企业的能力。OpenAI 的 GPT-6.3 Astra 在该测试中以 73596 美元的平均企业估值位居榜首，相当于第二名 Claude Fable 5.2 的 5.7 倍。这一成绩也让 GPT-6.3 Astra 再次成为关注焦点。就在前一天，Andon La…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2f6fed">IT之家 AI</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://www.ithome.com/1/044/588.htm" target="_blank" rel="noopener">摩根士丹利：Anthropic 约 76% 算力用于训练、研发等，为其提供算力的谷歌仅 40%</a></h3>
+  <p class="summary">IT之家 12 月 19 日消息，摩根士丹利分析师布莱恩 · 诺瓦克（Brian Nowak）及其团队在研报中表示，按 2026 年底预测口径，Anthropic 将其 76% 的算力投入到模型训练、研发及内部使用中；相比之下，Meta 的这一比例约为 64%，谷歌则为 40%。根据预测，到 2028 年底，Anthropic 用于训练、研发及内部使用的算力占比将达到约 80%，谷歌预计升至 45%；Meta 的这一比例预计在 2027…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2f6fed">IT之家 AI</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://www.ithome.com/1/044/548.htm" target="_blank" rel="noopener">米哈游高明静谈 AI 创作：始终是辅助工具，无法取代人的灵感与判断</a></h3>
+  <p class="summary">IT之家 12 月 19 日消息，据扬子晚报，12 月 17 日，2026 年度游戏行业精选案例成果交流会在上海市西岸国际会展中心举行。本次游戏论坛上，AI 一词出现的频率很高，谈及 AI 技术在游戏研发中的应用变化，米哈游公共事务总监高明静表示，前些年 AI 更多停留在概念层面与单点工具属性，如今已经深度融入内容生产的全流程管线。高明静介绍，米哈游始终以积极拥抱、审慎把关的态度应用 AI 技术，目前 AI 已覆盖研发管线的多个环节，帮…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2f6fed">IT之家 AI</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://www.ithome.com/1/044/546.htm" target="_blank" rel="noopener">消息称 1.8 亿像素富士中画幅相机“GFX180”将于明年上半年发布</a></h3>
+  <p class="summary">IT之家 12 月 19 日消息，Fuji Rumors 于当地时间 12 月 17 日爆料，据可靠消息来源透露，富士“GFX180”中画幅相机计划于 2027 年上半年发布。今年年初，Fuji Rumors 就曾爆料，富士将发布中画幅 GFX 系列相机（暂称为富士 GFX180），采用 1.8 亿像素传感器。IT之家注意到，在 12 月 2 日举行的富士胶片 X Summit 巴黎 2026 发布会结尾，富士胶片展示了一块标有“正在开…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2f6fed">IT之家 AI</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://www.ithome.com/1/044/543.htm" target="_blank" rel="noopener">月之暗面首款 Flash 级模型：Kimi K3.2 Flash 曝光，保留百万上下文</a></h3>
+  <p class="summary">IT之家 12 月 19 日消息，X 平台博主 @lyraxana 爆料称，Kimi K3.2 Flash 已经部署，目前正由早期测试者进行测试。据悉，这是月之暗面推出的首款 Flash 级模型，在保留 1M 完整上下文窗口的同时，具备了视觉、视频处理及推理能力。博主此前还表示，Kimi K3.2 在内部完成了最后一个关键节点，预计于本月发布。IT之家注意到，晚点 LatePost 此前爆料，月之暗面近期将发布首款 Flash 模型，这…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2f6fed">IT之家 AI</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://www.ithome.com/1/044/541.htm" target="_blank" rel="noopener">我国长六改火箭成功发射遥感五十号 05 星：500 公里太阳同步轨道，运载能力不低于 6.5 吨</a></h3>
+  <p class="summary">IT之家 12 月 19 日消息，据中国航天科技集团，12 月 19 日 01 时 12 分，长征六号改运载火箭在太原卫星发射中心点火起飞，随后成功将遥感五十号 05 星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。IT之家查询获悉，遥感五十号 05 星由中国航天科技集团有限公司八院抓总研制，主要用于国土普查、农作物估产和防灾减灾等领域。长六改火箭是航天科技集团所属商业火箭公司抓总研制、八院承担研制的新一代固液捆绑中型运载火箭，…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2f6fed">IT之家 AI</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://www.ithome.com/1/044/536.htm" target="_blank" rel="noopener">韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴</a></h3>
+  <p class="summary">IT之家 12 月 19 日消息，据首尔经济日报报道，韩国科学技术信息通信部 12 月 19 日表示，政府联合 SK 电讯、KT、Kakao 牵头三大财团共建的公共 AI 服务“AI for All”（“全民 AI”），自 12 月 15 日正式上线后三天内累计下载 120 万次，日均用户 203.3 万人，活跃用户 63.1 万人。报道称，作为该服务的特色公共功能，日均证书签发量为 15,032 份，KTX 车票预订量为 2,659…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2f6fed">IT之家 AI</span>
+    <span class="date">2026-12-19</span>
+  </div>
+  <h3><a href="https://www.ithome.com/1/044/529.htm" target="_blank" rel="noopener">高通宣布完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合</a></h3>
+  <p class="summary">IT之家 12 月 19 日消息，高通于 12 月 15 日宣布，已完成对自动驾驶技术公司 aiMotive 的收购。此次交易将进一步扩充高通 Snapdragon Ride 高级驾驶辅助系统（ADAS）及自动驾驶技术组合，整合自动驾驶软件、仿真、数据处理和人工智能等技术能力。IT之家注：aiMotive 此前由 Stellantis 集团持有，专注于人工智能驱动的自动驾驶、自动泊车、仿真及嵌入式解决方案。其技术产品包括自动驾驶仿真工具…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#7c3aed">Epoch AI</span>
+    <span class="date">2026-12-18</span>
+  </div>
+  <h3><a href="https://epochai.substack.com/p/evidence-of-distillation-in-ai-models" target="_blank" rel="noopener">Evidence of distillation in AI models’ outputs</a></h3>
+  <p class="summary">We compared the writing patterns of 131 AI models and found similarities suggesting several prominent Chinese models learned from American ones.</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#dc2626">The Verge AI</span>
+    <span class="date">2026-12-18</span>
+  </div>
+  <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control" target="_blank" rel="noopener">ChatGPT’s Skydive voice control is now on Windows</a></h3>
+  <p class="summary">OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it&#x27;s now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#00a854">量子位</span>
+    <span class="date">2026-12-18</span>
+  </div>
+  <h3><a href="https://www.qbitai.com/2026/12/517972.html" target="_blank" rel="noopener">刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创</a></h3>
+  <p class="summary">大Bench理论是对的</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#dc2626">The Verge AI</span>
+    <span class="date">2026-12-18</span>
+  </div>
+  <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses" target="_blank" rel="noopener">Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’</a></h3>
+  <p class="summary">Anthropic says its Claude AI agents have generated &quot;tens of thousands&quot; of potential discoveries in biology. Now, the company needs human scientists to help test Claude&#x27;s &quot;conjectures&quot; out in the real world, and is offeri…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#dc2626">The Verge AI</span>
+    <span class="date">2026-12-17</span>
+  </div>
+  <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law" target="_blank" rel="noopener">Meta’s massive AI data center is putting Congress’ new permitting law to the test</a></h3>
+  <p class="summary">To power Meta&#x27;s planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It&#x27;s an egregious example of how energy-hungry AI could saddle nearby residents with higher e…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#dc2626">The Verge AI</span>
+    <span class="date">2026-12-17</span>
+  </div>
+  <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine" target="_blank" rel="noopener">People are going viral turning GPT-6.3 Astra into a surveillance machine</a></h3>
+  <p class="summary">From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI&#x27;s latest flagship model appears to have an uncanny ability to uncover information ma…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#dc2626">The Verge AI</span>
+    <span class="date">2026-12-17</span>
+  </div>
+  <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation" target="_blank" rel="noopener">You can use Claude to dictate text in other apps and websites now</a></h3>
+  <p class="summary">A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After tu…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#0d9488">MIT Technology Review</span>
+    <span class="date">2026-12-17</span>
+  </div>
+  <h3><a href="https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/" target="_blank" rel="noopener">The Download: AI’s year in 10 charts and China’s grip on rare earths</a></h3>
+  <p class="summary">This is today&amp;#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&amp;#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#00a854">量子位</span>
+    <span class="date">2026-12-17</span>
+  </div>
+  <h3><a href="https://www.qbitai.com/2026/12/517829.html" target="_blank" rel="noopener">推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API</a></h3>
+  <p class="summary">跨本体跨任务零样本泛化</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#00a854">量子位</span>
+    <span class="date">2026-12-17</span>
+  </div>
+  <h3><a href="https://www.qbitai.com/2026/12/517821.html" target="_blank" rel="noopener">还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理</a></h3>
+  <p class="summary">24小时AI自主科研系统，完全开源</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#00a854">量子位</span>
+    <span class="date">2026-12-17</span>
+  </div>
+  <h3><a href="https://www.qbitai.com/2026/12/517805.html" target="_blank" rel="noopener">DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片</a></h3>
+  <p class="summary">国产算力生态迎来新变量</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#00a854">量子位</span>
+    <span class="date">2026-12-17</span>
+  </div>
+  <h3><a href="https://www.qbitai.com/2026/12/517786.html" target="_blank" rel="noopener">迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径</a></h3>
+  <p class="summary">威云创达以空间智能与异构算力底座支撑物理AI落地</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#dc2626">The Verge AI</span>
+    <span class="date">2026-12-17</span>
+  </div>
+  <h3><a href="https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption" target="_blank" rel="noopener">Signal’s Meredith Whittaker warns AI could end private messaging within two years</a></h3>
+  <p class="summary">Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#0d9488">MIT Technology Review</span>
+    <span class="date">2026-12-17</span>
+  </div>
+  <h3><a href="https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/" target="_blank" rel="noopener">These 10 charts show what changed in AI in 2026</a></h3>
+  <p class="summary">It’s been a crazy year for AI.&amp;#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&amp;#160; At the same time, the A…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#dc2626">The Verge AI</span>
+    <span class="date">2026-12-17</span>
+  </div>
+  <h3><a href="https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law" target="_blank" rel="noopener">Who’s responsible for what an AI agent does with your money? No one’s sure</a></h3>
+  <p class="summary">Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don&#x27;t come crying to us. As users…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#0d9488">MIT Technology Review</span>
+    <span class="date">2026-12-16</span>
+  </div>
+  <h3><a href="https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/" target="_blank" rel="noopener">The Download: The internet’s bot takeover and introducing AI @ Work</a></h3>
+  <p class="summary">This is today&amp;#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&amp;#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&amp;#160; The int…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#0d9488">MIT Technology Review</span>
+    <span class="date">2026-12-16</span>
+  </div>
+  <h3><a href="https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/" target="_blank" rel="noopener">Modernizing enterprise infrastructure for AI</a></h3>
+  <p class="summary">For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that s…</p>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#dc2626">The Verge AI</span>
+    <span class="date">2026-12-16</span>
+  </div>
+  <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse" target="_blank" rel="noopener">You can talk to Muse on Meta’s AI smart glasses now</a></h3>
+  <p class="summary">Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse&#x27;s name. Meta says you can use it on compatible glasses for things like setting a…</p>
+</article></div>
+  </section>
+
+  <footer>更新时间：2026-12-19 12:11 · LMArena / Artificial Analysis / LiveBench / Open LLM Leaderboard / MIT TR / The Verge</footer>
+</div>
+<script>
+document.querySelectorAll('.tab').forEach(function(tab) {
+  tab.addEventListener('click', function() {
+    var idx = tab.dataset.tab;
+    document.querySelectorAll('.tab').forEach(function(t) {
+      t.classList.remove('active'); t.setAttribute('aria-selected', 'false');
+    });
+    tab.classList.add('active'); tab.setAttribute('aria-selected', 'true');
+    document.querySelectorAll('.tab-panel').forEach(function(p) {
+      p.classList.toggle('active', p.id === 'panel-' + idx);
+    });
+  });
+});
+</script>
+</body>
+</html>

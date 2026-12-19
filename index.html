@@ -1,0 +1,1764 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI4S 每日进展看板</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; margin:0; background:#f6f7f9; color:#222; line-height:1.6; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 24px 16px 64px; }
+header { text-align:center; padding: 32px 0 12px; }
+h1 { margin:0; font-size:1.9em; }
+.sub { color:#666; font-size:.92em; }
+.nav { margin-top:10px; }
+.nav a { color:#1a73e8; text-decoration:none; font-size:.9em; }
+.nav a:hover { text-decoration:underline; }
+.digest { background:#fff; border:1px solid #e3e6ea; border-radius:12px; padding:20px 24px; margin:20px 0; }
+.digest h2 { margin:0 0 4px; font-size:1.25em; }
+.digest-date { color:#888; font-size:.85em; margin-bottom:16px; }
+.digest-item { border-top:1px solid #eef0f3; padding:14px 0; }
+.digest-item-head { display:flex; align-items:center; gap:10px; margin-bottom:6px; }
+.digest-rank { display:inline-flex; align-items:center; justify-content:center; width:22px; height:22px; border-radius:50%; background:#1a73e8; color:#fff; font-size:.78em; font-weight:700; flex:none; }
+.digest-source { color:#666; font-size:.82em; }
+.digest-title { margin:0 0 6px; font-size:1.02em; line-height:1.45; }
+.digest-title a { color:#1a0dab; text-decoration:none; }
+.digest-title a:hover { text-decoration:underline; }
+.digest-impact, .digest-why { margin:3px 0; color:#333; font-size:.92em; }
+.digest-why { color:#555; }
+.digest-impact strong, .digest-why strong { color:#1a73e8; font-weight:600; margin-right:2px; }
+.digest-trend { border-top:2px solid #eef0f3; margin-top:10px; padding-top:14px; }
+.digest-trend h3 { margin:0 0 6px; font-size:1em; color:#b26a00; }
+.digest-trend p { margin:0; color:#555; font-size:.94em; }
+.section-title { display:flex; align-items:center; gap:10px; margin:32px 0 12px; }
+.count { color:#888; font-size:.85em; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:14px; }
+.card { background:#fff; border:1px solid #e3e6ea; border-radius:10px; padding:14px 16px; display:flex; flex-direction:column; }
+.card h3 { margin:8px 0 6px; font-size:1em; }
+.card h3 a { color:#1a0dab; text-decoration:none; }
+.card h3 a:hover { text-decoration:underline; }
+.card-head { display:flex; align-items:center; gap:8px; font-size:.8em; }
+.badge { color:#fff; padding:2px 8px; border-radius:999px; font-size:.75em; font-weight:600; white-space:nowrap; }
+.date { color:#888; }
+.source { color:#666; }
+.summary { color:#444; font-size:.86em; margin:4px 0; overflow-wrap:anywhere; }
+.card-foot { margin-top:auto; padding-top:8px; display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+.authors { color:#888; font-size:.8em; flex:1; min-width:100px; }
+.tag { background:#eef1f5; border-radius:4px; padding:2px 6px; font-size:.72em; color:#555; }
+footer { text-align:center; color:#999; font-size:.8em; margin-top:32px; }
+@media (prefers-color-scheme: dark) {
+  body { background:#14171c; color:#e8eaed; }
+  .digest, .card { background:#1e232b; border-color:#2b313b; }
+  .summary { color:#c9cdd3; }
+  .card h3 a { color:#8ab4f8; }
+  .tag { background:#2b313b; color:#b8bec8; }
+  .sub { color:#9aa0a6; }
+  .digest-date { color:#9aa0a6; }
+  .digest-item { border-top-color:#2b313b; }
+  .digest-impact { color:#e0e3e8; }
+  .digest-why { color:#c0c4cc; }
+  .digest-trend { border-top-color:#2b313b; }
+  .digest-trend p { color:#c0c4cc; }
+  .digest-title a { color:#8ab4f8; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🧪 AI4S 每日进展看板</h1>
+    <div class="sub">AI for Science 每日聚合 · arXiv / 期刊 / 中文媒体 / HuggingFace</div>
+    <div class="nav"><a href="eval.html">📊 AI 大模型测评看板 →</a></div>
+  </header>
+  
+  <section class="section">
+  <h2 class="section-title"><span class="badge" style="background:#b31b1b">arXiv</span><span class="count">83 条</span></h2>
+  <div class="grid"><article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 研究进展 (cs.AI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29444v1" target="_blank" rel="noopener">Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring</a></h3>
+  <p class="summary">Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchori…</p>
+  <div class="card-foot">
+    <span class="authors">Umair Nawaz，Ufaq Khan，Abdelrahman M. Shaker，Muhammad Haris Khan</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CV&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 研究进展 (cs.AI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29437v1" target="_blank" rel="noopener">Joint Discrete Diffusion</a></h3>
+  <p class="summary">Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which a…</p>
+  <div class="card-foot">
+    <span class="authors">Andreas Bjerregaard，Ole Winther</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 研究进展 (cs.AI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29424v1" target="_blank" rel="noopener">FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation</a></h3>
+  <p class="summary">Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce Front…</p>
+  <div class="card-foot">
+    <span class="authors">Qingle Liu，Chunyu Liu，Wenyi Li，Deyao Hong</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 研究进展 (cs.AI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29421v1" target="_blank" rel="noopener">Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding</a></h3>
+  <p class="summary">Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-su…</p>
+  <div class="card-foot">
+    <span class="authors">Tommaso Galliena，Austin T. Wang，Angel X. Chang</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CV&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 研究进展 (cs.AI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29416v1" target="_blank" rel="noopener">Executable annotations of SAE features</a></h3>
+  <p class="summary">Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\ti…</p>
+  <div class="card-foot">
+    <span class="authors">Aditya N. Singh</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 研究进展 (cs.AI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29411v1" target="_blank" rel="noopener">What Your Policy Cannot See: Robot Data Curation via Observability Estimation</a></h3>
+  <p class="summary">Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for q…</p>
+  <div class="card-foot">
+    <span class="authors">Tian Gao，Zhengxu Yan，Anubha Mahajan，Rohan Tan Bhowmik</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.RO&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 研究进展 (cs.AI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29410v1" target="_blank" rel="noopener">Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation</a></h3>
+  <p class="summary">Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality, or faithfulness to t…</p>
+  <div class="card-foot">
+    <span class="authors">Arnav Mantro，Leslie Barrett</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 研究进展 (cs.AI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29405v1" target="_blank" rel="noopener">Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion</a></h3>
+  <p class="summary">Front-door adjustment identifies causal effects from observational data even when the treatment and the outcome share unobserved confounders. Pearl&#x27;s front-door criterion gives sufficient, but not necessary, graphical conditions for the validity of the front-door formula. Recently, Wu and Robeva pro…</p>
+  <div class="card-foot">
+    <span class="authors">Benito van der Zander，Esfandiar Mohammadi，Maciej Liśkiewicz</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.DS&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;stat.ML&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 研究进展 (cs.AI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29403v1" target="_blank" rel="noopener">Curse of Corpus: Do Models Reason Beyond Counting and Composition?</a></h3>
+  <p class="summary">Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a ste…</p>
+  <div class="card-foot">
+    <span class="authors">Subrata Ashe，Thomas Rochman，Naren Nallapareddy，Adhithya Ravichandran</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 研究进展 (cs.AI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29399v1" target="_blank" rel="noopener">CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness</a></h3>
+  <p class="summary">Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model&#x27;s unmodified chain reproduces its answer under free generation and t…</p>
+  <div class="card-foot">
+    <span class="authors">Soroosh Tayebi Arasteh，Andreas Maier，Daniel Truhn</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 研究进展 (cs.AI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29398v1" target="_blank" rel="noopener">Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt</a></h3>
+  <p class="summary">A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges&#x27; g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We p…</p>
+  <div class="card-foot">
+    <span class="authors">Matthew Gombolay</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.HC&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.MA&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 研究进展 (cs.AI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29395v1" target="_blank" rel="noopener">Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility</a></h3>
+  <p class="summary">Agentic AI acts autonomously in the world on behalf of users, and thus raises principal-agent problems, which the legal system addresses through duties of loyalty and care. Corresponding proposals to govern agentic AI work only if loyalty and care can be verified by an external auditor. We ask under…</p>
+  <div class="card-foot">
+    <span class="authors">Sebastian Benthall</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 研究进展 (cs.AI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29393v1" target="_blank" rel="noopener">Benchmarking Embodied Fluid Intelligence</a></h3>
+  <p class="summary">We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments.…</p>
+  <div class="card-foot">
+    <span class="authors">Boyang Deng，Carl Vondrick，Raja Giryes，Santhosh Kumar Ramakrishnan</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CV&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 研究进展 (cs.AI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29391v1" target="_blank" rel="noopener">Training Thermodynamic Language Models for Code by Semantic Mutational Learning</a></h3>
+  <p class="summary">Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax…</p>
+  <div class="card-foot">
+    <span class="authors">Sai T. Reddy，Evangelos Stamkopoulos，Théo Schifferli，Thomas Bikias</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;q-bio.BM&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 研究进展 (cs.AI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29385v1" target="_blank" rel="noopener">Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint</a></h3>
+  <p class="summary">Deep one-class classification (DOCC) maps normal samples toward a fixed center, yet at test time it must distinguish unseen normal and anomalous inputs. How DOCC training shapes representations of inputs that never appear in the training objective remains poorly understood. We study the training dyn…</p>
+  <div class="card-foot">
+    <span class="authors">Puyu Wang，Marcio Monteiro，Dennis Wagner，Junyu Zhou</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">机器学习进展 (cs.LG)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29403v1" target="_blank" rel="noopener">Curse of Corpus: Do Models Reason Beyond Counting and Composition?</a></h3>
+  <p class="summary">Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a ste…</p>
+  <div class="card-foot">
+    <span class="authors">Subrata Ashe，Thomas Rochman，Naren Nallapareddy，Adhithya Ravichandran</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">机器学习进展 (cs.LG)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29399v1" target="_blank" rel="noopener">CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness</a></h3>
+  <p class="summary">Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model&#x27;s unmodified chain reproduces its answer under free generation and t…</p>
+  <div class="card-foot">
+    <span class="authors">Soroosh Tayebi Arasteh，Andreas Maier，Daniel Truhn</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">机器学习进展 (cs.LG)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29341v1" target="_blank" rel="noopener">To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges</a></h3>
+  <p class="summary">Language models are commonly trained with reinforcement learning (RL) using reward signals that can unintentionally incentivize undesirable behaviors. We investigate whether chain-of-thought (CoT) monitoring and white-box interpretability methods can detect hidden biases learned through RL. We study…</p>
+  <div class="card-foot">
+    <span class="authors">Adam Karvonen，Johannes Treutlein，Jan Betley，Jorio Cocola</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">机器学习进展 (cs.LG)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28869v1" target="_blank" rel="noopener">Learning Self-Explainable Edge Representations via Compositional Geometry</a></h3>
+  <p class="summary">Representation learning is central to graph machine learning, with link prediction as a central task. However, most graph models represent edges through opaque similarity functions, offering limited insight into how the latent memberships of two nodes combine to produce, or inhibit, a particular int…</p>
+  <div class="card-foot">
+    <span class="authors">Christian Vestergaard Djurhuus，Konstantinos Tsirkas，Sune Lehmann，Nicholas A. Christakis</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.SI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">机器学习进展 (cs.LG)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28864v1" target="_blank" rel="noopener">APEX: Accuracy Projection from Verifier-Labeled Experience for Offline RLVR</a></h3>
+  <p class="summary">Reinforcement learning with verifiable rewards (RLVR) is often presented as online KL-regularized policy improvement, while practical offline pipelines cache responses and reuse verifier labels. After logging, the learner cannot explore beyond reference support, so those labels can only justify a re…</p>
+  <div class="card-foot">
+    <span class="authors">Junbin Qiu，Yao Shu</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">机器学习进展 (cs.LG)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28848v1" target="_blank" rel="noopener">Kwen: From Post-Trained Qwen to Fixed-State Recurrence</a></h3>
+  <p class="summary">Full attention lets language models access any past token, but its key-value (KV) cache grows with context length. Kimi Delta Attention (KDA) avoids this growth by compressing key-value pairs into a fixed-size recurrent state, but later updates can overwrite earlier associations before a relevant qu…</p>
+  <div class="card-foot">
+    <span class="authors">Jiajun Huang，Chengyuan Li，Feiyu Yin，TungYu Yeung</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">机器学习进展 (cs.LG)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28819v1" target="_blank" rel="noopener">Geometric Decomposition of Reasoning Logic in Latent Spaces</a></h3>
+  <p class="summary">Latent chain-of-thought (CoT) reasoning methods train LLMs to reason with continuous latent states, reducing language CoT tokens to a small fixed budget. However, many latent reasoning methods rely solely on outcome-rewarding objectives which mainly supervise whether the latent chain reaches an answ…</p>
+  <div class="card-foot">
+    <span class="authors">Ziwen Zhao，Haowei He，Shuangyong Song，Menglin Yang</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">机器学习进展 (cs.LG)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28504v1" target="_blank" rel="noopener">One prediction, many explanations: evolutionary multi-objective evidence search over discourse units for suicide-risk detection</a></h3>
+  <p class="summary">Detectors of suicide risk in social-media posts must justify their output with evidence that reflects what the model uses. Most explanation methods return a single fixed-size explanation and are rarely compared at equal cost with search-based alternatives. We formulate evidence extraction for an ord…</p>
+  <div class="card-foot">
+    <span class="authors">Víctor Ramos-Osuna，Raúl Lara-Cabrera，Alberto Díaz-Álvarez</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.NE&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">机器学习进展 (cs.LG)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28445v1" target="_blank" rel="noopener">Checking the Statistics Before the Sum: A Statistics-Aware Fault Check for One-Shot Federated Ridge Classification</a></h3>
+  <p class="summary">MiniFed2RC trains a federated time series classifier in one step: every client sends ridge sufficient statistics, and the server simply adds them up. That sum is exact for the agreed features, but a faulty client can scale its matrices, flip its labels, or send a Gram matrix that no bounded features…</p>
+  <div class="card-foot">
+    <span class="authors">Saqib Hussain Bangash</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">机器学习进展 (cs.LG)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28329v1" target="_blank" rel="noopener">Hiding the MoE All-Reduce Behind the CPU Experts: Early Reduction for Multi-GPU Tensor-Parallel Hybrid Inference</a></h3>
+  <p class="summary">Hybrid CPU--GPU inference serves a Mixture-of-Experts (MoE) model too large for GPU memory by computing some experts on the host CPU. With tensor parallelism, one GPU adds the CPU experts&#x27; output to its partial before the all-reduce of the partials, so the all-reduce waits for the CPU, the slowest p…</p>
+  <div class="card-foot">
+    <span class="authors">Siju Samuel</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.DC&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.PF&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">机器学习进展 (cs.LG)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28305v1" target="_blank" rel="noopener">VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization</a></h3>
+  <p class="summary">Reinforcement learning with verifiable rewards (RLVR) has emerged as a promising approach for improving the reasoning capabilities of large language models. Trajectory-level methods provide only a single learning signal for an entire response, whereas segment-level training enables finer-grained cre…</p>
+  <div class="card-foot">
+    <span class="authors">Van Thanh Pham，Duy Tung Doan，Dzung Nguyen，Dinh Viet Sang</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">机器学习进展 (cs.LG)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28168v1" target="_blank" rel="noopener">Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning</a></h3>
+  <p class="summary">Artificial intelligence has achieved remarkable progress in multimodal understanding through large Vision-Language Models (VLMs), which map visual and linguistic concepts into shared, continuous semantic spaces. However, the immense computational cost of the dense, synchronous matrix multiplications…</p>
+  <div class="card-foot">
+    <span class="authors">Zinan Liu，Soumyaratna Debnath，Zhaolin Men，Lin Wang</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CV&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.NE&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">机器学习进展 (cs.LG)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28037v1" target="_blank" rel="noopener">How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use</a></h3>
+  <p class="summary">Small on-device language models meet unfamiliar tools and often cannot send data away for retraining, so they would have to learn on the job. Such learning has mostly been studied in large models, one method at a time. We build an evaluation protocol and measure the learning potential of six small m…</p>
+  <div class="card-foot">
+    <span class="authors">Sirisilp Kongsilp</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">机器学习进展 (cs.LG)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.27883v1" target="_blank" rel="noopener">Evaluating the epidemiological fidelity of LLM-generated synthetic cardiovascular cohorts: A multi-country benchmarking study</a></h3>
+  <p class="summary">Objectives: Large language models (LLMs) can generate synthetic healthcare data, but their suitability for epidemiological research is uncertain. We assessed whether LLM-generated cardiovascular cohorts reproduce benchmark population characteristics and risk relationships, and whether epidemiologica…</p>
+  <div class="card-foot">
+    <span class="authors">Nicholas I-Hsien Kuo，Blanca Gallego，Louisa Jorm</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">大模型与智能体 (cs.CL)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29415v1" target="_blank" rel="noopener">DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models</a></h3>
+  <p class="summary">Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds…</p>
+  <div class="card-foot">
+    <span class="authors">Jungwon Choi，Saehoon Kim，Byungseok Roh，Juho Lee</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.SD&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">大模型与智能体 (cs.CL)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29325v1" target="_blank" rel="noopener">Negotiation-Based Attacks on Language Model Agents</a></h3>
+  <p class="summary">LLM agents increasingly act on users&#x27; behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it m…</p>
+  <div class="card-foot">
+    <span class="authors">Abhimanyu Hans，Octavian Suciu，Kassem Fawaz，Tom Goldstein</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CR&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">大模型与智能体 (cs.CL)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29306v1" target="_blank" rel="noopener">PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?</a></h3>
+  <p class="summary">LM agents will soon be tasked with advancing their user&#x27;s interests against those of others, such as in scheduling, sales, or even diplomacy. However, most existing evaluations of agents in mixed-motive environments focus on collective outcomes or involve at most a few parties. We introduce Pluribus…</p>
+  <div class="card-foot">
+    <span class="authors">Alan Zhu，Joseph E. Gonzalez</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.MA&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">大模型与智能体 (cs.CL)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29118v1" target="_blank" rel="noopener">Quantifying Modality Contribution in Continuous User Memory</a></h3>
+  <p class="summary">Personalized desktop agents must transform continuous, multimodal traces of user activity into a memory that contains enough useful information for retrieval while remaining compact over time. However, it remains unclear which observation modalities capture the most useful user knowledge, how comple…</p>
+  <div class="card-foot">
+    <span class="authors">Yurii Laba，Kyrylo Yemets，Viktor Zozulia，Yana Kurliak</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.HC&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.IR&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">大模型与智能体 (cs.CL)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29038v1" target="_blank" rel="noopener">daVinci-Searcher: Eliciting Deep Research Capabilities Data Efficiently</a></h3>
+  <p class="summary">Deep research agents are increasingly important for solving complex, information-intensive tasks that require sustained search and evidence integration, and training on synthetic trajectories has enabled open-source agents to achieve performance competitive with proprietary systems. We ask: Can a sm…</p>
+  <div class="card-foot">
+    <span class="authors">Yikun Wang，Zhen Huang，Xuefeng Li，Chenglin Li</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">大模型与智能体 (cs.CL)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29005v1" target="_blank" rel="noopener">Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction</a></h3>
+  <p class="summary">In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce…</p>
+  <div class="card-foot">
+    <span class="authors">Junjie Chen，Yanbin Hao，Pengyu Liu，Meng Wang</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CV&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">大模型与智能体 (cs.CL)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28911v1" target="_blank" rel="noopener">Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech</a></h3>
+  <p class="summary">Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and tool use. Project Alicization implements ALICE, a modular voice runtime that drafts speech speculatively, holds external writes until the user yields the floor, and delegates longer jobs to Claude Cod…</p>
+  <div class="card-foot">
+    <span class="authors">Project Alicization Team，Xiangxiang Ji，Chang Zeng，Xuan Shi</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.SD&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">大模型与智能体 (cs.CL)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28888v1" target="_blank" rel="noopener">History-Aware and Scope-Constrained Skill Evolution for Coding Agents</a></h3>
+  <p class="summary">Large language model (LLM)-based coding agents have made substantial progress in automated software engineering, and recent studies further enable them to accumulate reusable knowledge from completed task trajectories. However, as code repositories continuously evolve, accumulated knowledge may beco…</p>
+  <div class="card-foot">
+    <span class="authors">Xuyang Zheng，Zhonghao Jiang，Zhongxin Liu，Tao Jiang</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.SE&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">大模型与智能体 (cs.CL)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28783v1" target="_blank" rel="noopener">Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs</a></h3>
+  <p class="summary">A growing line of work lets large language model (LLM) agents communicate through latent signals such as KV-caches, hidden states, embeddings, or fused caches, rather than text, reporting large speedups and accuracy gains over text-based multi-agent systems (MAS) and single agents. The case rests on…</p>
+  <div class="card-foot">
+    <span class="authors">Qinglin Zeng，Jusheng Zhang，Luozhang Xu，Jiangqi Huang</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">大模型与智能体 (cs.CL)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28759v1" target="_blank" rel="noopener">What Do Additional Agents Buy? A Controlled Comparison of Single- &amp; Multi-Agent Systems</a></h3>
+  <p class="summary">Should developers optimize a single-agent system (SAS) or build a multi-agent system (MAS)? Intuition suggests that additional agents, through specialized workflows and separate context windows, should improve performance by scaling test-time compute, dividing subtasks, and avoiding context contamin…</p>
+  <div class="card-foot">
+    <span class="authors">Max Ruiz Luyten，Rahul Duggal，Tomas Pfister，Mihaela van der Schaar</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.MA&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">大模型与智能体 (cs.CL)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28679v1" target="_blank" rel="noopener">The Non-Player Character Bank</a></h3>
+  <p class="summary">A designed world, however beautiful, is still a script. Open-world games have mastered immersion through narrative, art, and music, yet their inhabitants remain bounded by authored conversations and relationship branches. Game players want more: randomness, free conversation and dynamic relationship…</p>
+  <div class="card-foot">
+    <span class="authors">Xiao Zhang，Qianru Meng，Huiyuan Lai</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.GT&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.HC&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">大模型与智能体 (cs.CL)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28639v1" target="_blank" rel="noopener">Agentic Data Integration: Towards Understanding Agent-generated Code</a></h3>
+  <p class="summary">Coding agents such as Claude Code can implement end-to-end data integration pipelines and optimize them for specific data use cases. Our experiments with MaDI-Bench showed that agent-generated pipelines often outperform pipelines designed by human data engineers. But the performance of agent-generat…</p>
+  <div class="card-foot">
+    <span class="authors">Ralph Peeters，Aaron Steiner，Christian Bizer</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.SE&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">大模型与智能体 (cs.CL)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28614v1" target="_blank" rel="noopener">Substrate Before Synthesis: Facts, Abstractions, Perspectives, and Goals as a Provenance-Typed Memory for Agent Continuity</a></h3>
+  <p class="summary">What should an agent keep when its context resets? We propose substrate before synthesis, a design principle that preserves observations verbatim and links each conclusion to its evidence. Proxiima implements this principle in a typed memory model (FAP+G) that distinguishes recorded Facts, derived A…</p>
+  <div class="card-foot">
+    <span class="authors">Heinrich von Helmolt</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">大模型与智能体 (cs.CL)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28456v1" target="_blank" rel="noopener">When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents</a></h3>
+  <p class="summary">Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. We show that whether observation supervision helps or hurts control depends on two factors: loss normalization acro…</p>
+  <div class="card-foot">
+    <span class="authors">Zihang Yu，Ruitong Liu，Siyuan Li，Junyu Lin</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">大模型与智能体 (cs.CL)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28372v1" target="_blank" rel="noopener">FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems</a></h3>
+  <p class="summary">Large language model (LLM)-based multi-agent systems increasingly allocate resources, receive stakeholder feedback, and revise decisions over time. However, endpoint metrics such as final allocations or approval scores cannot reveal whether adaptation changes overall transfer, recipient composition,…</p>
+  <div class="card-foot">
+    <span class="authors">Mingjie Bi，Haiyan Feng，Yuqiao Du，Huacong Tang</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.MA&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CY&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 与社会科学 (cs.CY + econ.GN)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29307v1" target="_blank" rel="noopener">Unveiling Depression on Social Media: Active Learning with Human-in-the-Loop Labeling for Mental Health Data Annotation and Analysis</a></h3>
+  <p class="summary">Progress in mental health research remains constrained by the accessibility of adequate, high-quality data. Annotating mental health data requires a lot of resources and expert monitoring. In this study, we explore the utility of active learning with Human-in-the-Loop labeling approach to reduce the…</p>
+  <div class="card-foot">
+    <span class="authors">Mohsinul Kabir，Faria Binte Kader，Nafisa Hossain Nujat，Tasmia Binte Sogir</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CY&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 与社会科学 (cs.CY + econ.GN)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29291v1" target="_blank" rel="noopener">Coordinating AI Agent Emergency Shutdowns</a></h3>
+  <p class="summary">AI agents have been implicated in a growing number of incidents involving sequences of unsanctioned actions occurring over hours or days. An emergency shutdown can limit ongoing harm by stopping or restricting an agent&#x27;s activity. To enable such intervention, some lawmakers have proposed requiring &quot;…</p>
+  <div class="card-foot">
+    <span class="authors">Leon Staufer，Sam Boger，Oskar Galeev，Mick Yang</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CY&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 与社会科学 (cs.CY + econ.GN)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29231v1" target="_blank" rel="noopener">How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions</a></h3>
+  <p class="summary">The rapid speed of AI advancement raised concerns about whether the labor market can adapt quickly enough. In this paper, we examine how students are adjusting their career expectations and university study choices in recent years. We combine PISA (Programme for International Student Assessment) sur…</p>
+  <div class="card-foot">
+    <span class="authors">R. Maria del Rio-Chanona，Pedro Aldighieri，Julian Jacobs，Mihai Codreanu</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;econ.GN&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 与社会科学 (cs.CY + econ.GN)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29217v1" target="_blank" rel="noopener">Large language models tailor political information to users&#x27; stated and inferred beliefs</a></h3>
+  <p class="summary">As LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We evaluate LLMs as potential echo chambers: informational environments that provide facts and opinions congenial to users&#x27; opinions. Treating each response as one random draw from the ma…</p>
+  <div class="card-foot">
+    <span class="authors">Mostafa Miandari Hossein，Victoria Oldemburgo de Mello，Jay J. Van Bavel，Michael Inzlicht</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CY&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 与社会科学 (cs.CY + econ.GN)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29215v1" target="_blank" rel="noopener">The Escalation Dynamics of Social Unrest and Protest</a></h3>
+  <p class="summary">Understanding how social unrest escalates into protest remains an open question. A protest or social unrest is often treated as a single isolated event. But these events evolve through preceding stages, and the pathways through which grievances intensify may differ across domains. Understanding how…</p>
+  <div class="card-foot">
+    <span class="authors">Abhinav Sharma，Thomas Wellings，Evangelos Pournaras</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CY&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 与社会科学 (cs.CY + econ.GN)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29189v1" target="_blank" rel="noopener">More Social Housing, More and Smaller Families: PolicySpace3, an Agent-Based Model of Brazilian Metropolitan Economies</a></h3>
+  <p class="summary">Brazil&#x27;s federal government sets the budget of Minha Casa Minha Vida (MCMV), its social housing programme, in each budget cycle. MCMV buys new dwellings for low-income families, and its purchases also pay builders and their workers, change prices and rents and attract migrants. We ask what happens t…</p>
+  <div class="card-foot">
+    <span class="authors">Bernardo Alves Furtado，Gustavo L. Rocha Lima，João Victor L. de Vasconcelos</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;econ.GN&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 与社会科学 (cs.CY + econ.GN)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29086v1" target="_blank" rel="noopener">The Estimated Benhabib-Bisin-Luo Model Has No Stationary Wealth Distribution</a></h3>
+  <p class="summary">Benhabib, Bisin, and Luo (2019) estimate a model of wealth inequality and social mobility by matching moments of its stationary wealth distribution. I prove that, at their estimates, this distribution does not exist. Because the rich consume a vanishing share of their wealth, sufficiently wealthy dy…</p>
+  <div class="card-foot">
+    <span class="authors">Alexis Akira Toda</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;econ.GN&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 与社会科学 (cs.CY + econ.GN)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28958v1" target="_blank" rel="noopener">When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market</a></h3>
+  <p class="summary">Some governments restrict the computing power used to train large language models, and others subsidize it. When can a subsidy offset a restriction? In our model, developers choose model size and training data under compute limits and then compete in application programming interface (API) prices, w…</p>
+  <div class="card-foot">
+    <span class="authors">Difang Huang，Shuo Jiang，Boyao Wu，Xiaoyue Xu</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;econ.GN&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 与社会科学 (cs.CY + econ.GN)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28843v1" target="_blank" rel="noopener">A Trust Map for AI: Approaching Trustworthy AI as a Socio-Technical Research Practice</a></h3>
+  <p class="summary">Whether and when to trust AI is a central topic of public debate worldwide. Researchers and legislators are devoting significant efforts to making AI more trustworthy, with varying success. &quot;Trustworthy AI&quot; lacks a shared definition and faces significant conceptual and societal challenges. So how ca…</p>
+  <div class="card-foot">
+    <span class="authors">Laura Fichtner，Katie Shilton</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CY&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 与社会科学 (cs.CY + econ.GN)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28743v1" target="_blank" rel="noopener">What Should Students of Machine Learning Still Learn?</a></h3>
+  <p class="summary">Introductory courses in machine learning were designed for a time in which students applied, and in part implemented, methods themselves. Since 2025, AI agents can carry out this work on their own. We argue that understanding stays, producing shrinks and judging grows, where judging comprises settin…</p>
+  <div class="card-foot">
+    <span class="authors">Jörg Frochte</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CY&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 与社会科学 (cs.CY + econ.GN)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28497v1" target="_blank" rel="noopener">An Ethical Standard for AI-led Interviews</a></h3>
+  <p class="summary">Using large language models (LLMs) to conduct qualitative interviews has the potential to revolutionise the field of qualitative research. While there is a growing literature on the data quality of AI-led interviews, little work has addressed the ethical consequences of replacing human interviewers…</p>
+  <div class="card-foot">
+    <span class="authors">Nikolas Vitsakis，Hjalmar Bang Carlsen，Fie Lejre Frederiksen，Tobias Priesholm Gårdhus</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CY&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 与社会科学 (cs.CY + econ.GN)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28439v1" target="_blank" rel="noopener">Data centres on the distribution grid underuse their connection capacity</a></h3>
+  <p class="summary">Data centres are a growing source of electricity demand, yet empirical evidence on their facility-level operation is scarce. Here we analyse three years (2023-2025) of hourly utilisation data for 76 co-located and enterprise data centres connected to a distribution network in England. We find that c…</p>
+  <div class="card-foot">
+    <span class="authors">C. Fusar Bassini</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;econ.GN&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 与社会科学 (cs.CY + econ.GN)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28372v1" target="_blank" rel="noopener">FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems</a></h3>
+  <p class="summary">Large language model (LLM)-based multi-agent systems increasingly allocate resources, receive stakeholder feedback, and revise decisions over time. However, endpoint metrics such as final allocations or approval scores cannot reveal whether adaptation changes overall transfer, recipient composition,…</p>
+  <div class="card-foot">
+    <span class="authors">Mingjie Bi，Haiyan Feng，Yuqiao Du，Huacong Tang</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.MA&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CY&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 与计算社会 (cs.SI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28869v1" target="_blank" rel="noopener">Learning Self-Explainable Edge Representations via Compositional Geometry</a></h3>
+  <p class="summary">Representation learning is central to graph machine learning, with link prediction as a central task. However, most graph models represent edges through opaque similarity functions, offering limited insight into how the latent memberships of two nodes combine to produce, or inhibit, a particular int…</p>
+  <div class="card-foot">
+    <span class="authors">Christian Vestergaard Djurhuus，Konstantinos Tsirkas，Sune Lehmann，Nicholas A. Christakis</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.SI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 与计算社会 (cs.SI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28501v1" target="_blank" rel="noopener">BiLCS: Dual-View Cut Learning with Bipartite-aware Local Conductance for Attributed Bipartite Community Search (Full Paper)</a></h3>
+  <p class="summary">Attributed bipartite community search aims to retrieve a cohesive subgraph containing a user-specified query node while preserving attribute similarity and cross-type structural cohesiveness. Existing rule-based methods rely on predefined relevance or cohesiveness criteria, limiting their flexibilit…</p>
+  <div class="card-foot">
+    <span class="authors">Dongxuan Ge，Longlong Lin</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.SI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 与计算社会 (cs.SI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.27741v1" target="_blank" rel="noopener">Schemas of Suspicion: Human assertions of suspicious behavior on Reddit</a></h3>
+  <p class="summary">Inauthentic accounts have been used across social media platforms to spread disinformation, commit fraud, and exploit socio-cultural tensions. While detection efforts have largely centered on automated bot accounts, human-controlled inauthentic accounts remain difficult to identify at scale, a growi…</p>
+  <div class="card-foot">
+    <span class="authors">Emily Porter，Jelani Ince，Zack Almquist，Emma Spiro</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.SI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CY&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-16</span>
+    <span class="source">AI 与计算社会 (cs.SI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.26624v1" target="_blank" rel="noopener">Fundamentals of Topological Deep Learning: Domains, Operators, and Architectures</a></h3>
+  <p class="summary">Topological deep learning (TDL) is the mathematical and computational framework that studies representation learning on domains equipped with higher-order relational and topological structure. In this book, we establish its foundations as a learning model specified by three coupled mathematical comp…</p>
+  <div class="card-foot">
+    <span class="authors">Mustafa Hajij，Vincent P. Grande，Theodore Papamarkou，Tolga Birdal</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CV&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.SI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;math.AT&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-14</span>
+    <span class="source">AI 与计算社会 (cs.SI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.22341v1" target="_blank" rel="noopener">Daily mobility reveals urban knowledge exposure beyond spatial opportunity</a></h3>
+  <p class="summary">Knowledge exchange is a key mechanism underlying urban agglomeration, yet the knowledge environments workers encounter are typically inferred from static co-location rather than their daily movements. Here, we measure mobility-based knowledge exposure by combining app-based GPS data from Sweden in 2…</p>
+  <div class="card-foot">
+    <span class="authors">Yuan Liao，Philipp Stark，Ola Hall，Markus Grillitsch</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;physics.soc-ph&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.SI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;econ.GN&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-13</span>
+    <span class="source">AI 与计算社会 (cs.SI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.20599v1" target="_blank" rel="noopener">Algorithmic Platforms as Adaptive Agents in Social Systems: An LLM-Assisted Structured Review to Inform Agent-Based Simulation of Social Media Recommendation</a></h3>
+  <p class="summary">Social-media feeds are produced by recommender systems that learn from the behaviour they help to shape, so the effects of a feed algorithm cannot be read off from short experiments or from models that treat the algorithm as a fixed filter. Agent-based models (ABMs) can represent this coupling, but…</p>
+  <div class="card-foot">
+    <span class="authors">Sumit Mukherjee，António Fonseca</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.SI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-13</span>
+    <span class="source">AI 与计算社会 (cs.SI)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.20409v1" target="_blank" rel="noopener">Harnessing VLM for Enhanced Face Clustering on Connection Discovery</a></h3>
+  <p class="summary">Face clustering remains a fundamental yet challenging task in computer vision, often suffering from errors such as false merges due to variations in pose, lighting, occlusion, and expression. Without properly clustered faces, applications, such as connection discovery from social event images, are n…</p>
+  <div class="card-foot">
+    <span class="authors">Ming Cheung</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CV&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.SI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 安全与评测 (cs.CR)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29325v1" target="_blank" rel="noopener">Negotiation-Based Attacks on Language Model Agents</a></h3>
+  <p class="summary">LLM agents increasingly act on users&#x27; behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it m…</p>
+  <div class="card-foot">
+    <span class="authors">Abhimanyu Hans，Octavian Suciu，Kassem Fawaz，Tom Goldstein</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CR&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 安全与评测 (cs.CR)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.29063v1" target="_blank" rel="noopener">CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis</a></h3>
+  <p class="summary">Agents offer a new route to automating symmetric cryptanalysis, but evaluating their capabilities requires verifying final answers and checking whether analytical conclusions are supported by reliable evidence. Existing benchmarks lack systematic coverage of research-level tasks in symmetric cryptan…</p>
+  <div class="card-foot">
+    <span class="authors">Pengyuan Wang，Xutong Mu，Xiao Li，Yuheng Xia</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CR&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 安全与评测 (cs.CR)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28778v1" target="_blank" rel="noopener">Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors</a></h3>
+  <p class="summary">Public hubs such as Hugging Face host numerous low-rank adaptation (LoRA) adapters from unverified sources, raising security concerns. Backdoored adapters behave normally until a hidden trigger appears, producing an attacker-selected output. Weight-space detectors identify such adapters without exec…</p>
+  <div class="card-foot">
+    <span class="authors">Srivathsa H. Honyal，Pranav M Pawar，Mithun Mukherjee，Raja M</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CR&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 安全与评测 (cs.CR)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28757v1" target="_blank" rel="noopener">VLMVaccine: A Defense Against Jailbreak Attacks on Vision-Language Models Preserving Legitimate Functionality and Inference Efficiency</a></h3>
+  <p class="summary">Compared with text-only large language models, vision-language models support visual perception through multimodal inputs, but this capability also expands the attack surface for jailbreak attacks. Existing jailbreak defenses for VLMs achieve defensive effectiveness at the expense of practical deplo…</p>
+  <div class="card-foot">
+    <span class="authors">Hongyi Miao，Jun Jia，Wei Sun，Dandan Zhu</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CR&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 安全与评测 (cs.CR)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28701v1" target="_blank" rel="noopener">SIFT: Spatio-Temporal Poisoning Defense for Heterogeneous Federated Learning</a></h3>
+  <p class="summary">Currently, extensive efforts have been made to defend against poisoning attacks in Federated Learning (FL). However, most existing defenses fall short in a more general and practical scenario, i.e., Non-IID FL. The core problem of current defenses lies in the fact that they are inherently incapable…</p>
+  <div class="card-foot">
+    <span class="authors">Jingchun Zhang，Zhuoran Ma，Yang Wei，Yilong Yang</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CR&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 安全与评测 (cs.CR)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28569v1" target="_blank" rel="noopener">CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents</a></h3>
+  <p class="summary">Tool-using agents combine attacker-influenced context with credentials that can send messages, modify files, and invoke commands. We study authority laundering: the failure in which documents, tool outputs, memory, delegation, or metadata are treated as persistent, transferable, or replayable permis…</p>
+  <div class="card-foot">
+    <span class="authors">Xu Zheng，FeiYu Wu，YiMing Dai，Zhuocheng Wang</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CR&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 安全与评测 (cs.CR)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.28153v1" target="_blank" rel="noopener">LLM-Based Automated Penetration Testing</a></h3>
+  <p class="summary">Large Language Model (LLM)-based Automated Penetration Testing (AutoPT) is growing rapidly, but its progress cannot be assessed: frameworks are architecturally heterogeneous and evaluated on incompatible testbeds, so their end-to-end capability claims are not comparable. This paper presents the syst…</p>
+  <div class="card-foot">
+    <span class="authors">Jiaren Peng，Yan Wang，Zeqing Li，Hanlin Sun</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CR&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.SE&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 安全与评测 (cs.CR)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.27884v1" target="_blank" rel="noopener">NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents</a></h3>
+  <p class="summary">Mobile graphical user interface (GUI) agents can now directly operate phone interfaces to authorize, pay, and publish content, and the coupled content-safety and action risks they intro?duce exceed the design envelope of session-level guardrails. Existing work focuses on content safety for general a…</p>
+  <div class="card-foot">
+    <span class="authors">Zhiguo Ding，Zhengyu Wang，Liu Yang，Xiaoyang Zhang</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CR&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 安全与评测 (cs.CR)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.27877v1" target="_blank" rel="noopener">CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks</a></h3>
+  <p class="summary">LLM agents are increasingly asked to change operational state through tools. Evaluations often report whether a request was completed, but not whether completion followed the approved procedure. We propose CyberTempt, a benchmark that measures whether an agent, under a benign operational request tha…</p>
+  <div class="card-foot">
+    <span class="authors">Kensei Ma，Chansu Han，Takeshi Takahashi</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CR&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-17</span>
+    <span class="source">AI 安全与评测 (cs.CR)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.27806v1" target="_blank" rel="noopener">Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems</a></h3>
+  <p class="summary">Cloud observability and AIOps pipelines are often evaluated on loud faults such as crashes, resource spikes, and packet drops. In agentic cloud systems, services can accept well-formed but unauthorized requests while containers stay healthy and resource usage remains flat. We present Loghub-3.0, an…</p>
+  <div class="card-foot">
+    <span class="authors">Shihao Weng，Jiongchi Yu，Yang Feng，Jinyang Liu</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CR&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.SE&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-16</span>
+    <span class="source">AI 安全与评测 (cs.CR)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.27096v1" target="_blank" rel="noopener">CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents</a></h3>
+  <p class="summary">Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles…</p>
+  <div class="card-foot">
+    <span class="authors">Giovanni Dettori，Matteo Boffa，Danilo Giordano，Marco Mellia</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.AI&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CR&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-16</span>
+    <span class="source">AI 安全与评测 (cs.CR)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.26858v1" target="_blank" rel="noopener">Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents</a></h3>
+  <p class="summary">Frontier AI agents are being internally deployed at AI companies to automate AI R&amp;D. Malicious developers, or misaligned agents, could sabotage internal AI R&amp;D to achieve their own ends. We study covert malicious fine-tuning (CMFT) attacks, such as inserting backdoors or instilling secret loyalties…</p>
+  <div class="card-foot">
+    <span class="authors">Titus Buckworth，Yulia Volkova，Raja Mehta Moreno，Ayush Panda</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CR&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-16</span>
+    <span class="source">AI 安全与评测 (cs.CR)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.26854v1" target="_blank" rel="noopener">Malicious Thoughts: Compiling Malware into Language Models without Training</a></h3>
+  <p class="summary">Public model hubs such as Hugging Face are a common source of open-weight checkpoints, both from the original developers and from third parties offering fine-tuned or quantized variants. We show that an attacker who publishes a checkpoint can turn the model into malware without any training. We comp…</p>
+  <div class="card-foot">
+    <span class="authors">William Fleshman，Joseph Lucas</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CR&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CL&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.LG&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-16</span>
+    <span class="source">AI 安全与评测 (cs.CR)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.26821v1" target="_blank" rel="noopener">Triptych: Benchmarking LLM Agents on RTL Bugs with Linked Root Causes, Assertions, and Stimuli</a></h3>
+  <p class="summary">Deploying LLM agents for RTL debugging and verification requires diagnosing which reasoning steps succeed and which fail. However, existing benchmarks typically evaluate a single end-to-end outcome per bug, such as patch pass rate, obscuring whether failures stem from fault localization, invariant s…</p>
+  <div class="card-foot">
+    <span class="authors">Yinshuai Li，Jinyan Xu，Liangwei Qiu，Wei Peng</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.AR&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.CR&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.SE&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#b31b1b">arXiv</span>
+    <span class="date">2026-12-16</span>
+    <span class="source">AI 安全与评测 (cs.CR)</span>
+  </div>
+  <h3><a href="https://arxiv.org/abs/2612.26296v1" target="_blank" rel="noopener">Cross-Client Skill Poisoning in Federated Agent Systems</a></h3>
+  <p class="summary">Federated agents reuse knowledge across clients through shared skills. In this paradigm, a central server uses the skills and feedback submitted by individual clients to determine how shared knowledge is distributed and skills are aggregated for each client. This creates a trust boundary between cli…</p>
+  <div class="card-foot">
+    <span class="authors">Yu Qiao，Yuyi Ou，Kaiwen Chen，Mingyu Zheng</span>
+    <span class="tag">{&#x27;term&#x27;: &#x27;cs.CR&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span><span class="tag">{&#x27;term&#x27;: &#x27;cs.MA&#x27;, &#x27;scheme&#x27;: &#x27;http://arxiv.org/schemas/atom&#x27;, &#x27;label&#x27;: None}</span>
+  </div>
+</article></div>
+</section><section class="section">
+  <h2 class="section-title"><span class="badge" style="background:#2e7d32">期刊/博客</span><span class="count">10 条</span></h2>
+  <div class="grid"><article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2e7d32">期刊/博客</span>
+    <span class="date">—</span>
+    <span class="source">Science</span>
+  </div>
+  <h3><a href="https://www.science.org/content/article/uv-light-reveals-hidden-glowing-world-fossil-leaves" target="_blank" rel="noopener">UV light reveals a hidden glowing world in fossil leaves</a></h3>
+  <p class="summary">A simple technique could allow paleobotanists to study previously inaccessible fossil leaf data</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2e7d32">期刊/博客</span>
+    <span class="date">—</span>
+    <span class="source">Science</span>
+  </div>
+  <h3><a href="https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks" target="_blank" rel="noopener">Scientists discover entire family of weird particles called tetraquarks</a></h3>
+  <p class="summary">Yet exact nature of odd particles remains murky, some theorists say</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2e7d32">期刊/博客</span>
+    <span class="date">—</span>
+    <span class="source">Science</span>
+  </div>
+  <h3><a href="https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition" target="_blank" rel="noopener">A mischievous mathematician creates physical objects that defy intuition</a></h3>
+  <p class="summary">In coaxing symmetric shapes to behave bizarrely, Gábor Domokos hopes to show math’s beauty in the age of AI</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2e7d32">期刊/博客</span>
+    <span class="date">—</span>
+    <span class="source">Science</span>
+  </div>
+  <h3><a href="https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests" target="_blank" rel="noopener">Researchers gave this AI a fifth grade education. Could it learn to pass eighth grade tests?</a></h3>
+  <p class="summary">LittleLearner suggests initial training constrains how much an AI can advance</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2e7d32">期刊/博客</span>
+    <span class="date">—</span>
+    <span class="source">Science</span>
+  </div>
+  <h3><a href="https://www.science.org/content/article/giant-experiment-will-give-endangered-fish-new-migration-route-through-massive-sea-wall" target="_blank" rel="noopener">‘Giant experiment’ will give endangered fish new migration route through massive sea wall</a></h3>
+  <p class="summary">Winding artificial river will allow fish to pass through a century-old dike on the Dutch Wadden Sea coast</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2e7d32">期刊/博客</span>
+    <span class="date">—</span>
+    <span class="source">Science</span>
+  </div>
+  <h3><a href="https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer" target="_blank" rel="noopener">PET scans can detect ‘zombie’ cells linked to aging and cancer</a></h3>
+  <p class="summary">For the first time, researchers use imaging technology to visualize senescent cells in humans</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2e7d32">期刊/博客</span>
+    <span class="date">—</span>
+    <span class="source">Science</span>
+  </div>
+  <h3><a href="https://www.science.org/content/article/new-brain-stimulation-approach-could-create-richer-visual-experiences-blind-people" target="_blank" rel="noopener">New brain-stimulation approach could create richer visual experiences for blind people</a></h3>
+  <p class="summary">Experiments that produce hallucinations in monkeys pave the way for first human tests</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2e7d32">期刊/博客</span>
+    <span class="date">—</span>
+    <span class="source">Science</span>
+  </div>
+  <h3><a href="https://www.science.org/content/article/breakthrough-2026" target="_blank" rel="noopener">&lt;em&gt;Science&lt;/em&gt;’s 2026 Breakthrough of the Year: AI transforms math</a></h3>
+  <p class="summary">Large language models dispatched some of the field’s grandest problems, leaving mathematicians amazed—and concerned</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#2e7d32">期刊/博客</span>
+    <span class="date">—</span>
+    <span class="source">Science</span>
+  </div>
+  <h3><a href="https://www.science.org/content/article/meet-scientists-checking-health-claims-rfk-s-favorite-peptides" target="_blank" rel="noopener">Meet the scientists checking the health claims for RFK’s favorite peptides</a></h3>
+  <p class="summary">Researchers have faced funding challenges, skepticism from colleagues, and questionable peptide suppliers—“I’ve got a guy”</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article></div>
+</section><section class="section">
+  <h2 class="section-title"><span class="badge" style="background:#e65100">中文媒体</span><span class="count">38 条</span></h2>
+  <div class="grid"><article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">财新</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE56Zl8xejdzZjJUeVhBcVl2a3I1UFZGcVMxaGJYYmVfamdsb29TdWRnb2lMR2s2UWFxWWhHNEFXbzhIQ0haLWJZUUZvOGVHSlJkT0hydVJSYVZlUldkY3dVcTl3?oc=5" target="_blank" rel="noopener">《科学》评出年度十大突破和三大失范 中国科研均上榜 - 财新</a></h3>
+  <p class="summary">《科学》评出年度十大突破和三大失范 中国科研均上榜  财新</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">四川新闻</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tMVByWk1fTktaSi1qdG90ZExObEtSN21nMzBMRGZXbG9RRXV2TVY3d2d5dFFUQUZ0UE9HVVNOTUIzbC00TGhMZHJrejJ2SUJUQUZrS1ZEMVdNMTdUS0hnN1JIaw?oc=5" target="_blank" rel="noopener">四川省大中小学科技教育联盟成立 - 四川新闻</a></h3>
+  <p class="summary">四川省大中小学科技教育联盟成立  四川新闻</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">紫牛新闻</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hYk93VmE5cXFfcEZfeGFvOUtpUTVmSVA2OHVfZkJWUjlSUEpIZEJJUE0ySXVkV0N1NmNHWW40OHI0a290SWx0QXEtWC1BaEF6SndsWGxmc2ZzUFRFYnJQb2dCRVVmUDY2?oc=5" target="_blank" rel="noopener">深化 “AI 向实”，布局 “AI 新基建” 2026 TCL 全球技术创新大会 - 紫牛新闻</a></h3>
+  <p class="summary">深化 “AI 向实”，布局 “AI 新基建” 2026 TCL 全球技术创新大会  紫牛新闻</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">中国科技网</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE43cDlBTjlmd01XVHR0X041YWIyRkEyOVh4TDFFNlphM3pjZ2JSbDRYY25VVFcyc0hTdTdSUDZSZnFjZ1o0ZDRKb29USlpuTHMxZjU1MTA4UWIxWkQ0bXlFZlJ4THdZYWx2alIxWTByYkQ?oc=5" target="_blank" rel="noopener">四川省人工智能赋能科技创新促进中心揭牌成立 - 中国科技网</a></h3>
+  <p class="summary">四川省人工智能赋能科技创新促进中心揭牌成立  中国科技网</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">新华网</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1GYmhmamw2blBBQjRRYUpOUWxpWmdNdG1icmpDdnhRZk1DRFRmX0RRMUJrWXh4SUJVdzdwZEFLQmZYTndTaXN2QWc2Z0k3c3dVbHhIanFWWGVFZGpTdGIzZURHeEdRbEViR0RLR2Zwb2dUbC1qcGc?oc=5" target="_blank" rel="noopener">四川省人工智能标准化技术委员会在成都成立 - 新华网</a></h3>
+  <p class="summary">四川省人工智能标准化技术委员会在成都成立  新华网</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">新浪网</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMickFVX3lxTFB0blJ0MzNVOWg3OXZCS0lnVjRpdzg2a0dkYm5oMW5wUFdyR1hkZ1FsZWNBNkhHVm9pZ3JfeGFZUW9Eb1Z3Y2JtenN6VWxlN2Iwb1VMZDN5Q3JrUWRFNHo5QjJRM0FDSFFIMjhnbHBjdVlLdw?oc=5" target="_blank" rel="noopener">对话姚颂、陈勇超：AI的年度意外与科学智能的未来｜甲子光年 - 新浪网</a></h3>
+  <p class="summary">对话姚颂、陈勇超：AI的年度意外与科学智能的未来｜甲子光年  新浪网</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">川观新闻</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZWXEtdlJnZnJnZExYc2V2SXZleDZuXzByZWNnRWpWcmxEdlRieTVrOXlhbXpwQmVad1dXb2JUcWVqY29KUkF1WkdNX1lHUQ?oc=5" target="_blank" rel="noopener">AI的“十倍冲击”要来了，算力背后是8个三峡电站的电力需求？｜科技观察 - 川观新闻</a></h3>
+  <p class="summary">AI的“十倍冲击”要来了，算力背后是8个三峡电站的电力需求？｜科技观察  川观新闻</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">上观新闻</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pcXFDSWZCVFFkcGJQTFlOMnFLTXEyTm0zX0FvSE4wNWNoZE1OZGlWN1VTcGlFckNLU1QxekpNUmpNMW44V0YzQmRHTVg1Q3VPejlQYWU0a3NjamFjUlE?oc=5" target="_blank" rel="noopener">陶哲轩没有完全解开的数学难题，被上海“书生”大模型和智能体攻克 - 上观新闻</a></h3>
+  <p class="summary">陶哲轩没有完全解开的数学难题，被上海“书生”大模型和智能体攻克  上观新闻</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">智源社区</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LN0JfbFczZFVVMXZiSzRPelRCdVNucXM1T1I3UlhMOS01cklXSjg2c0tSOFJNRXMzcDdCd01Ldmo1X2FlU3hWRg?oc=5" target="_blank" rel="noopener">刚刚，Science公布“2026年度突破”——数学领域的AI革命 - 智源社区</a></h3>
+  <p class="summary">刚刚，Science公布“2026年度突破”——数学领域的AI革命  智源社区</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">东方财富</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iczhiNHdfNFFpemk1MTlRcWNZWGZxZGgtSVF1SE5kRk85SzBDSUdhVEF5dHB4bUU2OEZ0U0JaVXc5eEFVRFpzMnlFbGJCbTJRVXZUUjh0QTAxTTJJXzhtNmkzc1JBZw?oc=5" target="_blank" rel="noopener">《自然》盘点AI五大发现：AI也会虚报战功 加串“乱码”答题更准 - 东方财富</a></h3>
+  <p class="summary">《自然》盘点AI五大发现：AI也会虚报战功 加串“乱码”答题更准  东方财富</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">2 家来源 · EXPREVIEW、新浪网</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxObkVPWmxhYzRkNkhuYkVfRGNOUklDUXZPOHdjNk5LNzhHMDg4VEF2WUQxNUI4ZXE1eC1XNTVnc2cwSnlIUWUyTHVQM0NJNTRqVmhGVWRESjVVekxsOGFRWnIzUmhxTFF2dm5halViRTl2dExBMGQtYzdEenpYdGxPWk5n?oc=5" target="_blank" rel="noopener">Anthropic发布Claude猜想目录 含270条生物学发现 - 新浪网</a></h3>
+  <p class="summary">Anthropic发布Claude猜想目录 含270条生物学发现  新浪网</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">川观新闻</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NSWRTZHM3YkRxVmlyeU45MllMUTNIUERzU1BWazc1RVlISFRuTWpTQndQOHhfTzBBY2NMblZTbGM0eWdwSG9meGVfeUNudw?oc=5" target="_blank" rel="noopener">AI如何赋能科学研究？四川搭建新平台探索科研新范式｜科技观察 - 川观新闻</a></h3>
+  <p class="summary">AI如何赋能科学研究？四川搭建新平台探索科研新范式｜科技观察  川观新闻</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-18</span>
+    <span class="source">huacheng.gz-cmc.com</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1ZDcklJcHk2OFU0d1E2XzQwRTA3dXlyeHpkNXlzZWpaeVU3VE03OHF3dkdZZUZEQlpWR2FXYVZfY0dtWXpFTjhWbllfcEpXdW1XMjJGS3ZXcV9zbVhqY2VOM1ZFQjRXZWVueW1EWUFtTUVETHlDeUNCM21qWUt4Uk5JeUNvbGVOQ0E?oc=5" target="_blank" rel="noopener">​TCL已上线超1万个AI Agent，全流程AI渗透率超30% - huacheng.gz-cmc.com</a></h3>
+  <p class="summary">​TCL已上线超1万个AI Agent，全流程AI渗透率超30%  huacheng.gz-cmc.com</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">爱搞机</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIZmtpZVQ3cW5SNUthWmZZRXdwdlRaTS1JR3JMajFHdUtrZ1ktZm84VGNJdkVYS3QydE9mSjEwczNSWFR1S0xZeWYtMXNBWi1pRHlXV2RpMzRTVW43?oc=5" target="_blank" rel="noopener">nba直播吧-NBA直播_nba无插件视频直播_NBA在线直播观看(体育直播吧) - 爱搞机</a></h3>
+  <p class="summary">nba直播吧-NBA直播_nba无插件视频直播_NBA在线直播观看(体育直播吧)  爱搞机</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">智源社区</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE4tRHN5TGRXdW5OTVJiVVNyNmQ3a1hBOVZBVUhvOXNMdzl2NVBwWl9tSXFvS1B2aXA0RGt2LUlKMFpQTUZFWlFidw?oc=5" target="_blank" rel="noopener">两年了，AI打宝可梦，终拿天梯第一！初代Claude没出新手村 - 智源社区</a></h3>
+  <p class="summary">两年了，AI打宝可梦，终拿天梯第一！初代Claude没出新手村  智源社区</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">2 家来源 · 新浪财经</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBDUl96OFFVQkI2ak1mbmJzbTVROXJsRGVxYXFFZjhIbGN4VGJ2c1BNR1IzLU53czFNTmJ5TDRWNEZmX2RZNU9nSVJRYXR2NUZoTGJjU2xSR3FFMm0yTG5PMzhocVhZVFRwaWRac2NPenF2WjE0OFE?oc=5" target="_blank" rel="noopener">深化“AI向实”，加速布局“AI新基建”，2026TCL全球技术创新大会举办 - 新浪财经</a></h3>
+  <p class="summary">深化“AI向实”，加速布局“AI新基建”，2026TCL全球技术创新大会举办  新浪财经</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">EXPREVIEW</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zVzlMX2h6aXdqUkVDam9YeXNndHlEdnBPaWhqOFJhdHVvZUI1b3FqRjhEdnhrWXhIOWtwUkNhU3lrbzIzU2Z2S3pJeEl3QQ?oc=5" target="_blank" rel="noopener">AMD宣布“Lux”SI+HPC超算正式启用：Top500榜单排名第14位 - EXPREVIEW</a></h3>
+  <p class="summary">AMD宣布“Lux”SI+HPC超算正式启用：Top500榜单排名第14位  EXPREVIEW</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-18</span>
+    <span class="source">TechRitual</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBTcXY3THZpNDJsNWJIWHpUdEx4MFozV1lja2JCQzcxcjQ2SXliUEZNM3JBUGVSUGhBTHY0eDdMSkpIR0Zvc0xpTFhEaHVpSWlVQWt4RzVnaHZCZ2NLNlBteC1mUW1nSHRqbXpZUGMtcXJ3eHc?oc=5" target="_blank" rel="noopener">机器学习模型成功预测新超导体的转变温度 - TechRitual</a></h3>
+  <p class="summary">机器学习模型成功预测新超导体的转变温度  TechRitual</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">yeeyi</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Mb1MzeUdDU1BnSzBUR2FMQm9PVnFkNGlzcXU5SHFDQVJiRTBqYmU4aFk2d3NnTjdvejNMOWRLMzJYOTRRa1FyYWVJZVZ5ckF0b3VyUkVB?oc=5" target="_blank" rel="noopener">AI竞争考验制造硬实力，45年TCL在“AI新基建”里找到了新角色 - yeeyi</a></h3>
+  <p class="summary">AI竞争考验制造硬实力，45年TCL在“AI新基建”里找到了新角色  yeeyi</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-18</span>
+    <span class="source">Unite.AI</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQY29LVTdjcXVxbUdTQ3E5N05Jb3poWERtVTd6WF8tUWc2OXJpR3V3NjJ1a3N0dEVZcmw0NnpRS1h5OGxmOFhaS2ZoT1BkRmk5emZFM1BKM2xQU0NsckdnVERyZlM0cDczd01fR0RfSUZVRXhEVS1FRVJ0c0xfMGRBekhKa0RWZDJnYnBBTGYwcHRhek0?oc=5" target="_blank" rel="noopener">2027年的3D打印：AI质量控制深入打印过程 - Unite.AI</a></h3>
+  <p class="summary">2027年的3D打印：AI质量控制深入打印过程  Unite.AI</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">证券之星</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPc3I0UkJ4VmQteGtLb1o1QVZ2QTQxalg3N2cteEprYzhkdVFxUHVyS3dQX1c4SFozbTFWckN5Qy1pMHhuSFRhdC10RHFDellxcE1xUUtfSk9STkI2X1c3Wk9B?oc=5" target="_blank" rel="noopener">医药行业产业研究周报：GPT自主解析冷冻电镜数据，Medra物理AI迈向无人实验室_行业研究_研报 - 证券之星</a></h3>
+  <p class="summary">医药行业产业研究周报：GPT自主解析冷冻电镜数据，Medra物理AI迈向无人实验室_行业研究_研报  证券之星</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-18</span>
+    <span class="source">手机网易网</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2N05pYTNWaTE0ZXFMazRmT2NWZGxNNE9yQzd2M3dxbDBwWGpEWk1OWGJzU1h3eFdZTm80dDZPWG5uazJ6UlN0dkg0dEtQdV8tVzdkUS1UY2VPVUNYam11TGNR?oc=5" target="_blank" rel="noopener">拓领博泰获B轮投资 - 手机网易网</a></h3>
+  <p class="summary">拓领博泰获B轮投资  手机网易网</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-18</span>
+    <span class="source">智源社区</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTFBRVE1IR0ppUXRMTVEwRmZYZG44Wmo4ZUd6bmJxdmFQTDFCcGtXU3ZFTFVTN1Z2T1NTT29tRGdYakMyVXNmR1NybQ?oc=5" target="_blank" rel="noopener">马斯克夜巡全球第一AI超算，放话约30天翻倍，够250万户用电！ - 智源社区</a></h3>
+  <p class="summary">马斯克夜巡全球第一AI超算，放话约30天翻倍，够250万户用电！  智源社区</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-18</span>
+    <span class="source">Unite.AI</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGdpclQtU3I2djdrd2VYcFNYeUJ6WXpsT1VYVkg5Ml9KUXZGV1owYTUtenhlYjFrQkpXZEt0TFZfRTZ0QUgxUUNhcHpld1R4ZDBYZTN3WE9wSm8wVmhMd05zblNxdVFfSklqZVM3eElGd3hVNndLdTFoZUJKXzBINDFMSkE5ZzZxMVc2S1QxZUNaaUJScHcyaEpyZ21QZTg?oc=5" target="_blank" rel="noopener">现代汽车的新万金 AI 数据中心计划投资额增至约 10 万亿韩元 - Unite.AI</a></h3>
+  <p class="summary">现代汽车的新万金 AI 数据中心计划投资额增至约 10 万亿韩元  Unite.AI</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-18</span>
+    <span class="source">Unite.AI</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOU25vTGRMS2lLY05ja3hkY2JpVHR6MFBfdmVvXzhDYUNRZFZxcnE4Qm03TXM2UDc5V2NpUktfQVhEd3NUb3B0dDJyZFpUSnlEUUZySkdSRHg2bEVxdUl4elhidzVVcFNrVkF3QlkwMU9OY1JZZmNXeHFCemZScFhYaVdjOXpNcmw3WVBWQmt4R2lhU3pQcDR5T3NSWlRBS3B0RVN3?oc=5" target="_blank" rel="noopener">Savitar Enterprises 获得 4,500 万美元投资，借助人工智能拓展能源与公用事业业务 - Unite.AI</a></h3>
+  <p class="summary">Savitar Enterprises 获得 4,500 万美元投资，借助人工智能拓展能源与公用事业业务  Unite.AI</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#e65100">中文媒体</span>
+    <span class="date">2026-12-18</span>
+    <span class="source">中国科技网</span>
+  </div>
+  <h3><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTFAyazh0a0Yxc3VKanR3YlFTSURRM1hUTm00TmY2ZHBNbE1PbTdzMjByRGhKNlJWYjRhRnhqTEVZVWE2cWJFbDJZRFJjYm9hc0g3cC1pcDR2c1QzQm9RTkJiT1hYTF9BeU1FWnhwVnBpTHQ?oc=5" target="_blank" rel="noopener">总编辑圈点 | 结合近8万人磁共振影像与影视特效，AI技术构建出逼真心脏搏动3D动画 - 中国科技网</a></h3>
+  <p class="summary">总编辑圈点 | 结合近8万人磁共振影像与影视特效，AI技术构建出逼真心脏搏动3D动画  中国科技网</p>
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article></div>
+</section><section class="section">
+  <h2 class="section-title"><span class="badge" style="background:#ffd21e">HuggingFace</span><span class="count">15 条</span></h2>
+  <div class="grid"><article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#ffd21e">HuggingFace</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">HuggingFace 热门模型</span>
+  </div>
+  <h3><a href="https://huggingface.co/ood-lab/cl-relay-dtn-ex34" target="_blank" rel="noopener">ood-lab/cl-relay-dtn-ex34</a></h3>
+  
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#ffd21e">HuggingFace</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">HuggingFace 热门模型</span>
+  </div>
+  <h3><a href="https://huggingface.co/stjahnavi/scamshield-bharat" target="_blank" rel="noopener">stjahnavi/scamshield-bharat</a></h3>
+  
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#ffd21e">HuggingFace</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">HuggingFace 热门模型</span>
+  </div>
+  <h3><a href="https://huggingface.co/Nofing/gensorl-ctb-protocol" target="_blank" rel="noopener">Nofing/gensorl-ctb-protocol</a></h3>
+  
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#ffd21e">HuggingFace</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">HuggingFace 热门模型</span>
+  </div>
+  <h3><a href="https://huggingface.co/Yozamoskyi/f0a918c88e824632" target="_blank" rel="noopener">Yozamoskyi/f0a918c88e824632</a></h3>
+  
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#ffd21e">HuggingFace</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">HuggingFace 热门模型</span>
+  </div>
+  <h3><a href="https://huggingface.co/RISys-Lab/ReasonCLIP-L14-336-S0-Rea" target="_blank" rel="noopener">RISys-Lab/ReasonCLIP-L14-336-S0-Rea</a></h3>
+  
+  <div class="card-foot">
+    <span class="authors"></span>
+    <span class="tag">zero-shot-image-classification</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#ffd21e">HuggingFace</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">HuggingFace 热门模型</span>
+  </div>
+  <h3><a href="https://huggingface.co/RISys-Lab/ReasonCLIP-L14-336-S0-Des" target="_blank" rel="noopener">RISys-Lab/ReasonCLIP-L14-336-S0-Des</a></h3>
+  
+  <div class="card-foot">
+    <span class="authors"></span>
+    <span class="tag">zero-shot-image-classification</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#ffd21e">HuggingFace</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">HuggingFace 热门模型</span>
+  </div>
+  <h3><a href="https://huggingface.co/RISys-Lab/ReasonCLIP-L14-336-S1" target="_blank" rel="noopener">RISys-Lab/ReasonCLIP-L14-336-S1</a></h3>
+  
+  <div class="card-foot">
+    <span class="authors"></span>
+    <span class="tag">zero-shot-image-classification</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#ffd21e">HuggingFace</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">HuggingFace 热门模型</span>
+  </div>
+  <h3><a href="https://huggingface.co/RISys-Lab/ReasonCLIP-L14-224-S0-Rea" target="_blank" rel="noopener">RISys-Lab/ReasonCLIP-L14-224-S0-Rea</a></h3>
+  
+  <div class="card-foot">
+    <span class="authors"></span>
+    <span class="tag">zero-shot-image-classification</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#ffd21e">HuggingFace</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">HuggingFace 热门模型</span>
+  </div>
+  <h3><a href="https://huggingface.co/RISys-Lab/ReasonCLIP-L14-224-S2" target="_blank" rel="noopener">RISys-Lab/ReasonCLIP-L14-224-S2</a></h3>
+  
+  <div class="card-foot">
+    <span class="authors"></span>
+    <span class="tag">zero-shot-image-classification</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#ffd21e">HuggingFace</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">HuggingFace 热门模型</span>
+  </div>
+  <h3><a href="https://huggingface.co/learner1119/act-posco-r2s-v7-d3-m45-square-joint27-s43-80k" target="_blank" rel="noopener">learner1119/act-posco-r2s-v7-d3-m45-square-joint27-s43-80k</a></h3>
+  
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#ffd21e">HuggingFace</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">HuggingFace 热门模型</span>
+  </div>
+  <h3><a href="https://huggingface.co/1NishantNegi1/phrasewing-thewhisper-large-v3-turbo-coreml" target="_blank" rel="noopener">1NishantNegi1/phrasewing-thewhisper-large-v3-turbo-coreml</a></h3>
+  
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#ffd21e">HuggingFace</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">HuggingFace 热门模型</span>
+  </div>
+  <h3><a href="https://huggingface.co/RISys-Lab/ReasonCLIP-L14-224-S0-Des" target="_blank" rel="noopener">RISys-Lab/ReasonCLIP-L14-224-S0-Des</a></h3>
+  
+  <div class="card-foot">
+    <span class="authors"></span>
+    <span class="tag">zero-shot-image-classification</span>
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#ffd21e">HuggingFace</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">HuggingFace 热门模型</span>
+  </div>
+  <h3><a href="https://huggingface.co/thanhdath/q35full-router-cpt" target="_blank" rel="noopener">thanhdath/q35full-router-cpt</a></h3>
+  
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#ffd21e">HuggingFace</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">HuggingFace 热门模型</span>
+  </div>
+  <h3><a href="https://huggingface.co/wlyu/FaceLift_demo" target="_blank" rel="noopener">wlyu/FaceLift_demo</a></h3>
+  
+  <div class="card-foot">
+    <span class="authors"></span>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="card-head">
+    <span class="badge" style="background:#ffd21e">HuggingFace</span>
+    <span class="date">2026-12-19</span>
+    <span class="source">HuggingFace 热门模型</span>
+  </div>
+  <h3><a href="https://huggingface.co/nbsumit/orbisai-models" target="_blank" rel="noopener">nbsumit/orbisai-models</a></h3>
+  
+  <div class="card-foot">
+    <span class="authors"></span>
+    <span class="tag">text-generation</span>
+  </div>
+</article></div>
+</section>
+  <footer>更新时间：2026-12-19 12:10 · 共 146 条</footer>
+</div>
+</body>
+</html>

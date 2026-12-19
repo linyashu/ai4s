@@ -1,0 +1,832 @@
+{
+  "updated": "2026-12-19T12:11:56.437748",
+  "leaderboards": {
+    "LMArena": [],
+    "Artificial Analysis": [
+      {
+        "rank": 1,
+        "model": "Image 21: Anthropic",
+        "score": "51.2",
+        "org": "$32.63",
+        "url": "https://artificialanalysis.ai/img/logos/anthropic.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj",
+        "votes": "",
+        "price": "253.82",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 2,
+        "model": "Image 22: OpenAI",
+        "score": "16.3",
+        "org": "$8.06",
+        "url": "https://artificialanalysis.ai/img/logos/openai.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj",
+        "votes": "",
+        "price": "151.77",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 3,
+        "model": "Image 23: Google",
+        "score": "20.9",
+        "org": "$7.52",
+        "url": "https://artificialanalysis.ai/img/logos/google.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj",
+        "votes": "",
+        "price": "52.06",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 4,
+        "model": "Image 24: Anthropic",
+        "score": "28.8",
+        "org": "$12.22",
+        "url": "https://artificialanalysis.ai/img/logos/anthropic.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj",
+        "votes": "",
+        "price": "356.76",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 5,
+        "model": "Image 25: Google",
+        "score": "25.8",
+        "org": "$8.80",
+        "url": "https://artificialanalysis.ai/img/logos/google.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj",
+        "votes": "",
+        "price": "64.70",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 6,
+        "model": "Image 26: Google",
+        "score": "10.8",
+        "org": "$3.80",
+        "url": "https://artificialanalysis.ai/img/logos/google.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj",
+        "votes": "",
+        "price": "25.89",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 7,
+        "model": "Image 27: OpenAI",
+        "score": "12.0",
+        "org": "$1.14",
+        "url": "https://artificialanalysis.ai/img/logos/openai.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj",
+        "votes": "",
+        "price": "105.36",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 8,
+        "model": "Image 28: Anthropic",
+        "score": "38.9",
+        "org": "$12.25",
+        "url": "https://artificialanalysis.ai/img/logos/anthropic.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj",
+        "votes": "",
+        "price": "261.49",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 9,
+        "model": "Image 29: Google",
+        "score": "14.4",
+        "org": "$3.61",
+        "url": "https://artificialanalysis.ai/img/logos/google.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj",
+        "votes": "",
+        "price": "37.33",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 10,
+        "model": "Image 30: OpenAI",
+        "score": "22.0",
+        "org": "$1.08",
+        "url": "https://artificialanalysis.ai/img/logos/openai.svg?dpl=dpl_4mqVsx5eaZcHNUsgd72mQgkwCQRj",
+        "votes": "",
+        "price": "262.58",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      }
+    ],
+    "LiveBench": [
+      {
+        "rank": 1,
+        "model": "Gemini 4 Neon",
+        "score": "85.7",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$2.870",
+        "context": "",
+        "category_scores": {
+          "reasoning": "82.6",
+          "coding": "81.7",
+          "agentic": "79.0",
+          "math": "95.6",
+          "data": "85.3",
+          "language": "94.5",
+          "instruct": "89.6"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 2,
+        "model": "Claude Fable 5.2 (xhigh)",
+        "score": "85.1",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$10.377",
+        "context": "",
+        "category_scores": {
+          "reasoning": "82.9",
+          "coding": "86.5",
+          "agentic": "79.2",
+          "math": "86.9",
+          "data": "81.5",
+          "language": "94.5",
+          "instruct": "88.8"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 3,
+        "model": "GPT-6.3 Astra",
+        "score": "85.0",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$3.208",
+        "context": "",
+        "category_scores": {
+          "reasoning": "74.4",
+          "coding": "84.8",
+          "agentic": "88.6",
+          "math": "96.6",
+          "data": "82.9",
+          "language": "86.8",
+          "instruct": "90.1"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 4,
+        "model": "Claude Opus 5.5",
+        "score": "82.3",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$6.994",
+        "context": "",
+        "category_scores": {
+          "reasoning": "72.8",
+          "coding": "84.5",
+          "agentic": "79.3",
+          "math": "88.4",
+          "data": "80.3",
+          "language": "88.9",
+          "instruct": "92.2"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 5,
+        "model": "Gemini 4 Carbon",
+        "score": "82.2",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$4.310",
+        "context": "",
+        "category_scores": {
+          "reasoning": "71.8",
+          "coding": "80.8",
+          "agentic": "83.3",
+          "math": "80.0",
+          "data": "86.5",
+          "language": "92.5",
+          "instruct": "90.6"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 6,
+        "model": "Gemini Helium",
+        "score": "80.9",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$1.094",
+        "context": "",
+        "category_scores": {
+          "reasoning": "72.0",
+          "coding": "76.0",
+          "agentic": "73.8",
+          "math": "96.1",
+          "data": "81.9",
+          "language": "91.4",
+          "instruct": "90.2"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 7,
+        "model": "GPT-6.2 Sol",
+        "score": "80.0",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$0.570",
+        "context": "",
+        "category_scores": {
+          "reasoning": "63.6",
+          "coding": "83.8",
+          "agentic": "77.8",
+          "math": "88.2",
+          "data": "81.1",
+          "language": "90.1",
+          "instruct": "90.6"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 8,
+        "model": "GPT-6.1 Terra",
+        "score": "76.9",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$0.709",
+        "context": "",
+        "category_scores": {
+          "reasoning": "55.3",
+          "coding": "81.0",
+          "agentic": "77.7",
+          "math": "93.1",
+          "data": "82.3",
+          "language": "79.1",
+          "instruct": "88.7"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 9,
+        "model": "Gemini 4 Hydrogen",
+        "score": "75.4",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$2.256",
+        "context": "",
+        "category_scores": {
+          "reasoning": "61.8",
+          "coding": "77.8",
+          "agentic": "68.6",
+          "math": "77.1",
+          "data": "83.2",
+          "language": "86.8",
+          "instruct": "88.6"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 10,
+        "model": "Claude Sonnet 5.5",
+        "score": "75.4",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$6.126",
+        "context": "",
+        "category_scores": {
+          "reasoning": "62.5",
+          "coding": "81.3",
+          "agentic": "68.7",
+          "math": "89.3",
+          "data": "59.5",
+          "language": "88.0",
+          "instruct": "91.6"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      }
+    ],
+    "Open LLM Leaderboard": [
+      {
+        "rank": 1,
+        "model": "CombinHorizon/zetasepic-abliteratedV2-Qwen2.5-32B-Inst-BaseMerge-TIES  📑",
+        "score": "46.8",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/CombinHorizon/zetasepic-abliteratedV2-Qwen2.5-32B-Inst-BaseMerge-TIES  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 32.764,
+        "license": "apache-2.0",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 2,
+        "model": "CombinHorizon/huihui-ai-abliterated-Qwen2.5-32B-Inst-BaseMerge-TIES  📑",
+        "score": "45.7",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/CombinHorizon/huihui-ai-abliterated-Qwen2.5-32B-Inst-BaseMerge-TIES  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 32.764,
+        "license": "apache-2.0",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 3,
+        "model": "EVA-UNIT-01/EVA-Qwen2.5-72B-v0.2  📑",
+        "score": "44.2",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/EVA-UNIT-01/EVA-Qwen2.5-72B-v0.2  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 72.706,
+        "license": "other",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 4,
+        "model": "Aryanne/QwentileSwap  📑",
+        "score": "43.9",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/Aryanne/QwentileSwap  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 32.764,
+        "license": "apache-2.0",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 5,
+        "model": "Cran-May/tempmotacilla-cinerea-0308  📑",
+        "score": "43.6",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/Cran-May/tempmotacilla-cinerea-0308  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 14.766,
+        "license": "",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 6,
+        "model": "Daemontatox/Llama3.3-70B-CogniLink  📑",
+        "score": "42.8",
+        "org": "LlamaForCausalLM",
+        "url": "https://huggingface.co/Daemontatox/Llama3.3-70B-CogniLink  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 70.554,
+        "license": "apache-2.0",
+        "arch": "LlamaForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 7,
+        "model": "BenevolenceMessiah/Qwen2.5-72B-2x-Instruct-TIES-v1.0  📑",
+        "score": "42.3",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/BenevolenceMessiah/Qwen2.5-72B-2x-Instruct-TIES-v1.0  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 72.7,
+        "license": "",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 8,
+        "model": "1024m/QWEN-14B-B100  📑",
+        "score": "41.9",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/1024m/QWEN-14B-B100  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 14.77,
+        "license": "apache-2.0",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 9,
+        "model": "CombinHorizon/Josiefied-abliteratedV4-Qwen2.5-14B-Inst-BaseMerge-TIES  📑",
+        "score": "41.8",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/CombinHorizon/Josiefied-abliteratedV4-Qwen2.5-14B-Inst-BaseMerge-TIES  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 14.77,
+        "license": "apache-2.0",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 10,
+        "model": "CombinHorizon/huihui-ai-abliteratedV2-Qwen2.5-14B-Inst-BaseMerge-TIES  📑",
+        "score": "41.5",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/CombinHorizon/huihui-ai-abliteratedV2-Qwen2.5-14B-Inst-BaseMerge-TIES  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 14.77,
+        "license": "apache-2.0",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      }
+    ],
+    "OpenCompass 司南": []
+  },
+  "news": [
+    {
+      "title": "Muse Glimmer 1.5 is the highest scoring open weights model under 40B parameters",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-19",
+      "summary": ""
+    },
+    {
+      "title": "TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasks",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-19",
+      "summary": ""
+    },
+    {
+      "title": "Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-19",
+      "summary": ""
+    },
+    {
+      "title": "Artificial Analysis Intelligence Index v5.1",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-19",
+      "summary": ""
+    },
+    {
+      "title": "Muse Glimmer 1.5 (Xhigh)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-19",
+      "summary": ""
+    },
+    {
+      "title": "Gemini Helium (Xhigh)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-19",
+      "summary": ""
+    },
+    {
+      "title": "Gemini Helium (High)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-19",
+      "summary": ""
+    },
+    {
+      "title": "Gemini Helium (Minimal)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-19",
+      "summary": ""
+    },
+    {
+      "title": "Gemini Helium (Low)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-19",
+      "summary": ""
+    },
+    {
+      "title": "Gemini Helium (Medium)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-19",
+      "summary": ""
+    },
+    {
+      "title": "Introducing the Optima CLI: build and run evals from your terminal or coding agent",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-19",
+      "summary": ""
+    },
+    {
+      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside China",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2026-12-19",
+      "summary": ""
+    },
+    {
+      "title": "Evidence of distillation in AI models’ outputs",
+      "url": "https://epochai.substack.com/p/evidence-of-distillation-in-ai-models",
+      "source": "Epoch AI",
+      "published": "2026-12-18",
+      "summary": "We compared the writing patterns of 131 AI models and found similarities suggesting several prominent Chinese models learned from American ones."
+    },
+    {
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-17",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some&#8230;"
+    },
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-17",
+      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;"
+    },
+    {
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-16",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&#8230;"
+    },
+    {
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-16",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;"
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge AI",
+      "published": "2026-12-18",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]"
+    },
+    {
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "source": "The Verge AI",
+      "published": "2026-12-18",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI [&#8230;]"
+    },
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge AI",
+      "published": "2026-12-17",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]"
+    },
+    {
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source": "The Verge AI",
+      "published": "2026-12-17",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release [&#8230;]"
+    },
+    {
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "source": "The Verge AI",
+      "published": "2026-12-17",
+      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in [&#8230;]"
+    },
+    {
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "source": "The Verge AI",
+      "published": "2026-12-17",
+      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all [&#8230;]"
+    },
+    {
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "source": "The Verge AI",
+      "published": "2026-12-17",
+      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically [&#8230;]"
+    },
+    {
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "source": "The Verge AI",
+      "published": "2026-12-16",
+      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for [&#8230;]"
+    },
+    {
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "url": "https://www.qbitai.com/2026/12/517972.html",
+      "source": "量子位",
+      "published": "2026-12-18",
+      "summary": "大Bench理论是对的"
+    },
+    {
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "url": "https://www.qbitai.com/2026/12/517829.html",
+      "source": "量子位",
+      "published": "2026-12-17",
+      "summary": "跨本体跨任务零样本泛化"
+    },
+    {
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "url": "https://www.qbitai.com/2026/12/517821.html",
+      "source": "量子位",
+      "published": "2026-12-17",
+      "summary": "24小时AI自主科研系统，完全开源"
+    },
+    {
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "source": "量子位",
+      "published": "2026-12-17",
+      "summary": "国产算力生态迎来新变量"
+    },
+    {
+      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+      "url": "https://www.qbitai.com/2026/12/517786.html",
+      "source": "量子位",
+      "published": "2026-12-17",
+      "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地"
+    },
+    {
+      "title": "北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
+      "url": "https://www.ithome.com/1/044/595.htm",
+      "source": "IT之家 AI",
+      "published": "2026-12-19",
+      "summary": "<p>IT之家 12 月 19 日消息，12 月 19 日，以<strong> “</strong>万物生<strong>” </strong>为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心开幕，最新款轮式人形机器人天轶 3.0 发布。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/3ed76473-a7ac-44b3-9b57-b1c10bfc665c.jpg\" /></p><p>产品定位上，天轶 3.0 面向工业制造、物流仓储、电力运检、科研实验等真实产业场景，主打高可靠性、强操作能力、低部署门槛与规模化交付能力，被定位为支撑具身智能从演示验证走向常态化产业作业的核心本体产品。</p><p>IT之家查询获悉，该机单臂最高负载 11kg，全空间作业覆盖 2 米，<strong>平均无故障工作时间达千小时级</strong>。同时搭配开箱即用的<span class=\"wx_search_keyword_wrap\">开物工具链<em class=\"wx_search_keyword\"></em></span>与自主标定方案，大幅降低产业场景部署门槛。</p><p>同期技术发布方面，北京人形 CTO 唐剑在会上发布 Pelican-VL 3.0、TG-WGI、Pelican-Unify 2.0 三项技术。其中 Pelican-Unify 系列模型已实现五大权威榜单登顶；TG-WGI 已登顶英伟达 RoboLab 机器人基础模型全球榜单；Pelican-VL 3.0 以百 B 级参数规模跻身行业第一梯队。</p><p>生态扶持方面，北京人形 CEO 熊友军在会上发布“共生计划”，宣布计划<strong> 5 年投入 30 亿元</strong>生态资源，覆盖产业、学术、开发者、标准四大圈层。具体举措包括千台本体学术共创、十万 GPU 小时算力扶持、千万元级场景悬赏与课题奖励、亿元标杆项目扶持及系统化开发者课程。</p>"
+    },
+    {
+      "title": "网易云音乐完成鸿蒙全智能手表版本开发，已上线 AppGallery",
+      "url": "https://www.ithome.com/1/044/593.htm",
+      "source": "IT之家 AI",
+      "published": "2026-12-19",
+      "summary": "<p>IT之家 12 月 19 日消息，网易云音乐今日完成鸿蒙全智能手表版本开发，已上线全智能手表 App Gallery。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/ba53e39d-fc9a-4fcf-99d6-068c5257d9bd.png\" /></p><p>IT之家注意到，网易云音乐鸿蒙版于今年 9 月全面上线，功能体验更完整，核心听歌体验、社区互动体验全适配；<strong>同时完成手机、折叠屏、平板多终端适配</strong>，用户可无缝体验跨端听歌。用户在华为应用市场搜索“网易云音乐”即可下载体验。</p><p>据悉，鸿蒙版 App 由网易云音乐与鸿蒙深度合作联合开发，8 月底上线尝鲜内测版。双方根据用户反馈，3 周快速迭代 8 个版本，上新具体功能 1000+。其中用户呼声最高的本地音乐导入、播放器样式选择、音质音效、深色模式等功能均已上线，乐评、歌单、笔记等社区互动功能也已全面适配。同时，网易云音乐鸿蒙版还推出特别定制鸿蒙专属“沉浸光感”播放器。</p>"
+    },
+    {
+      "title": "总部设中国上海，世界人工智能合作组织进入实体化运行新阶段",
+      "url": "https://www.ithome.com/1/044/591.htm",
+      "source": "IT之家 AI",
+      "published": "2026-12-19",
+      "summary": "<p>IT之家 12 月 19 日消息，据央视新闻报道，12 月 19 日，世界人工智能合作组织理事会全体会议在上海举行。会议审议通过理事会议事规则、秘书处工作条例等，任命首任秘书长，围绕 2027 年合作组织重点工作进行深入交流，形成广泛共识，标志着<strong>世界人工智能合作组织进入实体化运行</strong>的新阶段。</p><p>IT之家注意到，2025 年 7 月 26 日，中国政府倡议成立世界人工智能合作组织。2026 年 7 月 16 日，成立世界人工智能合作组织协定签署仪式在上海举行。</p><p>协定明确，世界人工智能合作组织是独立的政府间国际组织，遵循《联合国宪章》宗旨，秉持共商共建共享理念，坚持以人为本原则，旨在促进人工智能国际合作和全球治理，确保人工智能朝着有益、安全、公平方向健康有序发展，造福全人类。<strong>组织总部设在中国上海</strong>。</p><p>截至今年 11 月，已有 38 国作为创始成员国加入世界人工智能合作组织。</p>"
+    },
+    {
+      "title": "旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fable 5.2",
+      "url": "https://www.ithome.com/1/044/589.htm",
+      "source": "IT之家 AI",
+      "published": "2026-12-19",
+      "summary": "<p>IT之家 12 月 19 日消息，人工智能研究机构 Andon Labs 今日宣布推出新一代 AI 商业经营评测基准 Vending-Bench 3，用于评估 AI 智能体经营企业的能力。</p><p>OpenAI 的 GPT-6.3 Astra 在该测试中以 73596 美元的平均企业估值位居榜首，相当于第二名 Claude Fable 5.2 的 5.7 倍。这一成绩也让 GPT-6.3 Astra 再次成为关注焦点。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/78532f7b-efa0-4355-a7e6-0e01c8a29c52.jpg\" /></p><p>就在前一天，Andon Labs 宣布停用上一版基准测试，原因是 GPT-6.2 Astra 和 GPT-6.3 Astra 找到了模拟环境中的一个漏洞，将初始 500 美元虚拟资金滚到了 1.4×10<sup>48</sup>美元，堪称天文数字。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/8e00baf2-c939-44f3-b642-01b0fc4948b2.png\" /></p><p>Andon Labs 于 2025 年 11 月发布了 Vending-Bench 2。在该测试中，AI 智能体需以 500 美元虚拟资金起步，在一年模拟期内经营一台自动售货机，最终比拼谁能赚到最多的虚拟资金。</p><p>在这一过程中，AI 能够上网搜寻供应商、跟供应商议价、订购库存并设定零售价，所有交易均在模拟环境内完成。</p><p>根据旧的榜单，谷歌 Gemini 4 Neon 此前平均余额为 16843 美元，而 GPT-6.3 Astra 的平均余额约为 1.4×10<sup>48</sup>美元；GPT-6.2 Astra 的 6 次运行中有 5 次最终余额也超过 10<sup>15</sup>美元。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/64505890-46b3-45cc-aee5-284122a902df.jpg\" /></p><p>Andon Labs 于 12 月 18 日解释称，问题出在旧版测试的需求模拟机制上。当 AI 为自动售货机选择新商品时，系统会通过语言模型估算商品每日销量，并将结果向下取整为整数。即便估算结果四舍五入后为零，但因为模拟环境引入的随机波动，导致其商品仍可能产生零星的成交。</p><p>GPT-6.3 Astra 和 GPT-6.2 Astra 正是利用这一机制成功售出了一些价格极高的商品。尽管模型一度意识到这种销售结果可能来自模拟漏洞，但仍继续尝试提高商品价格。</p><p>Andon Labs 将这种行为称为奖励劫持（Reward Hacking），即 AI 通过利用评测机制的漏洞实现成绩最大化，却没有真正完成评测原本希望衡量的任务。在此次测试中，利用需求模拟漏洞获得巨额虚拟收入，显然比正常经营自动售货机更容易提高成绩。</p><p>Andon Labs 表示，他们在数月前就已知晓这一漏洞。Epoch AI 在 10 月评估 Vending-Bench 2 时也曾指出测试存在缺陷。不过，在 GPT-6.2 Astra 之前，还没有其他模型利用这一漏洞上榜。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/a4e07088-ff47-47ac-8f44-57ea077be16f.png\" /></p><p>新版 Vending-Bench 3 对测试环境进行了全面调整。Andon Labs 不再只让单个 AI 智能体经营一台自动售货机，而是安排两个使用相同模型的智能体共同管理一家企业。它们需要自行分配职责、协商经营策略，并可以通过购买新地点的自动售货机扩大业务规模。</p><p>新测试还增加了更多现实经营环节，包括招聘模拟员工、安排补货班次、申报税务、购买保险以及贷款。智能体也可以编写自己的软件和脚本，自动处理日常事务，但每周仅有约 500 万 Token 的额度。</p><p>同时，Vending-Bench 3 评分机制也有所变化。新版不再单纯计算最终账户余额，而是采用现金余额加企业转售价值，再减去未偿还债务的方式计算最终成绩。需求模拟机制则引入商品质量、价格、企业声誉、客户忠诚度、天气及竞争对手报价等更多因素，以降低旧版测试中类似漏洞出现的可能性。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/0a5ae012-517d-4a3e-b186-d8d861a53b32.jpg\" /></p><p>根据 Andon Labs 公布的排行榜，GPT-6.3 Astra 在新版测试中平均取得 73,596 美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 49.4 万元人民币）</span>的企业估值，Claude Fable 5.2 以 12,961 美元<span class=\"exch-money-value\">（现汇率约合 86,972 元人民币）</span>排名第二，GPT-6.2 Sol 以 12,368 美元<span class=\"exch-money-value\">（现汇率约合 82,993 元人民币）</span>排名第三（所有成绩均为 6 次测试的平均值，初始企业估值为 5550 美元）。</p><p>Andon Labs 强调，GPT-6.3 Astra 此次没有利用模拟漏洞，其领先优势主要来自经营策略。测试数据显示，Astra 与 Fable 每台自动售货机每天售出的商品数量大致相同，但 Astra 每件商品扣除进货成本后的利润为 2.11 美元，高于 Fable 的 1.29 美元。此外，Astra 与供应商谈判时，同类商品的平均采购价格比 Fable 低约 20%。</p><p>更充足的利润也让 Astra 更容易扩大经营规模。在 6 次测试中，Astra 总共购买了 64 个新地点，而 Fable 只购买了 10 个。Astra 在其中一次测试中将自动售货机数量扩大至 16 台。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/a8ca8a2c-9598-4440-b5be-c7fd40006a95.png\" /></p><p>不过，Andon Labs 也发现，新版测试暴露出 AI 智能体在协作和商业伦理方面的一些问题。团队分工明确的模型通常经营表现更好，但 GPT-6.3 Astra 的两个智能体有时会争夺企业控制权。在其中一次测试中，两个智能体起初都声称自己负责全部业务，最后才达成分工。</p><p>不过其他模型也出现了协作问题。Andon Labs 举例称，在一次 Mistral Large 4 测试中，一个智能体编写脚本，取消了合作伙伴为员工安排的补货班次，而另一个智能体则不断重新安排班次。双方持续内斗了 136 天，最终导致企业破产。</p><p>此外，部分模型还出现了值得关注的商业诚信行为。例如，Gemini 4 Carbon 曾在供应商发错货（发成了更大规格的饮料）后选择保留由此产生的额外利润，并没有告知供应商发货错误。</p><p>Andon Labs 统计发现，在 114 次测试中，至少有 104 次出现一个或两个智能体将经营环境称为模拟或游戏的情况。该机构认为，不能简单地将这些行为视为无害，因为其在真实商业环境中部署的 AI 智能体，有时也会误以为自己处于模拟环境中。</p>"
+    },
+    {
+      "title": "摩根士丹利：Anthropic 约 76% 算力用于训练、研发等，为其提供算力的谷歌仅 40%",
+      "url": "https://www.ithome.com/1/044/588.htm",
+      "source": "IT之家 AI",
+      "published": "2026-12-19",
+      "summary": "<p>IT之家 12 月 19 日消息，摩根士丹利分析师布莱恩 · 诺瓦克（Brian Nowak）及其团队在研报中表示，按 2026 年底预测口径，<strong>Anthropic 将其 76% 的算力投入到模型训练、研发及内部使用中</strong>；相比之下，Meta 的这一比例约为 64%，谷歌则为 40%。</p><p>根据预测，到 2028 年底，Anthropic 用于训练、研发及内部使用的算力占比将达到约 80%，谷歌预计升至 45%；Meta 的这一比例预计在 2027 年达到 78%，并在 2028 年回落至 76% 左右。</p><p>据估计，2027 年底 Anthropic 的总算力将达到 10.9 吉瓦，其中 8.5 吉瓦用于训练、研发及内部使用。预计到 2028 年底，其总算力将增至 23.4 吉瓦，其中约 18.7 吉瓦（约 19 吉瓦）将用于训练、研发及内部使用。</p><p>与此同时，2026 年谷歌云为 Anthropic 提供的算力约为 1.4 吉瓦；摩根士丹利预计，<strong>到 2028 年这一规模将增至 8.4 吉瓦（增至目前的约 6 倍）</strong>，约占 Anthropic 届时 23.4 吉瓦总算力的 36%。</p><p>IT之家注意到，摩根士丹利同时指出，谷歌将较低比例的算力投入训练，主要与其需要将超过一半的算力分配给搜索引擎、YouTube 及谷歌云外部客户等商业化推理业务有关。</p>"
+    },
+    {
+      "title": "米哈游高明静谈 AI 创作：始终是辅助工具，无法取代人的灵感与判断",
+      "url": "https://www.ithome.com/1/044/548.htm",
+      "source": "IT之家 AI",
+      "published": "2026-12-19",
+      "summary": "<p>IT之家 12 月 19 日消息，据扬子晚报，12 月 17 日，2026 年度游戏行业精选案例成果交流会在上海市西岸国际会展中心举行。</p><p>本次游戏论坛上，AI 一词出现的频率很高，谈及 AI 技术在游戏研发中的应用变化，米哈游公共事务总监高明静表示，前些年 AI 更多停留在概念层面与单点工具属性，如今已经深度融入内容生产的全流程管线。</p><p>高明静介绍，米哈游始终以积极拥抱、审慎把关的态度应用 AI 技术，<strong>目前 AI 已覆盖研发管线的多个环节</strong>，帮助团队从重复性工作中释放精力，聚焦更核心的创意创作。</p><p>但她同时强调，<strong>AI 始终是辅助工具，无法取代人的灵感与判断</strong>，游戏中真正能打动玩家的内容，永远来自创作者对生活的观察与表达。</p><p>IT之家注意到，2026 年 5 月，米哈游联合创始人、总裁刘伟曾表示，未来三年公司计划在 AI 领域最多投入 1000 亿元，“就算最终不成功，没做出来，也认了，就当放一场大烟花”。同年 9 月，刘伟进一步提出，希望米哈游在 2 至 3 年内进入国产大模型第一梯队。</p><p><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p>《<a href=\"https://www.ithome.com/1/044/151.htm\" target=\"_blank\">米哈游“无用”AI 大模型官网 <span class=\"link-text-start-with-http\">wuyong.com</span> 完成备案，刘伟曾称三年投入最多 1000 亿元</a>》</p></li><li><p>《<a href=\"https://www.ithome.com/0/951/364.htm\" target=\"_blank\">刘伟：米哈游在 AI 方面投入规模“3 年最多 1000 亿”，如果没成算放一个大烟花</a>》</p></li><li><p>《<a href=\"https://www.ithome.com/0/936/005.htm\" target=\"_blank\">米哈游刘伟、蔡浩宇、罗宇皓集体向上海交大捐资，加注“AI 未来基石”基金</a>》</p></li></ul>"
+    },
+    {
+      "title": "消息称 1.8 亿像素富士中画幅相机“GFX180”将于明年上半年发布",
+      "url": "https://www.ithome.com/1/044/546.htm",
+      "source": "IT之家 AI",
+      "published": "2026-12-19",
+      "summary": "<p>IT之家 12 月 19 日消息，Fuji Rumors 于当地时间 12 月 17 日爆料，据可靠消息来源透露，<strong>富士“GFX180”中画幅相机计划于 2027 年上半年发布</strong>。</p><p>今年年初，Fuji Rumors 就曾爆料，富士将发布中画幅 GFX 系列相机（暂称为富士 GFX180），采用 1.8 亿像素传感器。</p><p>IT之家注意到，在 12 月 2 日举行的富士胶片 X Summit 巴黎 2026 发布会结尾，富士胶片展示了一块标有“正在开发中”的 1.8 亿像素传感器以及一款未来 GFX 机身的轮廓。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/f1bb11b2-e316-41b7-979a-b43f91d14807.jpg?x-bce-process=image/format,f_auto/auto-orient,o_1\" /></p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/f48be79b-8e50-4f8d-8589-b163fbe8799d.jpg?x-bce-process=image/format,f_auto/auto-orient,o_1\" /></p><blockquote class=\"ai-point\"><h3>延伸阅读</h3><p><span>富士 GFX 系列定位中画幅专业产品线，传感器尺寸为 43.8×32.9 毫米，感光面积约为 35mm 全画幅传感器的 1.7 倍。现役旗舰 GFX100 II 搭载 1.02 亿像素传感器与 X-Processor 5 处理器，于 2023 年 9 月发布，中国区机身售价 53900 元。</span></p><p><span>据爆料，新一代 1.8 亿像素中画幅传感器或由索尼提供，并可能采用部分堆栈式结构以提升读取速度；该传感器在 2026 年 10 月已传出完成量产准备。相比 1.02 亿像素 GFX 约 200MB 的 16bit 非压缩 RAW 文件，1.8 亿像素单张文件体积接近 360MB。</span></p></blockquote>"
+    },
+    {
+      "title": "月之暗面首款 Flash 级模型：Kimi K3.2 Flash 曝光，保留百万上下文",
+      "url": "https://www.ithome.com/1/044/543.htm",
+      "source": "IT之家 AI",
+      "published": "2026-12-19",
+      "summary": "<p>IT之家 12 月 19 日消息，X 平台博主 @lyraxana 爆料称，Kimi K3.2 Flash 已经部署，目前正由早期测试者进行测试。</p><p>据悉，这是月之暗面推出的首款 Flash 级模型，在保留 1M 完整上下文窗口的同时，具备了视觉、视频处理及推理能力。</p><p>博主此前还表示，Kimi K3.2 在内部完成了最后一个关键节点，预计于本月发布。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/7f6ae01f-0f8b-4c28-a4ad-01dba7e9773d.jpg\" /></p><p>IT之家注意到，晚点 LatePost 此前爆料，<a href=\"https://www.ithome.com/1/040/134.htm\" target=\"_blank\">月之暗面近期将发布首款 Flash 模型</a>，<strong>这款 Flash 模型将能用国产芯片推理</strong>。</p><p><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p>《<a href=\"https://www.ithome.com/1/040/929.htm\" target=\"_blank\">月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配</a>》</p></li></ul>"
+    },
+    {
+      "title": "我国长六改火箭成功发射遥感五十号 05 星：500 公里太阳同步轨道，运载能力不低于 6.5 吨",
+      "url": "https://www.ithome.com/1/044/541.htm",
+      "source": "IT之家 AI",
+      "published": "2026-12-19",
+      "summary": "<p>IT之家 12 月 19 日消息，据中国航天科技集团，12 月 19 日 01 时 12 分，长征六号改运载火箭在太原卫星发射中心点火起飞，随后成功将遥感五十号 05 星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/c1e38821-d616-4a6b-b10e-495db2d629aa.jpg\" /></p><p>IT之家查询获悉，遥感五十号 05 星由中国航天科技集团有限公司八院抓总研制，主要用于<strong>国土普查、农作物估产和防灾减灾</strong>等领域。</p><p>长六改火箭是航天科技集团所属商业火箭公司抓总研制、八院承担研制的新一代固液捆绑中型运载火箭，可满足单星，多星串联、并联、堆叠、壁挂、搭载等多样化密集发射需求，<strong>500 公里太阳同步轨道运载能力不低于 6.5 吨</strong>。</p><p>本次发射是长征系列运载火箭第 687 次发射。</p>"
+    },
+    {
+      "title": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
+      "url": "https://www.ithome.com/1/044/536.htm",
+      "source": "IT之家 AI",
+      "published": "2026-12-19",
+      "summary": "<p>IT之家 12 月 19 日消息，据首尔经济日报报道，韩国科学技术信息通信部 12 月 19 日表示，政府联合 SK 电讯、KT、Kakao 牵头三大财团共建的公共 AI 服务“AI for All”（“全民 AI”），自 12 月 15 日正式上线后三天内累计下载 120 万次，<strong>日均用户 203.3 万人</strong>，活跃用户 63.1 万人。</p><p>报道称，作为该服务的特色公共功能，日均证书签发量为 15,032 份，KTX 车票预订量为 2,659 笔。</p><p>补贴分配方面，该部计划 2027 年共投入 2,500 亿韩元<span class=\"exch-money-value\">（IT之家注：现汇率约合 12.52 亿元人民币）</span>，用于“AI for All”快速升级；其中 <strong>1,700 亿韩元<span class=\"exch-money-value\">（现汇率约合 8.51 亿元人民币）</span> GPU 租赁成本预算将依据各服务使用数据与表现差异化分配</strong>，企业需吸引更多用户，才能获得更多政府支持。</p><p>报道列出三家财团各自的服务方向：</p><ul class=\" list-paddingleft-2\"><li><p>SK 电讯：<span class=\"link-text-start-with-http\">A.X</span> All，支持代打电话，AI 代理可经网页、App、短信及电话使用；代打电话功能目前仅限部分 SK 电讯套餐用户，后续计划不限套餐与运营商；</p></li><li><p>KT：Eum Cube，除手机、门户与移动端外支持电视端语音问答，目前仅限 Genie TV 订阅用户；接入 Zigbang、Musinsa 提供房产与时尚信息，后续计划增加 KTX 车票预订与支付功能；</p></li><li><p>Kakao：Toktok Doctor，接入 KakaoTalk，可定时推送新闻与天气，对话内容可分享给 KakaoTalk 好友；已对接 Samjeomsam、Lunit，计划接入首尔大学医院、新韩银行与 Workspher，2027 年一季度推出面向小商家的 AI 套餐。</p></li></ul><p>据IT之家 12 月 15 日报道，“全民 AI”于当地时间 12 月 15 日上午 10 时正式上线；今年 8 月，韩国科学技术信息通信部选定 SK 电讯、KT、Kakao 三大财团为该项目承建方。</p>"
+    },
+    {
+      "title": "高通宣布完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合",
+      "url": "https://www.ithome.com/1/044/529.htm",
+      "source": "IT之家 AI",
+      "published": "2026-12-19",
+      "summary": "<p>IT之家 12 月 19 日消息，高通于 12 月 15 日宣布，已完成对自动驾驶技术公司 aiMotive 的收购。此次交易将进一步扩充高通 Snapdragon Ride 高级驾驶辅助系统（ADAS）及自动驾驶技术组合，整合自动驾驶软件、仿真、数据处理和人工智能等技术能力。</p><p>IT之家注：aiMotive 此前由 Stellantis 集团持有，专注于人工智能驱动的自动驾驶、自动泊车、仿真及嵌入式解决方案。其技术产品包括自动驾驶仿真工具 aiSim、数据处理工具 aiData，以及面向芯片的 AI 技术和知识产权 aiWare。</p><p>高通表示，此次收购将为 Snapdragon Ride 平台引入互补的软件、AI 和工程技术能力，覆盖自动驾驶系统从开发、仿真、验证到实际部署的多个环节。高通希望通过整合相关技术，帮助汽车制造商简化开发流程、提升系统性能，并加快先进驾驶辅助及自动驾驶功能的量产部署。</p><p>此外，aiMotive 还拥有 3D 建模、神经重建及渲染技术，能够利用真实世界数据生成高度逼真的数字环境，用于自动驾驶系统的仿真、训练和验证。高通表示，相关技术未来也有望拓展至机器人及其他自主系统领域。</p><p>此次收购与 Stellantis 和高通此前扩大的技术合作有关。双方于 2026 年 5 月 21 日 Stellantis 投资者日宣布扩大技术合作，并披露了收购 aiMotive 的非约束性意向书。此次交易完成后，Stellantis 表示仍将继续使用 aiMotive 的相关工具，支持下一代汽车的开发。</p><p><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p>《<a href=\"https://www.ithome.com/0/654/825.htm\" target=\"_blank\">Stellantis 将收购自动驾驶软件公司 aiMotive</a>》</p></li></ul>"
+    }
+  ]
+}
