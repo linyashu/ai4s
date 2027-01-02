@@ -1,0 +1,1060 @@
+{
+  "updated": "2027-01-02T12:11:15.415752",
+  "leaderboards": {
+    "LMArena": [],
+    "Artificial Analysis": [
+      {
+        "rank": 1,
+        "model": "Image 21: Anthropic",
+        "score": "27.9",
+        "org": "$11.54",
+        "url": "https://artificialanalysis.ai/img/logos/anthropic.svg?dpl=dpl_CrqvzmqoZPyojs6CxNzB9emp8f8r",
+        "votes": "",
+        "price": "154.51",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 2,
+        "model": "Image 22: Anthropic",
+        "score": "51.9",
+        "org": "$32.67",
+        "url": "https://artificialanalysis.ai/img/logos/anthropic.svg?dpl=dpl_CrqvzmqoZPyojs6CxNzB9emp8f8r",
+        "votes": "",
+        "price": "270.94",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 3,
+        "model": "Image 23: OpenAI",
+        "score": "18.7",
+        "org": "$9.33",
+        "url": "https://artificialanalysis.ai/img/logos/openai.svg?dpl=dpl_CrqvzmqoZPyojs6CxNzB9emp8f8r",
+        "votes": "",
+        "price": "165.42",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 4,
+        "model": "Image 24: SpaceX",
+        "score": "5.0",
+        "org": "$2.98",
+        "url": "https://artificialanalysis.ai/img/logos/spacex.svg?dpl=dpl_CrqvzmqoZPyojs6CxNzB9emp8f8r",
+        "votes": "",
+        "price": "19.63",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 5,
+        "model": "Image 25: Google",
+        "score": "22.3",
+        "org": "$10.79",
+        "url": "https://artificialanalysis.ai/img/logos/google.svg?dpl=dpl_CrqvzmqoZPyojs6CxNzB9emp8f8r",
+        "votes": "",
+        "price": "52.64",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 6,
+        "model": "Image 26: Anthropic",
+        "score": "22.3",
+        "org": "$7.96",
+        "url": "https://artificialanalysis.ai/img/logos/anthropic.svg?dpl=dpl_CrqvzmqoZPyojs6CxNzB9emp8f8r",
+        "votes": "",
+        "price": "132.80",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 7,
+        "model": "Image 27: Google",
+        "score": "28.1",
+        "org": "$8.74",
+        "url": "https://artificialanalysis.ai/img/logos/google.svg?dpl=dpl_CrqvzmqoZPyojs6CxNzB9emp8f8r",
+        "votes": "",
+        "price": "65.49",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 8,
+        "model": "Image 28: Google",
+        "score": "12.1",
+        "org": "$3.78",
+        "url": "https://artificialanalysis.ai/img/logos/google.svg?dpl=dpl_CrqvzmqoZPyojs6CxNzB9emp8f8r",
+        "votes": "",
+        "price": "25.49",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 9,
+        "model": "Image 29: OpenAI",
+        "score": "9.4",
+        "org": "$1.14",
+        "url": "https://artificialanalysis.ai/img/logos/openai.svg?dpl=dpl_CrqvzmqoZPyojs6CxNzB9emp8f8r",
+        "votes": "",
+        "price": "71.05",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 10,
+        "model": "Image 30: Google",
+        "score": "14.3",
+        "org": "$3.72",
+        "url": "https://artificialanalysis.ai/img/logos/google.svg?dpl=dpl_CrqvzmqoZPyojs6CxNzB9emp8f8r",
+        "votes": "",
+        "price": "44.45",
+        "context": "",
+        "category_scores": {},
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      }
+    ],
+    "LiveBench": [
+      {
+        "rank": 1,
+        "model": "Claude Opus 5.6",
+        "score": "87.4",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$5.754",
+        "context": "",
+        "category_scores": {
+          "reasoning": "80.0",
+          "coding": "83.8",
+          "agentic": "88.5",
+          "math": "97.4",
+          "data": "84.9",
+          "language": "93.4",
+          "instruct": "92.1"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 2,
+        "model": "Gemini 4 Neon",
+        "score": "85.7",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$2.870",
+        "context": "",
+        "category_scores": {
+          "reasoning": "82.6",
+          "coding": "81.7",
+          "agentic": "79.0",
+          "math": "95.6",
+          "data": "85.3",
+          "language": "94.5",
+          "instruct": "89.6"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 3,
+        "model": "Claude Fable 5.2 (xhigh)",
+        "score": "85.1",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$10.377",
+        "context": "",
+        "category_scores": {
+          "reasoning": "82.9",
+          "coding": "86.5",
+          "agentic": "79.2",
+          "math": "86.9",
+          "data": "81.5",
+          "language": "94.5",
+          "instruct": "88.8"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 4,
+        "model": "GPT-6.3 Astra",
+        "score": "85.0",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$3.208",
+        "context": "",
+        "category_scores": {
+          "reasoning": "74.4",
+          "coding": "84.8",
+          "agentic": "88.6",
+          "math": "96.6",
+          "data": "82.9",
+          "language": "86.8",
+          "instruct": "90.1"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 5,
+        "model": "Claude Sonnet 5.6",
+        "score": "82.8",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$3.169",
+        "context": "",
+        "category_scores": {
+          "reasoning": "75.5",
+          "coding": "84.9",
+          "agentic": "88.1",
+          "math": "83.3",
+          "data": "75.7",
+          "language": "86.3",
+          "instruct": "89.2"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 6,
+        "model": "Claude Opus 5.5",
+        "score": "82.3",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$6.994",
+        "context": "",
+        "category_scores": {
+          "reasoning": "72.8",
+          "coding": "84.5",
+          "agentic": "79.3",
+          "math": "88.4",
+          "data": "80.3",
+          "language": "88.9",
+          "instruct": "92.2"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 7,
+        "model": "Gemini 4 Carbon",
+        "score": "82.2",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$4.310",
+        "context": "",
+        "category_scores": {
+          "reasoning": "71.8",
+          "coding": "80.8",
+          "agentic": "83.3",
+          "math": "80.0",
+          "data": "86.5",
+          "language": "92.5",
+          "instruct": "90.6"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 8,
+        "model": "Gemini Helium",
+        "score": "80.9",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$1.094",
+        "context": "",
+        "category_scores": {
+          "reasoning": "72.0",
+          "coding": "76.0",
+          "agentic": "73.8",
+          "math": "96.1",
+          "data": "81.9",
+          "language": "91.4",
+          "instruct": "90.2"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 9,
+        "model": "GPT-6.2 Sol",
+        "score": "80.0",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$0.570",
+        "context": "",
+        "category_scores": {
+          "reasoning": "63.6",
+          "coding": "83.8",
+          "agentic": "77.8",
+          "math": "88.2",
+          "data": "81.1",
+          "language": "90.1",
+          "instruct": "90.6"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 10,
+        "model": "GPT-6.1 Terra",
+        "score": "76.9",
+        "org": "",
+        "url": "",
+        "votes": "",
+        "price": "$0.709",
+        "context": "",
+        "category_scores": {
+          "reasoning": "55.3",
+          "coding": "81.0",
+          "agentic": "77.7",
+          "math": "93.1",
+          "data": "82.3",
+          "language": "79.1",
+          "instruct": "88.7"
+        },
+        "params": "",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      }
+    ],
+    "Open LLM Leaderboard": [
+      {
+        "rank": 1,
+        "model": "CombinHorizon/zetasepic-abliteratedV2-Qwen2.5-32B-Inst-BaseMerge-TIES  📑",
+        "score": "46.8",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/CombinHorizon/zetasepic-abliteratedV2-Qwen2.5-32B-Inst-BaseMerge-TIES  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 32.764,
+        "license": "apache-2.0",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 2,
+        "model": "CombinHorizon/huihui-ai-abliterated-Qwen2.5-32B-Inst-BaseMerge-TIES  📑",
+        "score": "45.7",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/CombinHorizon/huihui-ai-abliterated-Qwen2.5-32B-Inst-BaseMerge-TIES  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 32.764,
+        "license": "apache-2.0",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 3,
+        "model": "EVA-UNIT-01/EVA-Qwen2.5-72B-v0.2  📑",
+        "score": "44.2",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/EVA-UNIT-01/EVA-Qwen2.5-72B-v0.2  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 72.706,
+        "license": "other",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 4,
+        "model": "Aryanne/QwentileSwap  📑",
+        "score": "43.9",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/Aryanne/QwentileSwap  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 32.764,
+        "license": "apache-2.0",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 5,
+        "model": "Cran-May/tempmotacilla-cinerea-0308  📑",
+        "score": "43.6",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/Cran-May/tempmotacilla-cinerea-0308  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 14.766,
+        "license": "",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 6,
+        "model": "Daemontatox/Llama3.3-70B-CogniLink  📑",
+        "score": "42.8",
+        "org": "LlamaForCausalLM",
+        "url": "https://huggingface.co/Daemontatox/Llama3.3-70B-CogniLink  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 70.554,
+        "license": "apache-2.0",
+        "arch": "LlamaForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 7,
+        "model": "BenevolenceMessiah/Qwen2.5-72B-2x-Instruct-TIES-v1.0  📑",
+        "score": "42.3",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/BenevolenceMessiah/Qwen2.5-72B-2x-Instruct-TIES-v1.0  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 72.7,
+        "license": "",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 8,
+        "model": "1024m/QWEN-14B-B100  📑",
+        "score": "41.9",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/1024m/QWEN-14B-B100  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 14.77,
+        "license": "apache-2.0",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 9,
+        "model": "CombinHorizon/Josiefied-abliteratedV4-Qwen2.5-14B-Inst-BaseMerge-TIES  📑",
+        "score": "41.8",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/CombinHorizon/Josiefied-abliteratedV4-Qwen2.5-14B-Inst-BaseMerge-TIES  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 14.77,
+        "license": "apache-2.0",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      },
+      {
+        "rank": 10,
+        "model": "CombinHorizon/huihui-ai-abliteratedV2-Qwen2.5-14B-Inst-BaseMerge-TIES  📑",
+        "score": "41.5",
+        "org": "Qwen2ForCausalLM",
+        "url": "https://huggingface.co/CombinHorizon/huihui-ai-abliteratedV2-Qwen2.5-14B-Inst-BaseMerge-TIES  📑",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {},
+        "params": 14.77,
+        "license": "apache-2.0",
+        "arch": "Qwen2ForCausalLM",
+        "extra": {}
+      }
+    ],
+    "OpenCompass 司南": [
+      {
+        "rank": 1,
+        "model": "Kimi K3.1 Pro (max)",
+        "score": "3T",
+        "org": "Moonshot AI",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "78.47",
+          "knowledge": "72",
+          "reasoning": "80",
+          "math": "87.5",
+          "coding": "75.86",
+          "agent": "82.93"
+        },
+        "params": "2026/10/28",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 2,
+        "model": "Claude Opus 5.5 (max)",
+        "score": "-",
+        "org": "Anthropic",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "78.25",
+          "knowledge": "80",
+          "reasoning": "75",
+          "math": "84.62",
+          "coding": "72.41",
+          "agent": "85.37"
+        },
+        "params": "2026/10/23",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 3,
+        "model": "GPT-6.2 Astra (max)",
+        "score": "-",
+        "org": "OpenAI",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "76.01",
+          "knowledge": "78",
+          "reasoning": "82.5",
+          "math": "82.5",
+          "coding": "65.52",
+          "agent": "77.14"
+        },
+        "params": "2026/11/19",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 4,
+        "model": "Claude Sonnet 5.5 (max)",
+        "score": "-",
+        "org": "Anthropic",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "75.56",
+          "knowledge": "76",
+          "reasoning": "80",
+          "math": "79.49",
+          "coding": "71.43",
+          "agent": "85.37"
+        },
+        "params": "2026/10/23",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 5,
+        "model": "GPT-6.1 Sol (max)",
+        "score": "-",
+        "org": "OpenAI",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "75.19",
+          "knowledge": "78",
+          "reasoning": "85",
+          "math": "77.5",
+          "coding": "69.23",
+          "agent": "73.68"
+        },
+        "params": "2026/10/23",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 6,
+        "model": "GPT-6 Astra (max)",
+        "score": "-",
+        "org": "OpenAI",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "74.3",
+          "knowledge": "72",
+          "reasoning": "80",
+          "math": "82.5",
+          "coding": "62.07",
+          "agent": "80.49"
+        },
+        "params": "2026/10/23",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 7,
+        "model": "Gemini 4 Argon (high)",
+        "score": "-",
+        "org": "Google DeepMind",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "72.52",
+          "knowledge": "66",
+          "reasoning": "67.5",
+          "math": "80",
+          "coding": "79.31",
+          "agent": "80.49"
+        },
+        "params": "2026/10/23",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 8,
+        "model": "Qwen4-Max (xhigh)",
+        "score": "2.4T",
+        "org": "Alibaba",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "71.82",
+          "knowledge": "64",
+          "reasoning": "67.5",
+          "math": "77.5",
+          "coding": "75.86",
+          "agent": "78.05"
+        },
+        "params": "2026/11/17",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 9,
+        "model": "Doubao-Seed-2.1-Pro-0915 (high)",
+        "score": "-",
+        "org": "ByteDance",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "71.8",
+          "knowledge": "72",
+          "reasoning": "72.5",
+          "math": "77.5",
+          "coding": "65.52",
+          "agent": "78.05"
+        },
+        "params": "2026/10/23",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      },
+      {
+        "rank": 10,
+        "model": "Qwen3.8-Max (xhigh)",
+        "score": "2.4T",
+        "org": "Alibaba",
+        "url": "https://rank.opencompass.org.cn/home",
+        "votes": "",
+        "price": "",
+        "context": "",
+        "category_scores": {
+          "language": "71.74",
+          "knowledge": "78",
+          "reasoning": "72.5",
+          "math": "77.5",
+          "coding": "65.52",
+          "agent": "78.05"
+        },
+        "params": "2026/10/23",
+        "license": "",
+        "arch": "",
+        "extra": {}
+      }
+    ]
+  },
+  "news": [
+    {
+      "title": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, behind only Anthropic and OpenAI models",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2027-01-02",
+      "summary": ""
+    },
+    {
+      "title": "Grok 5 (Low)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2027-01-02",
+      "summary": ""
+    },
+    {
+      "title": "Grok 5 (Medium)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2027-01-02",
+      "summary": ""
+    },
+    {
+      "title": "Grok 5 (High)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2027-01-02",
+      "summary": ""
+    },
+    {
+      "title": "Grok 5 (Max)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2027-01-02",
+      "summary": ""
+    },
+    {
+      "title": "Xing4.1-Flash",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2027-01-02",
+      "summary": ""
+    },
+    {
+      "title": "Qwen-Audio-4-ASR",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2027-01-02",
+      "summary": ""
+    },
+    {
+      "title": "Kimi K3.2 Flash (Low)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2027-01-02",
+      "summary": ""
+    },
+    {
+      "title": "Kimi K3.2 Flash (Medium)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2027-01-02",
+      "summary": ""
+    },
+    {
+      "title": "Kimi K3.2 Flash (High)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2027-01-02",
+      "summary": ""
+    },
+    {
+      "title": "Kimi K3.2 Flash (Xhigh)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2027-01-02",
+      "summary": ""
+    },
+    {
+      "title": "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
+      "url": "https://artificialanalysis.ai/changelog",
+      "source": "Artificial Analysis",
+      "published": "2027-01-02",
+      "summary": ""
+    },
+    {
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-30",
+      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no&#8230;"
+    },
+    {
+      "title": "This invisible light could make indoor air safer",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-28",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called&#8230;"
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge AI",
+      "published": "2027-01-01",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [&#8230;]"
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
+      "published": "2026-12-30",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [&#8230;]"
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge AI",
+      "published": "2026-12-30",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among [&#8230;]"
+    },
+    {
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge AI",
+      "published": "2026-12-30",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week [&#8230;]"
+    },
+    {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge AI",
+      "published": "2026-12-30",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, [&#8230;]"
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge AI",
+      "published": "2026-12-29",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so [&#8230;]"
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge AI",
+      "published": "2026-12-29",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it [&#8230;]"
+    },
+    {
+      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "url": "https://www.qbitai.com/2027/01/520632.html",
+      "source": "量子位",
+      "published": "2027-01-01",
+      "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型"
+    },
+    {
+      "title": "把AI训疯的研究，顶会ICLR给全满分",
+      "url": "https://www.qbitai.com/2027/01/520618.html",
+      "source": "量子位",
+      "published": "2027-01-01",
+      "summary": "岁月静好的数据也能训出“降临派”AI。"
+    },
+    {
+      "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+      "url": "https://www.qbitai.com/2027/01/520603.html",
+      "source": "量子位",
+      "published": "2027-01-01",
+      "summary": "16张卡单月抠出10万利润"
+    },
+    {
+      "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+      "url": "https://www.qbitai.com/2027/01/520542.html",
+      "source": "量子位",
+      "published": "2027-01-01",
+      "summary": "刚道歉又翻车了……"
+    },
+    {
+      "title": "OpenAI也在偷偷回传用户隐私数据……",
+      "url": "https://www.qbitai.com/2027/01/520518.html",
+      "source": "量子位",
+      "published": "2027-01-01",
+      "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。"
+    },
+    {
+      "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+      "url": "https://www.qbitai.com/2027/01/520456.html",
+      "source": "量子位",
+      "published": "2027-01-01",
+      "summary": "Siri这下怕是真要提前退休了。"
+    },
+    {
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "url": "https://www.qbitai.com/2026/12/520408.html",
+      "source": "量子位",
+      "published": "2026-12-31",
+      "summary": "模型能力用于新的行业作业任务"
+    },
+    {
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "url": "https://www.qbitai.com/2026/12/520409.html",
+      "source": "量子位",
+      "published": "2026-12-31",
+      "summary": "「我们真是一群弱智。」"
+    },
+    {
+      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "url": "https://www.qbitai.com/2026/12/520392.html",
+      "source": "量子位",
+      "published": "2026-12-31",
+      "summary": "唐诗、宋词、元曲、明清小说、AI短剧。"
+    },
+    {
+      "title": "微软高管谈 AI 转型：不喜欢新工作方式的员工可以另谋出路，没人能保证十年后还有多少工作岗位",
+      "url": "https://www.ithome.com/1/050/989.htm",
+      "source": "IT之家 AI",
+      "published": "2027-01-02",
+      "summary": "<p>IT之家 1 月 2 日消息，据 Windows Latest 今日报道，微软面向约 6 万名员工推出的自愿离职计划迎来收尾，2026 年 12 月 31 日是接受该方案的员工在微软工作的最后一天。</p><p>而就在三周前，微软副董事长兼总裁布拉德 · 史密斯（Brad Smith）曾公开表示，不喜欢 AI 带来的新工作方式的员工可以另谋出路。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/b468a778-5b1d-45ca-831c-649613a3607b.png?x-bce-process=image/format,f_auto\" /></p><p>根据微软 2026 年 12 月 8 日年度股东大会实录，史密斯在被问及 AI 如何改变工作性质及其对劳动力市场的影响时表示，这是他走到哪里都会遇到的问题，微软的员工也不例外。</p><p>“工作岗位在变，微软的岗位也在变。我们希望员工知道公司要往哪里走、持何种立场。从某种程度上说，我们希望赋予员工更多自主权，让他们自己作出选择。他们可以判断这里是否适合自己。如果不喜欢这种工作方式，他们可以选择去别的地方。”</p><p>在此之前，史密斯还提出要为员工提供更多 AI 词元（Token）和算力，帮助他们掌握新技能、实现职业发展，借助技术完成过去无法做到的事情。</p><p>“没有人能保证十年后公司还会有多少个工作岗位，但我们可以承诺，为优秀的人才提供出色的工作和职业发展机会。”</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/67849b1b-46fd-4c41-8e77-83e009e08670.jpg?x-bce-process=image/format,f_auto\" /></p><p>在史密斯看来，对于科技行业而言，改变并非可选项。他以曾经的全球第二大计算机公司数字设备公司（DEC）为例，称这家企业因转型过慢而衰落，始终是他和微软 CEO 萨提亚 · 纳德拉（Satya Nadella）引以为戒的典型案例。</p><p>据史密斯介绍，DEC 在 1990 年拥有 12.3 万名员工，8 年后被康柏收购时，员工数量已缩水至 6 万人，康柏又在收购当天宣布将裁减 1.5 万名 DEC 员工。</p><p>随后发言的纳德拉认同史密斯的观点，并将微软正在经历的转型形容为一个艰难的自我革新过程，其中软件工程师首当其冲。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/20bd71b3-330e-4f6f-a123-ca86ba4c1bb6.jpg?x-bce-process=image/format,f_auto\" /></p><p>纳德拉表示，过去一年，软件工程师的工作重心已从亲手编写代码转向处理 AI 生成的代码。“你仍然需要所有这些专业知识，但运用这些专业知识的工作流程已经改变了。”</p><p>他以负责开发 Copilot Cowork 的 11 名开发人员为例，称这个团队消耗的 AI 词元数量相当惊人，生产效率极高，成员拥有充分的自主权，也对自己的工作充满热情。微软的目标之一，就是让公司的每个团队都像 Cowork 团队一样。</p><p>不过，纳德拉的前顾问、现任 Docker 首席产品官马特 · 韦洛索（Mat Velloso）对此提出了不同看法。他指出，Copilot Cowork 并非仅靠 11 人就能开发出来，这些开发人员是在包括 Anthropic 在内的其他团队已有技术成果之上完成了最后一部分工作。微软自己的博客也曾提到，许多员工为该产品作出了贡献。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/226dd247-a618-467b-a019-7e051576f32b.jpg?x-bce-process=image/format,f_auto\" /></p><p>据纳德拉预计，软件工程领域正在发生的变化还将扩展至所有知识型工作。微软内部已有员工转向一年前尚不存在的新岗位，例如需要直接与客户打交道的前沿部署工程师（FDE）。</p><p>他认为，在导师和 AI 智能体的共同帮助下，初入职场的员工将更容易掌握这类工作所需的技能。微软还在与卡内基梅隆大学合作，筹建一项新的学位项目。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/96ded640-3dca-41ff-ab4f-0cc7e7c88178.jpg?x-bce-process=image/format,f_auto\" /></p><p>至于有多少员工选择离开微软，目前尚无官方数据。IT之家此前报道，微软于 2026 年 10 月底推出自愿离职计划，覆盖美国、加拿大、英国和印度约 6 万名员工，最高涉及副总裁级别，符合条件的员工可领取微软标准离职补偿金，美国员工须在 12 月 9 日前决定是否接受。</p><p>Windows Latest 称，微软原本预计参与率不到 5%，即不足 3000 人，但部分部门的早期报名率已达到 5% 至 8%。</p><p>值得一提的是，选择离开的员工中也不乏 AI 技术的坚定支持者。GeekWire 采访的多名微软资深员工表示，他们离职主要是出于家庭、退休、搬迁或自主创业等考虑。</p><p>在微软工作了 20 年、曾担任 Visual Studio 架构师的安德鲁 · 阿诺特（Andrew Arnott）表示：“在我认识的接受自愿离职方案的人中，没有谁是因为不想转向 AI 才离开的。”</p><p>阿诺特本人也认可 AI 带来的效率提升。他举例称，过去需要花费数小时甚至数天、翻阅数十个文件才能解决的问题，如今只需用一段话描述给 AI 智能体，后者便能在二三十分钟内理解并修复问题。离开微软后，他计划尝试开发自己的应用。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/84c30897-4878-4ef8-99f2-90e579736ba5.png\" /></p><p><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p>《<a href=\"https://www.ithome.com/1/042/614.htm\" target=\"_blank\">微软高管：五年后，我们会嘲笑今天的 AI 提示词</a>》</p></li></ul>"
+    },
+    {
+      "title": "两年抱仨：OpenAI CEO 奥尔特曼与丈夫迎来第三个孩子，晒出一家五口合照",
+      "url": "https://www.ithome.com/1/050/986.htm",
+      "source": "IT之家 AI",
+      "published": "2027-01-02",
+      "summary": "<p>IT之家 1 月 2 日消息，OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）当地时间 1 月 1 日在 Instagram 上宣布，他与丈夫奥利弗 · 马尔赫林（Oliver Mulherin）迎来了第三个孩子，是一名男孩。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/e10cf9c8-7d6a-43e2-b32f-eef9e3ecacbf.png\" /></p><p>奥尔特曼还晒出了一家五口的合照，并配文称：“我们的第三个小宝贝上周出生了，正好赶上圣诞节和全家人一起看《小鬼当家》！他的哥哥和姐姐都非常兴奋。感觉自己无比幸运。”</p><p>照片中，奥尔特曼和丈夫穿着印有红色汽车图案的同款睡衣，一家五口坐在客厅沙发上看电视。奥尔特曼怀中抱着刚出生不久的小儿子，另外两个孩子则依偎在丈夫身旁。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/80979b03-9dcb-4926-b103-26091a92706f.jpg\" /></p><p>IT之家查询公开报道获悉，奥尔特曼曾明确表示，两人早在 2023 年底就已结婚，但消息直到 2024 年 1 月才传出。</p><p>2025 年 2 月，奥尔特曼在 X 上宣布第一个儿子出生。后续，两人又于 2026 年 6 月迎来了一个女儿。如今，距离首次成为父亲尚不足两年，奥尔特曼已有两个儿子和一个女儿。</p><p>当然，作为同性伴侣，他们无法自然生育，因此只能采用代孕方式组建家庭，至于这三个孩子的 DNA 分别来自谁则不得而知。</p><p>奥尔特曼多次公开表示非常享受做父亲，称家庭是他人生中最好的事，希望有更多孩子（曾提到可能想要 6-8 个），并强调会尽量陪伴每个孩子。</p><p>根据《旧金山标准报》2024 年 9 月的采访报道，当被问及未来想要几个孩子时，尚未成为父亲的奥尔特曼表示，“如果能有六个或者八个孩子，那就太棒了”。</p><p>在《名利场》杂志 2026 年 10 月 5 日刊出的专访中，奥尔特曼依然明确表示自己还会要孩子。不过，他坦言，光是从一个孩子增加到两个孩子，就已经让他和丈夫为如何分配时间犯难，因为他们不想错过孩子成长过程中的任何时刻。</p><p>“如果我有无限的时间，我会想要很多孩子。但我希望能给每个孩子充分的陪伴，我知道奥利也是这么想的，这将成为限制因素。”“考虑到时间有限，我不会有一支孩子大军。”</p><p>至于育儿过程中遇到的各种难题，奥尔特曼也会向自家的 ChatGPT 求助。据《商业内幕》报道，2025 年 12 月，奥尔特曼在参加美国脱口秀节目《吉米今夜秀》时坦言，自己很难想象，如果没有 ChatGPT，该如何摸索着照顾一个新生儿。</p><p>他回忆，在一次聚会上，听到其他家长说自家六个月大的孩子已经能到处爬，而自己的儿子还不会爬，他一下子紧张起来，跑到卫生间询问 ChatGPT，是否需要第二天一早就带孩子去看医生。</p><p>奥尔特曼还调侃，自己有时会觉得有点过意不去，眼前这个拥有天才级智慧的 AI 正等着解开人类的种种谜团，他却在问：“为什么我儿子总喜欢把披萨扔到地上，然后哈哈大笑？”</p>"
+    },
+    {
+      "title": "无需越狱就能开启苹果 iOS 版微信灰度功能：开源工具 WCLab 因“强开”WeChat 云备份收到腾讯通知而下架",
+      "url": "https://www.ithome.com/1/050/982.htm",
+      "source": "IT之家 AI",
+      "published": "2027-01-02",
+      "summary": "<p>IT之家 1 月 2 日消息，开源项目 WCLab（微信实验室）开发者 huamidev 今日表示，因收到腾讯委托的律所通知，已下架该项目。截至IT之家发稿，WCLab 的 GitHub 仓库原地址已显示 404，无法访问。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/002780ce-5aa6-4f31-9f6f-accce4fc300f.jpg\" /></p><p>根据该项目在 GitHub 上的介绍，该项目通过修改微信本地实验缓存，开启或关闭部分灰度测试功能，无需越狱、注入代码或重新签名微信，最低支持 iOS 16.0。除云备份外，该工具还可用于开启液态玻璃、首页右上角搜索、半屏相册、朋友圈个人页改版等功能。</p><p>2026 年 12 月 30 日，V2EX 用户 @Lentin 发帖分享了通过 WCLab 开启微信云备份入口的方法，不过其随后补充称，尝试备份时一直报错，并在后续更新中称微信已通过热更新移除云备份入口。</p><p>后续，有部分网友下载该工具进行了尝试。根据 huamidev 的说法，微信官方团队原本并未打算为微信开放这一功能，但后来发现国内各个平台上都出现了自称“被灰度到”的用户。微信团队经过调查后，最终将问题定位到了 WCLab，遂向 GitHub 发函要求下线 WCLab 等项目。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/4533fa38-f26e-439f-b16d-de59d0b86b99.png\" /></p><p>腾讯客服 2026 年 12 月 31 日回应称，目前微信暂无官方聊天记录云备份及付费云存储功能，微信服务器也不会保存用户的聊天记录。目前仅有 iOS 版 WeChat 正在小范围测试同步至个人 iCloud 的能力（数据存储在用户自己的 iCloud 空间），暗示当前未向中国内地用户开放该功能。</p><p><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p>《<a href=\"https://www.ithome.com/1/049/473.htm\" target=\"_blank\">曝微信 iOS 版灰度测试云端备份聊天记录功能：加密存储、还能帮手机“瘦身”</a>》</p></li></ul>"
+    },
+    {
+      "title": "消息称 OPPO、荣耀阔折叠手机都是 3 月左右发布，无痕技术超越苹果 iPhone Duo",
+      "url": "https://www.ithome.com/1/050/981.htm",
+      "source": "IT之家 AI",
+      "published": "2027-01-02",
+      "summary": "<p>IT之家 1 月 2 日消息，博主 @智慧皮卡丘 今日爆料，OPPO 和荣耀两家阔折叠都是 3 月左右（发布），硬件层面配置接近，均为骁龙 8E6 系列芯片，搭载 200Mp 主摄 + 联名影像，<strong>以及超越 iPhone Duo 的无痕技术</strong>。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/0461f071-cb62-4d65-90c8-39f4b86199bb.png?x-bce-process=image/format,f_auto\" /></p><p>博主还透露，目前 OPPO 和荣耀都在测试软件层面的 UI 适配和 AI 交互。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/6c1a78f4-1d81-4fed-956c-5fbd7689538c.jpg?x-bce-process=image/format,f_auto\" /></p><p>IT之家注意到，博主 @数码闲聊站 去年底（2026 年 12 月 24 日）曾爆料，OPPO 阔折叠新机代号为“云雀”，<strong>目前已开始试产</strong>，该机电池典型值 7000mAh±（额定双电芯 4560+2210=6770mAh）。</p><p>此外，OPPO 阔折叠拥有 2nm AI 旗舰芯、7.6 英寸无感折痕内屏，以及哈苏 2 亿像素大底三摄影像 + 原色镜头，支持北斗卫星通信，还将拥有“AI 新玩法”。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/302278f2-25f7-4d66-a836-a46dbb805a6b.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11/format,f_auto\" /></p><p>荣耀阔折叠方面，荣耀 CEO 李健 2026 年 12 月 31 日曾官方爆料，明年 MWC，<strong>首款搭载阿莱电影感影调的折叠屏手机（阔折叠）</strong>将与大家见面。</p><p>李健在 2026 年 11 月还曾透露，<a href=\"https://www.ithome.com/1/031/085.htm\" target=\"_blank\">荣耀的阔折叠手机<strong>“完全没有什么折痕”</strong></a>。</p><p><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p>《<a href=\"https://www.ithome.com/1/050/226.htm\" target=\"_blank\">李健：荣耀首款阿莱电影感影调阔折叠手机及全新影像产品，MWC2027 见</a>》</p></li><li><p>《<a href=\"https://www.ithome.com/1/046/653.htm\" target=\"_blank\">曝 OPPO 阔折叠新机“云雀”已试产：北斗卫星通信加持，还有“AI 新玩法”</a>》</p></li></ul>"
+    },
+    {
+      "title": "vivo Y700 Pro Max 手机四款配色公布：自带“手电筒”，1 月 5 日发布",
+      "url": "https://www.ithome.com/1/050/980.htm",
+      "source": "IT之家 AI",
+      "published": "2027-01-02",
+      "summary": "<p>IT之家 1 月 2 日消息，vivo Y700 Pro Max 手机今日在京东等平台上架并开启预约，新机的配色及内存规格已公布（以上市为准）。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/1c0ccefd-50fd-49e7-93cb-a6a21f8ed4a7.jpg\" /></p><p><strong>配色：</strong></p><ul class=\" list-paddingleft-2\"><li><p>磐石黑、云岭白、大地脉动、天山红</p></li></ul><p><strong>内存规格：</strong></p><ul class=\" list-paddingleft-2\"><li><p>8GB+128GB、8GB+256GB、8GB+512GB、12GB+256GB</p></li></ul><p style=\"text-align: left;\">从官方预热信息来看，vivo Y700 Pro Max 采用天圆地方经典设计，主打防尘防水、续航、抗摔、通信等，背部除了环状闪光灯，还有一个类似“手电筒”的部件。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/1b4298e5-c673-4b91-8194-12fdc305893e.jpg\" /></p><figcaption>▲ 磐石黑</figcaption><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/32d7648f-2e51-4f94-8f41-14417079f7aa.jpg\" /></p><figcaption>▲ 天山红</figcaption><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/2867641b-0215-4057-8fce-e2a114378030.jpg\" /></p><figcaption>▲ 大地脉动</figcaption><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/d73be3bf-d5ba-4a66-9b87-cedb1f3ead28.jpg\" /></p><figcaption>▲ 云岭白</figcaption><p>根据官方预告，新机采用“5 大耐用科技”如下：</p><ul class=\" list-paddingleft-2\"><li><p>超耐摔微晶玻璃 + 航空铝金属中框</p></li><li><p>潜航防水架构 + 声学防水透气膜</p></li><li><p>12300mAh 抗极寒蓝海电池，采用第二代半固态技术</p></li><li><p>寰宇增强通信 5.0，行业首创信号雷达图</p></li><li><p>6 年流畅久用如新，10 倍超亮远光灯</p></li></ul><p>截至IT之家发文，vivo 官方暂未公布新机的处理器、显示屏等规格信息，<strong>新机将于 1 月 5 日 19:00 发布</strong>，届时IT之家将带来详细报道。</p><p class=\"j_iframe_show ithome-content-placeholder\" style=\"text-align: center;\"></p>"
+    },
+    {
+      "title": "欧盟拟修订版权法：增强创作者议价权，推动 AI 训练公平报酬",
+      "url": "https://www.ithome.com/1/050/976.htm",
+      "source": "IT之家 AI",
+      "published": "2027-01-02",
+      "summary": "<p>IT之家 1 月 2 日消息，据《金融时报》当地时间 1 月 2 日报道，欧盟委员会执行副主席、科技事务负责人亨娜 · 维尔库宁（Henna Virkkunen）表示，欧盟计划修订版权法，以增强出版商、音乐人及其他权利人<strong>在作品被用于 AI 模型训练时的议价能力</strong>，从而确保相关权利人及创作者获得公平报酬。</p><p>维尔库宁指出，大多数权利人都非常愿意分享其内容，<strong>但前提是必须获得公平报酬</strong>，以确保无人能够在未给予报酬的情况下利用他人作品开展商业活动。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/7f4347b6-046b-43eb-b51d-f86910e949c2.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11\" /></p><p>IT之家注意到，2026 年 9 月 29 日，欧盟委员会启动了一项关于版权问题的专项咨询，旨在评估是否需要采取额外措施，以应对人工智能及其他技术发展带来的挑战；该咨询的截止日期随后从原定时间延长至 2026 年 11 月 10 日。</p><p>此前，欧洲议会已于 2026 年 3 月 10 日通过一项关于版权与生成式人工智能的非立法性决议，建议提高训练数据透明度、在适当情况下分行业促进建立自愿性集体许可协议，<strong>以及为版权持有者提供更有效的权利保留途径，以防止其受版权保护的作品被用于人工智能训练</strong>。</p>"
+    },
+    {
+      "title": "Anthropic 在美三州试点注册年龄核验，未满 18 岁无法使用 Claude",
+      "url": "https://www.ithome.com/1/050/973.htm",
+      "source": "IT之家 AI",
+      "published": "2027-01-02",
+      "summary": "<p>IT之家 1 月 2 日消息，Anthropic 今日更新了 Claude 帮助中心的《Age assurance on Claude》文档：为应对美国加利福尼亚州、科罗拉多州和纽约州的新监管要求，自 2027 年 1 月 1 日起，这三个州的部分用户在注册新账号后、发出第一条消息前，<strong>可能需要先通过年龄核验</strong>。</p><p>需要说明的是，18 岁以上才能使用 Claude 并非新规，其消费者服务条款与帮助文档长期如此。<strong>此次新增的是注册环节的强制核验</strong>，且目前只覆盖网页端与桌面端新建的账号。</p><p>IT之家从文档获悉，核验有两个触发场景：一是上述三州的新建账号在注册时；二是系统监测到疑似未满 18 岁的使用行为，此时 Anthropic 会发邮件核验链接，通过即恢复账号。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/9ff37339-9f41-464d-bba1-eecf01ab48e9.jpg\" /></p><h3>核验共三种方式，按顺序递进：</h3><ul class=\" list-paddingleft-2\"><li><p>邮箱判断：系统把邮箱地址与账户 ID 交给第三方服务商 Persona，评估是否年满 18 岁，用户无需操作；</p></li><li><p>自拍估龄：邮箱不足以判断时要求自拍，耗时约两分钟。自拍只能估算年龄，部分成年人仍会被要求补证件；用户也可直接点“使用带照片的证件”跳过自拍；</p></li><li><p>证件核验：提供护照、驾照或州身份证等政府证件照片，并同时提供自拍。可接受的证件种类因国家和服务商而异。</p></li></ul><p><strong>核验在用户发送第一条消息时启动</strong>，通过后这条消息会自动发出。若未通过，账号将被置于暂停状态，通过前无法与 Claude 对话。成年用户可在 24 小时内最多重试 3 次，也可申请人工复核，或选择“无法完成核验”并说明原因，由支持团队邮件答复。</p><p>暂停期间，用户仍可导出数据或删除账号；若持有付费订阅，需先终止订阅才能删号。</p><p>数据环节上，注册核验只把邮箱与账户 ID 交给 Persona；自拍与证件交由服务商而非 Anthropic 处理，服务商在完成核验后删除照片与生物特征信息。Anthropic 仅保留核验结果及所用方式等有限信息，且即使账号被删除也会保留；不存储自拍、证件与出生日期，照片也不会进入对话。</p><p>截至发稿，Anthropic 未说明三州受影响用户的具体比例，也未公布是否将该机制扩展到其他州或其他国家。</p>"
+    },
+    {
+      "title": "游戏 UI 数据库遭抓取后 AI 重绘：原作者称 6 年心血被拿走，连站名都没改",
+      "url": "https://www.ithome.com/1/050/969.htm",
+      "source": "IT之家 AI",
+      "published": "2027-01-02",
+      "summary": "<p>IT之家 1 月 2 日消息，据 PC Gamer 网站 2026 年 12 月 31 日报道，游戏 UI 数据库 Game UI Database 2.0 的创建者 Edd Coates 指控，有人抓取其站点数月，<strong>用 AI 改动截图后</strong>，以同名上线了另一个数据库“OpenGame Game UI Database”。</p><p>Coates 称自己是在 12 月 24 日发现此事的，12 月 29 日在 Bluesky 发帖说明。他的站点 2020 年 12 月起运营，12 月 5 日刚过六周年，目前收录 2,050 款游戏、81,021 张界面截图，并持有“最大电子游戏界面收藏”的吉尼斯世界纪录。</p><p>他在帖中写道：“这个人已经抓取 Game UI Database 数月，用 AI 修改截图（改得很差），然后用 vibe coding 做了自己的数据库，<strong>名字还完全一样</strong>。不瞒你说，这像一把刀插在我胸口。六年的工作被人在未经我同意的情况下拿走，因为他们只会偷。”</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/b4f679db-598c-440d-ae44-4612d4a6f0a5.png\" /></p><figcaption>▲ Game UI Database 截图</figcaption><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/2d6f861a-80dc-4b74-8a31-a7f85ad3db7d.png\" /></p><figcaption>▲ OpenGame Game UI Database 截图</figcaption><p>IT之家注意到，“OpenGame Game UI Database”由浏览器游戏平台 OpenGame 推出，定位为给使用生成式 AI 做游戏的人使用的免费资源。OpenGame 联合创始人 Rishi Prasad 回应称，该库是指示 AI 代理“使用公开可得的图片”生成的样本库。</p><p>按 Prasad 的说法，约 75% 的图片基于 Steam、YouTube、粉丝 wiki 等其他公开来源，其中约一半没有参考图；<strong>约 24% 的在架图片“看起来基于从你的站点下载的截图”，这部分已经移除</strong>。他还称生成图片与相关视频花费超过 1 万美元，并将该库称为面向 AI 游戏开发者的“公共品”。</p><p>争议焦点之一是名字。Prasad 表示不会改名，理由是“它按定义就是一个 Game UI Database”。他同时否认整体抄袭，称“此前把这个产品描述成你的产品的整体复制是假的”。</p><p>Coates 则坚持同名是“刻意误导”，让人点错链接。他向 PC Gamer 表示，对方就算想证明 AI 是正当的开发工具，也不该挪用他人的身份、作品与声誉。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/2e7bd813-2175-483b-aaff-f584612dd0d2.png\" /></p><figcaption>▲ Game UI Database 截图</figcaption><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/0f66144d-2d88-49d1-8838-930ac41708b7.png\" /></p><figcaption>▲ OpenGame Game UI Database 截图</figcaption><p>两个库的内容形态并不相同：<strong>原站是真实游戏界面的可检索索引</strong>，供 UI、UX 设计师与开发者参考；新版则是 AI 重绘的界面集合，每组对应一个虚构游戏名。据第三方整理，其上线公告列出 11,492 张截图、1,386 段视频，现页面已增至 15,112 张、1,574 组，图片由 Nano Banana 2 生成、视频由 Veo 3.1 生成。</p><p><strong>Coates 的站点不接受 AI 生成资源</strong>，他曾因拒绝收录《使命召唤：黑色行动 6》而遭到大量恶评，该作此前被玩家发现僵尸圣诞活动使用了 AI 素材。此次帖子在海外开发者中得到大量声援。</p><p>他在采访中把这起事件称为一次号召：“这是一次集结号。如果你手里有资源，如果你在这个行业里多少说得上话，我认为你确实得稍微参与这场仗，因为你不参与，这就是下场。”</p><p>截至发稿，Coates 未说明是否会采取法律手段，OpenGame 也未公布除下架部分图片之外的进一步处理。</p>"
+    },
+    {
+      "title": "Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠",
+      "url": "https://www.ithome.com/1/050/968.htm",
+      "source": "IT之家 AI",
+      "published": "2027-01-02",
+      "summary": "<p>IT之家 1 月 2 日消息，马斯克于当地时间 1 月 1 日宣布，Grok 5 Beta 的测试规模正从 1000 人扩大至 1 万人，团队每天都会多次修复 Bug，本周晚些时候还将为大家带来更好的游戏画面和音效。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/73f57af0-1bba-47a4-bc21-eab0ef39e61e.png\" /></p><p>与此同时，首批开发者及测试用户的体验反馈也陆续出炉。Epic Games 创始人兼 CEO 蒂姆 · 斯威尼（Tim Sweeney）今日在 X 平台上分享了自己的使用感受，马斯克随后转发了这条帖文。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/feba80de-b0a2-4b10-9b2d-71b633f339f0.png\" /></p><p>斯威尼表示，Grok 5 比谷歌 Gemini 4 Neon 速度略快，而可靠性则高出不少，同样擅长简明扼要地解释高层次推理过程，而非罗列大量事实和公式。就目前的体验而言，其智能水平与 Opus 5.6 和 Astra 6.3 相当，速度却约为后两者的 3 倍之高。</p><p>在 3D 编程盲测平台 <span class=\"link-text-start-with-http\">Three.js</span> Eval 于 2027 年 1 月 1 日更新的榜单中，Grok 5 Max 以 2347 分登顶，超过了 Claude Opus 5.6 High 和 GPT-6.3 Astra High。</p><p>IT之家注：<span class=\"link-text-start-with-http\">Three.js</span> Eval 采用“匿名对战”机制，由用户在不知道模型身份的情况下对其生成的 3D 场景进行投票。该榜单共收录 67 款模型，涵盖 16 道题目，累计获得 86957 次盲投，其中 Grok 5 Max 参与了 442 场对决。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/117198a8-cd5e-4cf9-899f-0ecafbe1dd82.png\" /></p><p>Grok 5 Max 在全部 16 道题目中均跻身前三，拿下帆船、渡轮、岛屿、鱼缸、国际象棋等 9 个单项第一。其余两款模型 Opus 5.6 High 和 GPT-6.3 Astra High 的平均 Elo 得分分别为 2274 分和 2251 分。</p><p>生成成本方面，该平台统计的 Grok 5 Max 平均每个场景成本为 0.69 美元，Opus 5.6 High 和 GPT-6.3 Astra High 则分别为 1.90 美元和 0.98 美元。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/b250a25d-b922-4e4e-ad63-63fe8226d82e.png\" /></p><p>根据 BenchLM 收录的 2027 年 1 月 1 日 FrontierRSI 公开榜单，Grok 5 以 83.44 分位居第一，超过了 GPT-6.3 Astra 的 80.41 分和 Claude Opus 5.6 的 63.45 分。上一代 Grok 4.7 则以 27.52 分排名第 20，新模型的得分达到前代的 3 倍以上。</p><p>这项由 Abundant AI 推出的基准测试包含 24 项 AI 研究和工程任务，考察智能体改进模型训练、推理及 GPU 内核的能力。Grok 5、GPT-6.3 Astra 和 Claude Opus 5.6 分别搭配 Grok Build、Codex 和 Claude Code 参测，均采用 Max 推理档位。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/c63e706a-d2bc-4e77-bed2-0180629adc25.png\" /></p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/7d1d1f25-32d2-4c67-a3c5-a21c4d15719a.png\" /></p><p>第三方 AI 评测机构 Artificial Analysis 于 2026 年 12 月 31 日公布的测试结果显示，Grok 5 的智能指数达到 60 分，与 Gemini 4 Neon（xhigh）持平。</p><p>值得一提的是，Grok 5 的 High 和 Max 两个推理档位均取得了 60 分，但 High 档位的平均单项任务成本为 2.98 美元，较 Max 档位的 6.97 美元低约 57%。</p><p>在衡量 AI 知识准确性及幻觉表现的 AA-Omniscience 测试中，Grok 5 的幻觉率约为 6%，属于参测模型中幻觉率最低的一批。此外，该模型还以 1822 分的 Elo 成绩登顶智能体知识工作评测 AA-Briefcase，略微领先 Claude Sonnet 5.5（Max）。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/a4a72921-175e-4d11-9d8b-6fa80da7e7e4.jpg\" /></p><p>游戏开发是首批测试用户集中展示的应用方向之一。据游戏展示平台 NeonGameWall 介绍，设计师 Danny Limanseta 使用 Grok 5 和 <span class=\"link-text-start-with-http\">Three.js</span> 制作了一款致敬《马克思・佩恩》的浏览器射击游戏，支持慢动作飞扑射击，拥有四个章节，游戏时长约为 20～30 分钟。</p><p>开发者 Mustafa Akın 透露，他使用 Grok 5 Beta 为 Mac 和 iPad 开发了一款 Win98 模拟器，希望借此重温童年游戏。按照他的说法，首批游戏只用了不到一小时便成功运行。接下来的 3.5 个小时里，Grok 5 自行在真实 iPad 设备上试玩了 28 款游戏，补齐缺失的 API 并修复 Bug，全程无需人工干预。</p><p>Grok 5 的应用还延伸到了实体玩具设计。开发者 Wes Bos 在 X 平台上展示了 25 款由 Grok 5 设计的可 3D 打印玩具，每款均经过数百次模拟和测试，涉及结构强度、可打印性和装配难度。他还将 Solidcraft CAD 及 3MF 文件上传至 GitHub。</p><p>至于如何选择模型的推理档位，软件工程师 Fatih Arslan 给出了他的建议：日常编程使用 Medium，处理复杂难题使用 High，游戏开发则使用 Max。多人智能体协作时，可将协调智能体的推理档位设为 Low 或 Medium，具体执行任务的智能体设为 High。马斯克随后也转发了这份建议。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/99e2ece9-3d9f-4f88-abac-734ca8aa8ed6.png\" /></p><p>此外还有多位早期内测用户分享了示例。SpaceXSI 工程师称，Grok 5 单次对话自主启动超过 2.9 万个智能体，生成约 450 万行代码，重建可探索的曼哈顿 3D 场景，涵盖逾 4.5 万栋建筑、交通与地铁等细节（部分数据来自公开照片、激光扫描与城市记录）。</p><p>特斯拉工程师 Yun-Ta Tsai 称，他仅用简短提示参考公开实况，数小时内完成类《暗黑破坏神 4》风格游戏原型，全程由 Grok 5 自行研究视听风格并用多语言实现战斗模拟与客户端。</p><p>其他开发者报告包括纯代码生成 Blender 动画、浏览器端自研 WebGPU 引擎与物理模拟、致敬经典射击游戏的关卡设计、浏览器内赛车与赛博朋克场景、单文件 HTML 开放世界原型，以及自我测试修复的模拟器项目等。这些多为个人或小团队在内测中的尝试，具体实现细节与最终可玩性因人而异。</p><p style=\"text-align: center;\"><img alt=\"\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/072e3685-3170-4a74-a392-02946af806fb.gif\" /></p><p>马斯克还转发了一份来自开发者 @TokenGremlin 在当地时间 1 月 1 日发布的技术长文，向大家介绍了这款 AI 模型的研发历程、训练成本、基准测试及自我改进能力。</p><p>据介绍，Grok 5 的研发过程并不顺利。SpaceXSI 曾先后开发出拥有 2.5 万亿参数和 1.7 万亿参数的两个版本，最终均予以放弃，甚至推倒了整个训练和推理服务技术栈，使用 C++ 从头重写。</p><p>他表示，大家看到的这个 Grok 5 直到 2026 年 12 月 12 日才开始训练，动用了 22 万块英伟达 GB300，历时仅 11 天。据称，他尤其看重 Grok 5 在递归式自我改进（Recursive Self-Improvement）方面的表现，即让 AI 参与研发更强大的 AI。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/643922cd-d12b-4da0-8f9b-37724a563683.jpg\" /></p><p>Grok 5 Beta 是一款 1.8 万亿参数的循环 Transformer 模型，定位为编程、工程与知识工作旗舰。据官方公告，Grok 5 在 SpaceX 和特斯拉的真实工程基准上“超过所有公开可用的模型”，并在专门测试 AI 自主改进 AI 能力的 FrontierRSI 榜单上以 83.44 分登顶，领先 GPT-6.3 Astra 的 80.41 分。</p><p>@TokenGremlin 称 Grok 5 专为芯片设计、飞行软件、车辆仿真以及开放研究问题打造，而且它不会拒绝机器学习、网络安全或游戏开发中的正当工作。</p><p>他认为，在游戏方面，目前已经没有什么模型能够与其匹敌，Grok 5 在 <span class=\"link-text-start-with-http\">Three.js</span>、Blender、Unreal 以及其他游戏开发技术栈中均处于当前最先进水平。</p><p><strong>相关阅读：</strong></p><ul class=\"small-size list-paddingleft-2\"><li><p>《<a href=\"https://www.ithome.com/1/050/731.htm\" target=\"_blank\">马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰</a>》</p></li><li><p>《<a href=\"https://www.ithome.com/1/050/682.htm\" target=\"_blank\">SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿</a>》</p></li><li><p>《<a href=\"https://www.ithome.com/1/041/836.htm\" target=\"_blank\">称 GPT-6.3 Astra 数月就能做出媲美〈GTA 6〉规模的游戏，Epic Games 高管言论引争议</a>》</p></li><li><p>《<a href=\"https://www.ithome.com/1/020/504.htm\" target=\"_blank\">马斯克 SpaceXAI 收购 Cursor 后，Grok 已支持中国银联和支付宝付款</a>》</p></li></ul>"
+    },
+    {
+      "title": "vivo Y700 Pro 轻享版上架预约：天玑 7400 满血版，1 月 5 日发布",
+      "url": "https://www.ithome.com/1/050/965.htm",
+      "source": "IT之家 AI",
+      "published": "2027-01-02",
+      "summary": "<p>IT之家 1 月 2 日消息，vivo Y700 Pro 轻享版今日在京东等平台开启预约，将于 1 月 5 日 19:00 发布，新机提供丝绒黑、飞羽金两款配色以及 8GB+256GB 一个存储版本。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/dc2d6611-0dea-4aa7-bb2d-e186a9da9446.png\" /></p><p>商品页面暂未公布新机的规格信息，不过官网宣传页透露了部分信息。vivo Y700 Pro 轻享版后置双 5000 万像素镜头，<strong>搭载天玑 7400 满血版处理器</strong>，机身正面配备 1.5K 悦目护眼屏，支持 IP68+IP69 防水。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/e4e71dc0-5df3-4a72-aa6b-7479aad14868.png\" /></p><p>1 月 5 日与这款新机一同发布的，还有 vivo Y700 Pro Max 手机。该机采用超耐摔微晶玻璃 + 航空铝金属中框；12300mAh 抗极寒蓝海电池，<strong>采用第二代半固态技术</strong>；寰宇增强通信 5.0，行业首创信号雷达图。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/cc7baebe-7a39-4069-9782-fe6e38677615.png\" /></p><p>关于 vivo Y700 Pro 系列手机的更多消息，IT之家也会持续关注并带来跟进报道。</p><p class=\"j_iframe_show ithome-content-placeholder\" style=\"text-align: center;\"></p>"
+    },
+    {
+      "title": "美国俄亥俄州立大学大力加码 AI，校长坦言学生是时代的“小白鼠”",
+      "url": "https://www.ithome.com/1/050/962.htm",
+      "source": "IT之家 AI",
+      "published": "2027-01-02",
+      "summary": "<p>IT之家 1 月 2 日消息，当地时间 2025 年 12 月 28 日，据《华尔街日报》报道，为了不被时代淘汰，俄亥俄州立大学校长拉维 · 贝拉姆孔达决定加码推广 AI。</p><p>尽管承认把 AI 引入大学课堂存在诸多隐患，贝拉姆孔达仍认为高校应该主动拥抱 AI。“学生们确实成了小白鼠，<strong>可把他们当小白鼠的不是我，而是这个时代</strong>。我们不能等上四年，盼着一切尘埃落定后能有什么灵丹妙药。根本就没有这样的灵丹妙药，到那时一切都晚了。”</p><p style=\"text-align: start;\">在贝拉姆孔达看来，大学的职责是<strong>帮助毕业生找到工作并在职场取得成功</strong>。学校所在的哥伦布市正迎来 AI 驱动的制造业发展热潮，当地企业迫切希望招揽<strong>具备 AI 技能的大学毕业生</strong>。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2025/5/064cca50-2baa-40ab-bbcb-39b4e830a8a2.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11\" /></p><p style=\"text-align: start;\">据IT之家了解，贝拉姆孔达于 2025 年出任俄亥俄州立大学教务长，随后花了四个月时间制定 AI 推广计划，希望让学生不仅学习 AI 知识，更置身于一个“AI 优先”的教育环境中。</p><p style=\"text-align: start;\">按照校方要求，所有大一新生都<strong>必须学习生成式 AI 的基本原理</strong>，以及如何合乎道德且有效地使用 AI，各个专业还设置了约 5 至 6 门 AI 核心必修课。为了鼓励教师参与，校方还向参加 AI 教学培训的教师支付 300 美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 2,004 元人民币）</span>。</p><p style=\"text-align: start;\">在课堂上，商科学生可以借助聊天机器人搭建供应链，文学专业学生利用 AI 分析历史文献中的语言规律，哲学专业学生甚至可以与模仿古代学者的 AI 导师展开辩论。</p><p style=\"text-align: start;\">然而，这场教学改革取得的成效喜忧参半。不少师生对校长大刀阔斧的改革深表怀疑。部分学生称借助 AI 学习后成绩有所提高，与此同时，因作弊受到纪律处分的案例也在激增。</p><p style=\"text-align: start;\">据该校学术不端行为委员会（COAM）发布的年度报告，学校从 2023 至 2024 学年开始统计 AI 作弊情况，当时仅收到 4 项违规使用 AI 的指控，且全部成立。到了上一学年，<strong>指控数量猛增至 816 项</strong>。由于一起案件可能涉及多项指控，具体涉及多少名学生尚不清楚。</p><p style=\"text-align: start;\">一些学生选择自己完成专业课作业，把其他作业统统交给 AI。许多本科生认为，这样做既高效又负责任，还能腾出时间专注于自己真正看重的事情。</p><p style=\"text-align: start;\">尽管校方公开鼓励使用 AI，各科教授仍有权自行决定使用范围。学生抱怨，规则不仅因课程和教授而异，甚至连同一门课的不同作业都有不同要求。</p><p style=\"text-align: start;\">为了揪出作弊学生，部分教授开始在作业要求中埋设“陷阱”，例如用肉眼看不见的白色文字<strong>指示 AI 在每段末尾插入“horse（马）”一词</strong>。直接把作业要求复制给 AI、交作业前又不检查的学生，交上来的论文里便会<strong>到处是“马”</strong>。</p><p style=\"text-align: start;\">公共事务教授艾琳 · 比顿则在收到大量明显由 AI 生成的劣质作业后，干脆把本学期的期末论<strong>文改成了口试</strong>。</p><p style=\"text-align: start;\">据该校本科生学生会副主席以赛亚 · 奈尔介绍，学生们非常害怕受到作弊指控，甚至专门创造了一个说法“被 COAM 了”，即被移交学术不端行为委员会审理。</p><p style=\"text-align: start;\">一旦认定违规，学生可能面临考试或作业不及格、单科成绩降低一个等级、留校察看、停学乃至开除学籍等处罚。委员会的报告显示，提交该委员会审理的案件中，超过 90% 最终认定违规。</p><p style=\"text-align: start;\">不少教师还抱怨，校方制定 AI 推广计划时没有听取他们的意见，执行工作却主要落在他们肩上，导致工作量大幅增加。</p><p style=\"text-align: start;\">比起防范作弊，一些教授更担心学生<strong>逐渐丧失主动性和独立思考的能力</strong>。</p><p style=\"text-align: start;\">俄亥俄州立大学承认，引入 AI 可能带来负面影响，但校方相信，在课堂上审慎、合乎道德地使用 AI，既能降低风险，也能让毕业生为步入职场做好充分准备，总比什么都不做好。</p>"
+    },
+    {
+      "title": "OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼",
+      "url": "https://www.ithome.com/1/050/961.htm",
+      "source": "IT之家 AI",
+      "published": "2027-01-02",
+      "summary": "<p>IT之家 1 月 2 日消息，据《金融时报》当地时间 2026 年 12 月 28 日报道，OpenAI 正在冲刺 2027 年上半年的 IPO 计划，但部分投资人已私下讨论更换首席执行官萨姆 · 奥尔特曼（Sam Altman）的可能性，联合创始人兼总裁格雷格 · 布罗克曼（Greg Brockman）被视为最有可能的接班人。</p><p>一位风险投资人向《金融时报》表示：“萨姆不受信任。如果公司想要重建信任，就需要一张新面孔。”另一位与 OpenAI 管理层关系密切的投资人则认为，公司现阶段需要创始人亲自担当重任。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2027/1/4ff148cb-3746-4334-9cd4-96bb6889f333.png\" /></p><p>与此同时，OpenAI 的亏损仍在扩大。The Information 在 2026 年 11 月曾报道，2026 年第三季度营收环比增长近 50%，达到 100 亿美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 667.95 亿元人民币）</span>，剔除股权激励后的运营亏损则从上一季度的 101 亿美元扩大至 109 亿美元<span class=\"exch-money-value \">（现汇率约合 728.07 亿元人民币）</span>。</p><p>按照《金融时报》披露的另一组数据，计入股权激励后，OpenAI 第三季度运营亏损约为 135 亿美元<span class=\"exch-money-value \">（现汇率约合 901.73 亿元人民币）</span>。相比之下，Anthropic 同期营收约为 170 亿美元，运营亏损约为 5.67 亿美元。</p><p>OpenAI 的融资计划同样面临压力。《金融时报》2026 年 10 月报道称，OpenAI 已将新一轮融资目标下调 100 亿美元至约 200 亿美元，目标估值也从 1.4 万亿美元降至 1.25 万亿美元。</p><p>企业客户的付费意愿则成为另一大挑战。据《华尔街日报》，2026 年 11 月，OpenAI 企业客户营收环比仅增长 1%，企业级产品营收较第四季度内部目标进度落后 42%。</p><p>GPT-6.2 发布近两周后，GitHub、量化交易公司 Jane Street 和 AI 模型聚合平台 OpenRouter 三家客户在高级版本 GPT-6.2 Astra 上的合计支出，较前代模型发布初期减少了 95%。</p><p>据《金融时报》披露，<span>布罗克曼在 2026 年 12 月发给员工的内部信中，明确将营收而非用户数量列为公司最重要的管理指标。</span></p><p><span>“我们最重要的业务指标将是顶线营收，这也由效率驱动 —— 我们的算力使用效率越高，就能把越多算力投入创收用途。”</span></p><p>布罗克曼目前已实际负责 OpenAI 超过一半的业务部门，涵盖算力基础设施、工程、产品、设计、营收和市场营销等领域。</p><p>不过，根据 OpenAI 发布的 2026 年公益公司影响力报告，非营利机构 OpenAI 基金会拥有任命和更换营利性公司董事的特殊治理权，这项权力独立于其持股比例。</p><p>2026 年 12 月 8 日，布罗克曼在《财富》杂志举办的 Brainstorm AI 大会上被问及 OpenAI 是否会在上市前更换 CEO。他没有直接回答，而是表示，自己与奥尔特曼从公司成立之初就保持着每天通话六次、每次约两分钟的沟通习惯，如今仍大致如此，两人的工作风格也非常互补。</p>"
+    }
+  ]
+}
